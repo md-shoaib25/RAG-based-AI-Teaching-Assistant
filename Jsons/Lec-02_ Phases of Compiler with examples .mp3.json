@@ -1,0 +1,2989 @@
+{
+  "chunks": [
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 0,
+      "start": 7.140000000000002,
+      "end": 9.24,
+      "text": " Hello students, welcome to Gate Smashers."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 1,
+      "start": 9.5,
+      "end": 12.42,
+      "text": " In today's video I am going to explain phases of compiler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 2,
+      "start": 12.88,
+      "end": 16.6,
+      "text": " In the last video we had a syllabus discussion of compiler design."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 3,
+      "start": 17.02,
+      "end": 18.1,
+      "text": " I hope you must have checked that video."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 4,
+      "start": 19.16,
+      "end": 21.1,
+      "text": " So let's start today with phases of compiler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 5,
+      "start": 21.76,
+      "end": 26.32,
+      "text": " I will tell you guys, if you want to read compiler design well, each and every point,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 6,
+      "start": 26.32,
+      "end": 28.3,
+      "text": " then this video is very important."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 7,
+      "start": 28.68,
+      "end": 31.62,
+      "text": " Because it will make your base that what is a compiler actually?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 8,
+      "start": 32.4,
+      "end": 34.18,
+      "text": " How does it work? What are the phases?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 9,
+      "start": 34.54,
+      "end": 36.72,
+      "text": " And all the important points from these phases,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 10,
+      "start": 37.18,
+      "end": 38.58,
+      "text": " I will cover all of them in this video."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 11,
+      "start": 39.9,
+      "end": 41.76,
+      "text": " So whether you are preparing for a competitive exam,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 12,
+      "start": 42.44,
+      "end": 44.5,
+      "text": " whether you are preparing for a college or university exam,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 13,
+      "start": 44.98,
+      "end": 47.2,
+      "text": " this video will be very helpful for you."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 14,
+      "start": 47.36,
+      "end": 48.48,
+      "text": " So let's start first."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 15,
+      "start": 49.24,
+      "end": 51.14,
+      "text": " If we talk here, then I have already told you,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 16,
+      "start": 51.14,
+      "end": 56.64,
+      "text": " compiler is basically used to convert high level language to the low level language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 17,
+      "start": 56.9,
+      "end": 59.04,
+      "text": " Now what is the story of high level language?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 18,
+      "start": 59.78,
+      "end": 61.42,
+      "text": " High level language means,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 19,
+      "start": 61.86,
+      "end": 64.86,
+      "text": " which generally we use in programming language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 20,
+      "start": 64.92,
+      "end": 68.92,
+      "text": " Like we are using C programming, C++, Python, Java."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 21,
+      "start": 69.38,
+      "end": 72.78,
+      "text": " Now in that we want that I don't have to write direct machine code"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 22,
+      "start": 73.36,
+      "end": 76.56,
+      "text": " because writing machine code is a very complex task in itself."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 23,
+      "start": 76.66,
+      "end": 78.46,
+      "text": " So what did we do for our advantage?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 24,
+      "start": 78.46,
+      "end": 83.56,
+      "text": " We made proper programming languages in which we are using English characters, English words."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 25,
+      "start": 84.36,
+      "end": 86.64,
+      "text": " And because of which we can easily write programs."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 26,
+      "start": 87.24,
+      "end": 88.66,
+      "text": " But the computer can't understand."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 27,
+      "start": 89.28,
+      "end": 90.92,
+      "text": " So what we are writing here,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 28,
+      "start": 91.82,
+      "end": 94.16,
+      "text": " that is a high level language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 29,
+      "start": 94.36,
+      "end": 97.76,
+      "text": " But what the computer understands, that is a assembly language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 30,
+      "start": 98.0,
+      "end": 102.02,
+      "text": " Or you can call it machine code or you can call it low level language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 31,
+      "start": 102.32,
+      "end": 105.44,
+      "text": " So who is responsible for converting from high level to low level?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 32,
+      "start": 105.44,
+      "end": 107.36,
+      "text": " Who is responsible for converting? Compiler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 33,
+      "start": 107.54,
+      "end": 109.24,
+      "text": " It is just simply like a translator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 34,
+      "start": 109.38,
+      "end": 111.74,
+      "text": " Like you use Google translator, right?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 35,
+      "start": 111.98,
+      "end": 114.24,
+      "text": " To convert from one language to another language,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 36,
+      "start": 114.36,
+      "end": 115.92,
+      "text": " so that the computer can understand it."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 37,
+      "start": 116.42,
+      "end": 120.54,
+      "text": " Otherwise I wrote the program, you compiled it, executed it, no output."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 38,
+      "start": 120.66,
+      "end": 121.64,
+      "text": " So what is the benefit of writing that program?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 39,
+      "start": 122.76,
+      "end": 123.94,
+      "text": " So let's start first."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 40,
+      "start": 124.74,
+      "end": 129.22,
+      "text": " First phase is lexical analysis, syntax analysis, semantic analysis,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 41,
+      "start": 129.46,
+      "end": 133.84,
+      "text": " intermediate code generator, then code optimization and target code generation."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 42,
+      "start": 133.84,
+      "end": 138.02,
+      "text": " I told you in syllabus that all these are actually points of your syllabus."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 43,
+      "start": 138.68,
+      "end": 139.78,
+      "text": " Actually what is there in each one?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 44,
+      "start": 140.22,
+      "end": 141.94,
+      "text": " You can consider it like a chapter."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 45,
+      "start": 142.96,
+      "end": 144.94,
+      "text": " So see what came here first?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 46,
+      "start": 145.4,
+      "end": 146.42,
+      "text": " What we have in high level language?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 47,
+      "start": 147.86,
+      "end": 149.04,
+      "text": " Stream of characters."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 48,
+      "start": 149.44,
+      "end": 150.84,
+      "text": " Like see you wrote any program,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 49,
+      "start": 151.42,
+      "end": 154.54,
+      "text": " Hash include Iostream or Hash include stdo,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 50,
+      "start": 154.7,
+      "end": 155.88,
+      "text": " after that you wrote int main,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 51,
+      "start": 156.28,
+      "end": 158.72,
+      "text": " any program, to find out sum,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 52,
+      "start": 158.8,
+      "end": 160.62,
+      "text": " x plus y is equal to c, printf sum."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 53,
+      "start": 160.96,
+      "end": 162.52,
+      "text": " So whatever program you wrote,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 54,
+      "start": 162.52,
+      "end": 168.48,
+      "text": " first of all we provide high level language in lexical analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 55,
+      "start": 169.44,
+      "end": 172.14,
+      "text": " Even before lexical analysis, there is preprocessing funda."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 56,
+      "start": 172.72,
+      "end": 174.2,
+      "text": " What does preprocessor basically do?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 57,
+      "start": 174.56,
+      "end": 175.96,
+      "text": " It removes header files etc."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 58,
+      "start": 177.2,
+      "end": 179.82,
+      "text": " So after that when this pure high level language"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 59,
+      "start": 179.82,
+      "end": 181.02,
+      "text": " comes on lexical analysis,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 60,
+      "start": 181.48,
+      "end": 182.26,
+      "text": " so what do we give it?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 61,
+      "start": 182.84,
+      "end": 183.72,
+      "text": " What is the input in this?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 62,
+      "start": 184.16,
+      "end": 187.06,
+      "text": " Stream of characters, which we write in the program."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 63,
+      "start": 187.52,
+      "end": 189.3,
+      "text": " And what does it generate in the output?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 64,
+      "start": 189.74,
+      "end": 192.0,
+      "text": " It creates stream of tokens here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 65,
+      "start": 192.0,
+      "end": 194.46,
+      "text": " I will tell you as an example here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 66,
+      "start": 194.72,
+      "end": 196.88,
+      "text": " Let's say I am writing any simple statement,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 67,
+      "start": 197.2,
+      "end": 197.88,
+      "text": " instead of doing the whole program,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 68,
+      "start": 198.54,
+      "end": 199.68,
+      "text": " there is a single statement,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 69,
+      "start": 199.88,
+      "end": 203.12,
+      "text": " let's say y is equal to 2 into x."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 70,
+      "start": 203.58,
+      "end": 205.18,
+      "text": " y is equal to 2 into x."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 71,
+      "start": 205.42,
+      "end": 207.64,
+      "text": " Now let's say this statement is written in high level language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 72,
+      "start": 208.32,
+      "end": 210.06,
+      "text": " I put this in lexical analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 73,
+      "start": 210.28,
+      "end": 211.0,
+      "text": " So what does it have to do?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 74,
+      "start": 211.44,
+      "end": 212.9,
+      "text": " It has to convert it into tokens."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 75,
+      "start": 213.62,
+      "end": 214.82,
+      "text": " So what will y become in itself?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 76,
+      "start": 215.26,
+      "end": 217.14,
+      "text": " A token, you can also call it an identifier."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 77,
+      "start": 218.22,
+      "end": 219.82,
+      "text": " What is equal here? Assignment."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 78,
+      "start": 219.82,
+      "end": 221.64,
+      "text": " What is 2 here? Constant."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 79,
+      "start": 222.0,
+      "end": 223.84,
+      "text": " What is star here? Operator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 80,
+      "start": 224.18,
+      "end": 226.48,
+      "text": " And what is x here? Identifier."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 81,
+      "start": 226.58,
+      "end": 227.04,
+      "text": " Getting the point?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 82,
+      "start": 227.16,
+      "end": 227.8,
+      "text": " So what does it have to do?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 83,
+      "start": 229.12,
+      "end": 230.82,
+      "text": " It has to divide it into 5 tokens."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 84,
+      "start": 232.68,
+      "end": 234.68,
+      "text": " So as soon as it is divided into a stream of tokens,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 85,
+      "start": 235.64,
+      "end": 238.38,
+      "text": " this is basically the work of lexical analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 86,
+      "start": 238.54,
+      "end": 239.9,
+      "text": " Apart from this, there are comments,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 87,
+      "start": 240.12,
+      "end": 240.9,
+      "text": " they have to be removed."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 88,
+      "start": 241.22,
+      "end": 243.24,
+      "text": " There are white spaces, there are blank spaces in between,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 89,
+      "start": 243.3,
+      "end": 243.9,
+      "text": " they have to be removed."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 90,
+      "start": 244.26,
+      "end": 246.78,
+      "text": " So all this work is of lexical analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 91,
+      "start": 246.78,
+      "end": 248.54,
+      "text": " This is called lexeme."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 92,
+      "start": 249.36,
+      "end": 252.34,
+      "text": " We use this terminology here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 93,
+      "start": 252.96,
+      "end": 254.36,
+      "text": " Although we will discuss it in detail one by one."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 94,
+      "start": 255.44,
+      "end": 256.4,
+      "text": " So here you see a basic,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 95,
+      "start": 256.98,
+      "end": 258.48,
+      "text": " if you are asked normally somewhere,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 96,
+      "start": 258.88,
+      "end": 260.1,
+      "text": " then at least you can tell this thing."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 97,
+      "start": 260.88,
+      "end": 261.86,
+      "text": " So you can also call it a scanner."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 98,
+      "start": 263.02,
+      "end": 264.12,
+      "text": " You can also call it a tokenizer."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 99,
+      "start": 265.04,
+      "end": 268.76,
+      "text": " Here we use basically finite automata."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 100,
+      "start": 268.86,
+      "end": 273.12,
+      "text": " We use DFA and NFA to create the characters to tokens."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 101,
+      "start": 273.24,
+      "end": 274.94,
+      "text": " Convert character to tokens."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 102,
+      "start": 275.08,
+      "end": 276.4,
+      "text": " So here my tokens will be converted."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 103,
+      "start": 277.06,
+      "end": 277.84,
+      "text": " Identifiers came."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 104,
+      "start": 277.98,
+      "end": 279.98,
+      "text": " Along with the identifiers, I got to know"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 105,
+      "start": 279.98,
+      "end": 281.4,
+      "text": " which is my assignment operator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 106,
+      "start": 281.94,
+      "end": 284.2,
+      "text": " Apart from this, I got to know all these points."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 107,
+      "start": 285.06,
+      "end": 287.08,
+      "text": " And what we have to do with these points?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 108,
+      "start": 287.42,
+      "end": 289.12,
+      "text": " We have to save these points in the symbol table."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 109,
+      "start": 290.16,
+      "end": 292.52,
+      "text": " So here the symbol table is connected in this way."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 110,
+      "start": 293.6,
+      "end": 294.3,
+      "text": " What we have to do in the symbol table?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 111,
+      "start": 295.1,
+      "end": 296.14,
+      "text": " We have saved all the identifiers."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 112,
+      "start": 297.94,
+      "end": 300.42,
+      "text": " Their type, now obviously it will not be written like this."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 113,
+      "start": 300.58,
+      "end": 301.64,
+      "text": " Y is equal to 2 into X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 114,
+      "start": 302.02,
+      "end": 304.16,
+      "text": " Somewhere on this, int xy must have been written."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 115,
+      "start": 304.16,
+      "end": 305.58,
+      "text": " So what is their type?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 116,
+      "start": 306.06,
+      "end": 306.56,
+      "text": " What is their size?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 117,
+      "start": 307.14,
+      "end": 307.9,
+      "text": " What is their scope?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 118,
+      "start": 308.52,
+      "end": 311.34,
+      "text": " Apart from this, whether they have referenced further or not?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 119,
+      "start": 311.44,
+      "end": 313.74,
+      "text": " So we have saved all this information in the symbol table."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 120,
+      "start": 314.48,
+      "end": 316.88,
+      "text": " So that we can use it later on at any stage."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 121,
+      "start": 317.94,
+      "end": 319.86,
+      "text": " Then came my syntax analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 122,
+      "start": 320.2,
+      "end": 323.02,
+      "text": " Syntax analysis I told you in the recorded class,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 123,
+      "start": 323.16,
+      "end": 323.94,
+      "text": " in the first one also."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 124,
+      "start": 324.74,
+      "end": 327.3,
+      "text": " That syntax analysis is very very important."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 125,
+      "start": 327.52,
+      "end": 328.8,
+      "text": " It is a very important phase."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 126,
+      "start": 329.32,
+      "end": 330.64,
+      "text": " What actually comes here?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 127,
+      "start": 330.96,
+      "end": 331.6,
+      "text": " Parser."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 128,
+      "start": 331.6,
+      "end": 334.24,
+      "text": " What do we call this? Parser."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 129,
+      "start": 334.46,
+      "end": 335.92,
+      "text": " So who does the parsing work basically?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 130,
+      "start": 336.82,
+      "end": 337.98,
+      "text": " Syntax analysis does."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 131,
+      "start": 338.3,
+      "end": 339.76,
+      "text": " Here we are checking synthetically."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 132,
+      "start": 340.38,
+      "end": 342.0,
+      "text": " Means according to the grammar rules that I have,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 133,
+      "start": 342.28,
+      "end": 346.12,
+      "text": " we have to check whether my tokens are properly"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 134,
+      "start": 346.12,
+      "end": 348.3,
+      "text": " synthetically organized or not."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 135,
+      "start": 348.38,
+      "end": 350.44,
+      "text": " Whether there is any error inside that or not."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 136,
+      "start": 350.7,
+      "end": 352.7,
+      "text": " So we basically check this through parsing."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 137,
+      "start": 353.18,
+      "end": 354.28,
+      "text": " Here we make parse free."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 138,
+      "start": 355.26,
+      "end": 358.34,
+      "text": " And check whether the grammar is ambiguous or not."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 139,
+      "start": 358.42,
+      "end": 361.04,
+      "text": " We check all these points here in syntax analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 140,
+      "start": 361.04,
+      "end": 363.24,
+      "text": " So if I want to make this here,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 141,
+      "start": 363.56,
+      "end": 364.86,
+      "text": " if I want to convert this into parse free,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 142,
+      "start": 365.84,
+      "end": 367.4,
+      "text": " then simply where does parse free start?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 143,
+      "start": 367.86,
+      "end": 368.94,
+      "text": " From the start symbol."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 144,
+      "start": 369.4,
+      "end": 372.16,
+      "text": " So on the left side I have y, that is your identifier."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 145,
+      "start": 372.66,
+      "end": 373.92,
+      "text": " Here I have equal to."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 146,
+      "start": 374.32,
+      "end": 376.62,
+      "text": " Let's say here I have an expression e."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 147,
+      "start": 376.92,
+      "end": 378.0,
+      "text": " And how can I further write this expression?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 148,
+      "start": 380.24,
+      "end": 383.12,
+      "text": " To multiply symbol and then x."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 149,
+      "start": 383.44,
+      "end": 386.3,
+      "text": " Instead of x you can write the identifier here first."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 150,
+      "start": 387.06,
+      "end": 390.32,
+      "text": " If you write identifier, then obviously this is x."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 151,
+      "start": 390.32,
+      "end": 392.24,
+      "text": " And this is your y."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 152,
+      "start": 392.38,
+      "end": 394.78,
+      "text": " So basically here, what we are checking synthetically,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 153,
+      "start": 396.08,
+      "end": 399.56,
+      "text": " that is actually syntax analysis parsing phase."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 154,
+      "start": 399.74,
+      "end": 401.34,
+      "text": " This is a very very important phase."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 155,
+      "start": 401.64,
+      "end": 403.34,
+      "text": " So we converted it into parse free."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 156,
+      "start": 403.82,
+      "end": 405.52,
+      "text": " After that what we have here?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 157,
+      "start": 405.64,
+      "end": 407.28,
+      "text": " Means what is its output? Parse free."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 158,
+      "start": 407.68,
+      "end": 409.1,
+      "text": " Then came semantic analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 159,
+      "start": 409.5,
+      "end": 411.3,
+      "text": " Semantic analysis basically has to check"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 160,
+      "start": 411.94,
+      "end": 413.06,
+      "text": " logical kind of error."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 161,
+      "start": 413.82,
+      "end": 414.96,
+      "text": " What is the meaning of logical kind of error?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 162,
+      "start": 415.82,
+      "end": 418.5,
+      "text": " Whether the variables are declared properly or not."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 163,
+      "start": 418.5,
+      "end": 420.28,
+      "text": " That I am using x and y here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 164,
+      "start": 420.44,
+      "end": 422.38,
+      "text": " Whether they are declared or not properly?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 165,
+      "start": 422.58,
+      "end": 422.8,
+      "text": " They are declared."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 166,
+      "start": 423.16,
+      "end": 425.62,
+      "text": " Their scoping, static scoping, dynamic scoping,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 167,
+      "start": 425.78,
+      "end": 426.28,
+      "text": " what is that?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 168,
+      "start": 426.28,
+      "end": 429.7,
+      "text": " That is actually checked in the semantic analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 169,
+      "start": 429.88,
+      "end": 431.12,
+      "text": " We check logical error here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 170,
+      "start": 431.96,
+      "end": 433.0,
+      "text": " Here I will tell you a small point."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 171,
+      "start": 433.92,
+      "end": 436.06,
+      "text": " That sometimes we ask that what is divide by zero?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 172,
+      "start": 436.2,
+      "end": 437.92,
+      "text": " Let's say you are dividing a value by zero."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 173,
+      "start": 438.6,
+      "end": 441.18,
+      "text": " So whether it is checked in the semantic analysis? No."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 174,
+      "start": 441.5,
+      "end": 444.4,
+      "text": " That is actually checked during the run time."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 175,
+      "start": 444.54,
+      "end": 446.1,
+      "text": " We are talking about compile time."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 176,
+      "start": 446.1,
+      "end": 449.16,
+      "text": " So at compile time, if there is any syntax kind of error,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 177,
+      "start": 449.62,
+      "end": 451.48,
+      "text": " any lexical kind of error,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 178,
+      "start": 451.7,
+      "end": 453.16,
+      "text": " any logical kind of error,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 179,
+      "start": 453.28,
+      "end": 454.36,
+      "text": " that variables are not defined"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 180,
+      "start": 454.36,
+      "end": 456.64,
+      "text": " or their type is not mentioned properly."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 181,
+      "start": 456.94,
+      "end": 459.6,
+      "text": " So all these logical errors of yours,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 182,
+      "start": 459.7,
+      "end": 460.86,
+      "text": " they are checked here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 183,
+      "start": 461.16,
+      "end": 462.76,
+      "text": " So here we use SDT."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 184,
+      "start": 463.28,
+      "end": 465.74,
+      "text": " SDT is basically syntax directed translation."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 185,
+      "start": 466.16,
+      "end": 466.9,
+      "text": " Here what we do?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 186,
+      "start": 467.12,
+      "end": 470.74,
+      "text": " Along with this, what we do with the rules of our grammar?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 187,
+      "start": 472.1,
+      "end": 473.2,
+      "text": " We put actions."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 188,
+      "start": 473.2,
+      "end": 474.56,
+      "text": " Means according to the rule,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 189,
+      "start": 474.98,
+      "end": 476.12,
+      "text": " what action I have to perform,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 190,
+      "start": 476.34,
+      "end": 477.84,
+      "text": " what to print, whatever."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 191,
+      "start": 478.24,
+      "end": 480.92,
+      "text": " So that is basically declared here in the SDT."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 192,
+      "start": 481.28,
+      "end": 483.64,
+      "text": " After that comes your intermediate code generator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 193,
+      "start": 484.0,
+      "end": 485.84,
+      "text": " This phase is again very important."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 194,
+      "start": 486.64,
+      "end": 487.82,
+      "text": " What do we do in intermediate code generator?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 195,
+      "start": 489.16,
+      "end": 491.66,
+      "text": " Here mainly 3 address code is used."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 196,
+      "start": 491.7,
+      "end": 492.54,
+      "text": " What does it basically do?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 197,
+      "start": 492.84,
+      "end": 493.98,
+      "text": " The parse tree that comes from above,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 198,
+      "start": 494.6,
+      "end": 495.94,
+      "text": " it converts it into 3 address code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 199,
+      "start": 497.02,
+      "end": 498.98,
+      "text": " We also use postfix here,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 200,
+      "start": 499.04,
+      "end": 500.22,
+      "text": " we use DAG, it is multiple."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 201,
+      "start": 500.22,
+      "end": 504.24,
+      "text": " But one of the most important is 3 address code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 202,
+      "start": 504.48,
+      "end": 506.6,
+      "text": " This machine independent code generates."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 203,
+      "start": 507.72,
+      "end": 508.5,
+      "text": " Listen to one more point."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 204,
+      "start": 509.12,
+      "end": 510.56,
+      "text": " Here the symbol table is connected with all."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 205,
+      "start": 511.64,
+      "end": 513.14,
+      "text": " Because if I want to check any symbol,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 206,
+      "start": 513.68,
+      "end": 515.66,
+      "text": " its type, its scoping,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 207,
+      "start": 515.82,
+      "end": 516.48,
+      "text": " each and everything,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 208,
+      "start": 516.6,
+      "end": 518.32,
+      "text": " then I can check it anytime from the symbol table."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 209,
+      "start": 518.9,
+      "end": 521.18,
+      "text": " So apart from this, remember this point,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 210,
+      "start": 521.64,
+      "end": 522.4,
+      "text": " that in the compiler,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 211,
+      "start": 523.46,
+      "end": 525.5,
+      "text": " up to here, this is called front end."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 212,
+      "start": 525.62,
+      "end": 526.68,
+      "text": " What is it called basically?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 213,
+      "start": 527.16,
+      "end": 527.86,
+      "text": " It is called front end."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 214,
+      "start": 527.86,
+      "end": 530.44,
+      "text": " Means you take any platform,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 215,
+      "start": 530.74,
+      "end": 532.08,
+      "text": " let's say you have a Windows platform,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 216,
+      "start": 532.24,
+      "end": 534.86,
+      "text": " Unix, Mac, there are different platforms."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 217,
+      "start": 535.14,
+      "end": 538.08,
+      "text": " So let's assume that your story is the same up to here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 218,
+      "start": 538.56,
+      "end": 541.68,
+      "text": " So pick up the 3 address code generated by the intermediate code"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 219,
+      "start": 542.74,
+      "end": 544.58,
+      "text": " and you back end it."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 220,
+      "start": 544.66,
+      "end": 546.44,
+      "text": " We have these two things in the back end."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 221,
+      "start": 546.86,
+      "end": 547.7,
+      "text": " What does back end mean?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 222,
+      "start": 548.8,
+      "end": 550.02,
+      "text": " Whatever machine is on the back end,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 223,
+      "start": 550.12,
+      "end": 552.08,
+      "text": " let's say you generated intermediate code on the back end,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 224,
+      "start": 552.5,
+      "end": 554.58,
+      "text": " through Windows, through Windows compiler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 225,
+      "start": 555.14,
+      "end": 556.86,
+      "text": " So that same intermediate code generator,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 226,
+      "start": 556.86,
+      "end": 559.18,
+      "text": " you can use that same code on Linux"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 227,
+      "start": 559.18,
+      "end": 561.4,
+      "text": " or you can use Linux on Windows."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 228,
+      "start": 562.28,
+      "end": 564.92,
+      "text": " Because these phases are the same up to here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 229,
+      "start": 565.38,
+      "end": 567.26,
+      "text": " The story of the back end changes"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 230,
+      "start": 567.26,
+      "end": 569.44,
+      "text": " because that is a machine dependent."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 231,
+      "start": 569.56,
+      "end": 570.02,
+      "text": " It is done according to the machine."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 232,
+      "start": 571.4,
+      "end": 573.58,
+      "text": " So here if I convert it into 3 address code,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 233,
+      "start": 574.5,
+      "end": 575.74,
+      "text": " then what is 3 address code basically?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 234,
+      "start": 576.52,
+      "end": 577.5,
+      "text": " We simply use 3 address."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 235,
+      "start": 578.2,
+      "end": 581.86,
+      "text": " Like I did T1 is equal to 2 into X"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 236,
+      "start": 581.86,
+      "end": 585.88,
+      "text": " and then I put the value of T1 in Y."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 237,
+      "start": 586.38,
+      "end": 587.84,
+      "text": " Like I will tell you one more simple example."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 238,
+      "start": 589.22,
+      "end": 591.66,
+      "text": " Let's say A plus B into C."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 239,
+      "start": 591.82,
+      "end": 594.24,
+      "text": " I have to put the value of A plus B into C in Z."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 240,
+      "start": 594.9,
+      "end": 595.78,
+      "text": " So what can we do?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 241,
+      "start": 596.0,
+      "end": 599.3,
+      "text": " B into C, let's say I put the value of B into C in T1."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 242,
+      "start": 599.72,
+      "end": 602.44,
+      "text": " So there are 3 addresses, T1, B, C."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 243,
+      "start": 602.7,
+      "end": 603.46,
+      "text": " Now what will we do with the value of T1?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 244,
+      "start": 604.46,
+      "end": 607.88,
+      "text": " We will add it in 1 and let's say I saved it in T2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 245,
+      "start": 608.26,
+      "end": 609.08,
+      "text": " So there will be 3 addresses."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 246,
+      "start": 609.36,
+      "end": 611.0,
+      "text": " Maximum how many addresses can be there? 3."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 247,
+      "start": 611.3,
+      "end": 613.88,
+      "text": " And then we put the value of T2 in Z."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 248,
+      "start": 613.88,
+      "end": 616.12,
+      "text": " So in this way, what do we do in 3 address code?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 249,
+      "start": 617.16,
+      "end": 618.28,
+      "text": " Let's convert our code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 250,
+      "start": 618.86,
+      "end": 620.04,
+      "text": " Whatever parse tree I have,"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 251,
+      "start": 620.24,
+      "end": 623.18,
+      "text": " I checked all the logical errors and syntax errors."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 252,
+      "start": 623.58,
+      "end": 625.74,
+      "text": " Finally, I converted it into 3 address code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 253,
+      "start": 626.36,
+      "end": 627.56,
+      "text": " Now what do we have to do with 3 address code?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 254,
+      "start": 628.72,
+      "end": 629.38,
+      "text": " We have to optimize."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 255,
+      "start": 630.06,
+      "end": 632.14,
+      "text": " Optimization is a very very important phase."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 256,
+      "start": 632.3,
+      "end": 634.7,
+      "text": " Because somewhere you are using loops etc."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 257,
+      "start": 636.0,
+      "end": 637.4,
+      "text": " It is very important to optimize them."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 258,
+      "start": 638.62,
+      "end": 639.98,
+      "text": " Because what can be our line of code?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 259,
+      "start": 640.6,
+      "end": 640.8,
+      "text": " It can be less."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 260,
+      "start": 640.8,
+      "end": 643.8,
+      "text": " And basically we talk about local optimization here."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 261,
+      "start": 644.58,
+      "end": 645.8,
+      "text": " We talk about global optimization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 262,
+      "start": 646.36,
+      "end": 647.9,
+      "text": " What we do? We divide the code into blocks."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 263,
+      "start": 648.94,
+      "end": 651.1,
+      "text": " And inside the block is local optimization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 264,
+      "start": 651.22,
+      "end": 652.72,
+      "text": " Outside the block is global optimization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 265,
+      "start": 653.22,
+      "end": 654.36,
+      "text": " Although all these points are small."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 266,
+      "start": 654.56,
+      "end": 656.08,
+      "text": " We will come to detail later."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 267,
+      "start": 656.62,
+      "end": 659.08,
+      "text": " So here in optimization, I will tell you a small point."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 268,
+      "start": 659.86,
+      "end": 661.06,
+      "text": " Like if you want to optimize this code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 269,
+      "start": 661.98,
+      "end": 662.7,
+      "text": " So what are you doing?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 270,
+      "start": 663.0,
+      "end": 663.76,
+      "text": " You are doing 2 into X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 271,
+      "start": 664.76,
+      "end": 665.76,
+      "text": " Means you are multiplying X by 2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 272,
+      "start": 667.02,
+      "end": 669.12,
+      "text": " So here your multiplication is what?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 273,
+      "start": 669.12,
+      "end": 670.58,
+      "text": " It is a complex."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 274,
+      "start": 670.76,
+      "end": 673.72,
+      "text": " You can say that this operation is complex."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 275,
+      "start": 674.26,
+      "end": 676.16,
+      "text": " It is time consuming as compared to plus."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 276,
+      "start": 676.42,
+      "end": 677.48,
+      "text": " So you can write it like this."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 277,
+      "start": 677.8,
+      "end": 680.62,
+      "text": " T1 is equal to X plus X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 278,
+      "start": 680.74,
+      "end": 682.68,
+      "text": " Means instead of multiplying it."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 279,
+      "start": 683.0,
+      "end": 684.74,
+      "text": " You can write it as X plus X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 280,
+      "start": 685.02,
+      "end": 685.74,
+      "text": " The answer will be the same."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 281,
+      "start": 686.04,
+      "end": 687.02,
+      "text": " Let's say X value is 10."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 282,
+      "start": 687.4,
+      "end": 689.92,
+      "text": " 10 into 2 is 20. 10 plus 10 is 20."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 283,
+      "start": 690.02,
+      "end": 691.04,
+      "text": " Obviously the answer will be the same."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 284,
+      "start": 691.66,
+      "end": 692.64,
+      "text": " But what we did?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 285,
+      "start": 693.78,
+      "end": 695.74,
+      "text": " You can say that the operator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 286,
+      "start": 695.74,
+      "end": 695.84,
+      "text": " You can say that the operator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 287,
+      "start": 697.0200000000001,
+      "end": 699.02,
+      "text": " Like there is an exponentiation."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 288,
+      "start": 699.38,
+      "end": 701.14,
+      "text": " You can remove it and do multiplication."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 289,
+      "start": 701.96,
+      "end": 704.0,
+      "text": " What do you try to do by removing multiplication?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 290,
+      "start": 704.18,
+      "end": 705.44,
+      "text": " Try to convert it into plus."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 291,
+      "start": 705.68,
+      "end": 707.02,
+      "text": " So as soon as I did this."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 292,
+      "start": 707.36,
+      "end": 708.68,
+      "text": " Somewhere I got optimized."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 293,
+      "start": 709.08,
+      "end": 710.1,
+      "text": " And you can write it straight."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 294,
+      "start": 710.3,
+      "end": 711.8,
+      "text": " X plus X is equal to Y."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 295,
+      "start": 712.36,
+      "end": 713.94,
+      "text": " So we have to reduce the line of code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 296,
+      "start": 715.8000000000001,
+      "end": 716.92,
+      "text": " We optimize loops as well."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 297,
+      "start": 717.36,
+      "end": 719.08,
+      "text": " So this is the optimization phase."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 298,
+      "start": 719.54,
+      "end": 722.1,
+      "text": " After optimization, finally I got the target code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 299,
+      "start": 722.48,
+      "end": 724.14,
+      "text": " That is your machine code generation."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 300,
+      "start": 724.14,
+      "end": 725.66,
+      "text": " So it depends on the machine."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 301,
+      "start": 726.02,
+      "end": 727.42,
+      "text": " Whether it is a single accumulator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 302,
+      "start": 727.6,
+      "end": 730.46,
+      "text": " This is the funda of your computer organization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 303,
+      "start": 730.64,
+      "end": 731.44,
+      "text": " Whether it is a single accumulator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 304,
+      "start": 732.06,
+      "end": 733.36,
+      "text": " Or a stack organization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 305,
+      "start": 733.72,
+      "end": 735.04,
+      "text": " Or a register organization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 306,
+      "start": 735.2,
+      "end": 736.1,
+      "text": " We do according to that."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 307,
+      "start": 737.18,
+      "end": 738.94,
+      "text": " Let's say according to accumulator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 308,
+      "start": 739.76,
+      "end": 741.32,
+      "text": " If I do according to accumulator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 309,
+      "start": 741.6,
+      "end": 742.22,
+      "text": " Then what I will say?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 310,
+      "start": 742.72,
+      "end": 744.94,
+      "text": " Load accumulator X value."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 311,
+      "start": 745.8,
+      "end": 746.56,
+      "text": " What did I do to X value?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 312,
+      "start": 747.46,
+      "end": 748.8,
+      "text": " I loaded it in accumulator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 313,
+      "start": 749.3,
+      "end": 750.52,
+      "text": " After that, I have to do 2 into X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 314,
+      "start": 750.52,
+      "end": 751.92,
+      "text": " This is X plus X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 315,
+      "start": 752.32,
+      "end": 754.48,
+      "text": " So you can add X plus X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 316,
+      "start": 754.56,
+      "end": 756.52,
+      "text": " Or you can shift left."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 317,
+      "start": 757.0,
+      "end": 758.36,
+      "text": " See, you are multiplying any value with 2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 318,
+      "start": 759.56,
+      "end": 762.14,
+      "text": " So if you shift left once."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 319,
+      "start": 762.68,
+      "end": 764.04,
+      "text": " Then what happens automatically?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 320,
+      "start": 764.16,
+      "end": 764.78,
+      "text": " It is multiplied by 2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 321,
+      "start": 765.5,
+      "end": 766.24,
+      "text": " Getting the point or not?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 322,
+      "start": 766.48,
+      "end": 769.34,
+      "text": " So after that, you have to store the value."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 323,
+      "start": 769.7,
+      "end": 770.8,
+      "text": " You have to store the accumulator value."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 324,
+      "start": 771.52,
+      "end": 771.78,
+      "text": " In X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 325,
+      "start": 772.3,
+      "end": 772.96,
+      "text": " Sorry, in Y."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 326,
+      "start": 774.0600000000001,
+      "end": 776.12,
+      "text": " So in this way, you can write in single accumulator."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 327,
+      "start": 777.1,
+      "end": 778.64,
+      "text": " If you want to write according to register."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 328,
+      "start": 778.64,
+      "end": 779.96,
+      "text": " So here, you have to put 2 registers."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 329,
+      "start": 780.3,
+      "end": 782.72,
+      "text": " Let's say multiply R1, R2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 330,
+      "start": 782.94,
+      "end": 783.8,
+      "text": " So what will happen here?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 331,
+      "start": 783.98,
+      "end": 785.46,
+      "text": " Let's say we put value in R1, 2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 332,
+      "start": 785.92,
+      "end": 787.48,
+      "text": " In R2, we put value of X."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 333,
+      "start": 787.68,
+      "end": 789.1,
+      "text": " So we multiplied both and saved in R1."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 334,
+      "start": 789.84,
+      "end": 790.22,
+      "text": " What does this mean?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 335,
+      "start": 790.52,
+      "end": 792.86,
+      "text": " R1 is equal to R1 into R2."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 336,
+      "start": 793.14,
+      "end": 794.7,
+      "text": " So both the multiplication came in R1."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 337,
+      "start": 795.16,
+      "end": 796.04,
+      "text": " What do you do with this multiplication?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 338,
+      "start": 796.94,
+      "end": 798.82,
+      "text": " Store it in Y."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 339,
+      "start": 799.32,
+      "end": 800.24,
+      "text": " Getting the point or not?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 340,
+      "start": 800.34,
+      "end": 801.92,
+      "text": " Store the value of R1 in Y."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 341,
+      "start": 802.58,
+      "end": 804.52,
+      "text": " So in this way, we have multiple organization."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 342,
+      "start": 805.0799999999999,
+      "end": 808.04,
+      "text": " According to that, we convert it in target code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 343,
+      "start": 808.4,
+      "end": 809.94,
+      "text": " That is assembly level language."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 344,
+      "start": 810.26,
+      "end": 811.32,
+      "text": " Or machine code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 345,
+      "start": 811.42,
+      "end": 813.14,
+      "text": " So this is the main overview."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 346,
+      "start": 814.2,
+      "end": 816.84,
+      "text": " How different phases work."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 347,
+      "start": 817.24,
+      "end": 818.48,
+      "text": " How we actually perform."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 348,
+      "start": 819.1,
+      "end": 820.68,
+      "text": " Simple table is connected to all in this way."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 349,
+      "start": 821.44,
+      "end": 823.22,
+      "text": " There is one such error handler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 350,
+      "start": 824.12,
+      "end": 825.36,
+      "text": " Error handler is also connected to all."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 351,
+      "start": 826.18,
+      "end": 827.22,
+      "text": " What is the purpose of error handler?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 352,
+      "start": 828.8,
+      "end": 830.02,
+      "text": " Let's say some errors are coming."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 353,
+      "start": 830.1,
+      "end": 831.42,
+      "text": " Like if we talk about lexical analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 354,
+      "start": 832.26,
+      "end": 833.1,
+      "text": " You have put double quotes."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 355,
+      "start": 833.46,
+      "end": 834.12,
+      "text": " But you have to close double quotes."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 356,
+      "start": 834.96,
+      "end": 837.16,
+      "text": " So this is a kind of lexical analysis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 357,
+      "start": 837.38,
+      "end": 838.38,
+      "text": " You have not put parenthesis."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 358,
+      "start": 838.84,
+      "end": 840.26,
+      "text": " So syntax kind of error will come."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 359,
+      "start": 840.66,
+      "end": 843.6,
+      "text": " So how to handle those errors?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 360,
+      "start": 843.6,
+      "end": 846.36,
+      "text": " Sometimes the compiler rectifies itself."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 361,
+      "start": 847.04,
+      "end": 849.3,
+      "text": " Like if you have written int A."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 362,
+      "start": 849.58,
+      "end": 851.42,
+      "text": " Now you have put int double T."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 363,
+      "start": 851.76,
+      "end": 854.04,
+      "text": " So it automatically"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 364,
+      "start": 854.7600000000001,
+      "end": 855.92,
+      "text": " removes it somewhere."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 365,
+      "start": 856.24,
+      "end": 858.16,
+      "text": " And saves the user's time."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 366,
+      "start": 858.66,
+      "end": 860.08,
+      "text": " And in case if the compiler"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 367,
+      "start": 860.08,
+      "end": 861.38,
+      "text": " itself gets stuck somewhere."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 368,
+      "start": 861.8,
+      "end": 862.86,
+      "text": " So how to backtrack it?"
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 369,
+      "start": 863.3,
+      "end": 864.1,
+      "text": " Each and every part of the code."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 370,
+      "start": 864.1,
+      "end": 866.3,
+      "text": " Every point is taken care by the error handler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 371,
+      "start": 866.62,
+      "end": 869.94,
+      "text": " So this is all about the different phases of compiler."
+    },
+    {
+      "num": "Lec-02",
+      "title": " Phases of Compiler with examples ",
+      "id": 372,
+      "start": 870.22,
+      "end": 870.62,
+      "text": " Thank you."
+    }
+  ],
+  "text": " Hello students, welcome to Gate Smashers. In today's video I am going to explain phases of compiler. In the last video we had a syllabus discussion of compiler design. I hope you must have checked that video. So let's start today with phases of compiler. I will tell you guys, if you want to read compiler design well, each and every point, then this video is very important. Because it will make your base that what is a compiler actually? How does it work? What are the phases? And all the important points from these phases, I will cover all of them in this video. So whether you are preparing for a competitive exam, whether you are preparing for a college or university exam, this video will be very helpful for you. So let's start first. If we talk here, then I have already told you, compiler is basically used to convert high level language to the low level language. Now what is the story of high level language? High level language means, which generally we use in programming language. Like we are using C programming, C++, Python, Java. Now in that we want that I don't have to write direct machine code because writing machine code is a very complex task in itself. So what did we do for our advantage? We made proper programming languages in which we are using English characters, English words. And because of which we can easily write programs. But the computer can't understand. So what we are writing here, that is a high level language. But what the computer understands, that is a assembly language. Or you can call it machine code or you can call it low level language. So who is responsible for converting from high level to low level? Who is responsible for converting? Compiler. It is just simply like a translator. Like you use Google translator, right? To convert from one language to another language, so that the computer can understand it. Otherwise I wrote the program, you compiled it, executed it, no output. So what is the benefit of writing that program? So let's start first. First phase is lexical analysis, syntax analysis, semantic analysis, intermediate code generator, then code optimization and target code generation. I told you in syllabus that all these are actually points of your syllabus. Actually what is there in each one? You can consider it like a chapter. So see what came here first? What we have in high level language? Stream of characters. Like see you wrote any program, Hash include Iostream or Hash include stdo, after that you wrote int main, any program, to find out sum, x plus y is equal to c, printf sum. So whatever program you wrote, first of all we provide high level language in lexical analysis. Even before lexical analysis, there is preprocessing funda. What does preprocessor basically do? It removes header files etc. So after that when this pure high level language comes on lexical analysis, so what do we give it? What is the input in this? Stream of characters, which we write in the program. And what does it generate in the output? It creates stream of tokens here. I will tell you as an example here. Let's say I am writing any simple statement, instead of doing the whole program, there is a single statement, let's say y is equal to 2 into x. y is equal to 2 into x. Now let's say this statement is written in high level language. I put this in lexical analysis. So what does it have to do? It has to convert it into tokens. So what will y become in itself? A token, you can also call it an identifier. What is equal here? Assignment. What is 2 here? Constant. What is star here? Operator. And what is x here? Identifier. Getting the point? So what does it have to do? It has to divide it into 5 tokens. So as soon as it is divided into a stream of tokens, this is basically the work of lexical analysis. Apart from this, there are comments, they have to be removed. There are white spaces, there are blank spaces in between, they have to be removed. So all this work is of lexical analysis. This is called lexeme. We use this terminology here. Although we will discuss it in detail one by one. So here you see a basic, if you are asked normally somewhere, then at least you can tell this thing. So you can also call it a scanner. You can also call it a tokenizer. Here we use basically finite automata. We use DFA and NFA to create the characters to tokens. Convert character to tokens. So here my tokens will be converted. Identifiers came. Along with the identifiers, I got to know which is my assignment operator. Apart from this, I got to know all these points. And what we have to do with these points? We have to save these points in the symbol table. So here the symbol table is connected in this way. What we have to do in the symbol table? We have saved all the identifiers. Their type, now obviously it will not be written like this. Y is equal to 2 into X. Somewhere on this, int xy must have been written. So what is their type? What is their size? What is their scope? Apart from this, whether they have referenced further or not? So we have saved all this information in the symbol table. So that we can use it later on at any stage. Then came my syntax analysis. Syntax analysis I told you in the recorded class, in the first one also. That syntax analysis is very very important. It is a very important phase. What actually comes here? Parser. What do we call this? Parser. So who does the parsing work basically? Syntax analysis does. Here we are checking synthetically. Means according to the grammar rules that I have, we have to check whether my tokens are properly synthetically organized or not. Whether there is any error inside that or not. So we basically check this through parsing. Here we make parse free. And check whether the grammar is ambiguous or not. We check all these points here in syntax analysis. So if I want to make this here, if I want to convert this into parse free, then simply where does parse free start? From the start symbol. So on the left side I have y, that is your identifier. Here I have equal to. Let's say here I have an expression e. And how can I further write this expression? To multiply symbol and then x. Instead of x you can write the identifier here first. If you write identifier, then obviously this is x. And this is your y. So basically here, what we are checking synthetically, that is actually syntax analysis parsing phase. This is a very very important phase. So we converted it into parse free. After that what we have here? Means what is its output? Parse free. Then came semantic analysis. Semantic analysis basically has to check logical kind of error. What is the meaning of logical kind of error? Whether the variables are declared properly or not. That I am using x and y here. Whether they are declared or not properly? They are declared. Their scoping, static scoping, dynamic scoping, what is that? That is actually checked in the semantic analysis. We check logical error here. Here I will tell you a small point. That sometimes we ask that what is divide by zero? Let's say you are dividing a value by zero. So whether it is checked in the semantic analysis? No. That is actually checked during the run time. We are talking about compile time. So at compile time, if there is any syntax kind of error, any lexical kind of error, any logical kind of error, that variables are not defined or their type is not mentioned properly. So all these logical errors of yours, they are checked here. So here we use SDT. SDT is basically syntax directed translation. Here what we do? Along with this, what we do with the rules of our grammar? We put actions. Means according to the rule, what action I have to perform, what to print, whatever. So that is basically declared here in the SDT. After that comes your intermediate code generator. This phase is again very important. What do we do in intermediate code generator? Here mainly 3 address code is used. What does it basically do? The parse tree that comes from above, it converts it into 3 address code. We also use postfix here, we use DAG, it is multiple. But one of the most important is 3 address code. This machine independent code generates. Listen to one more point. Here the symbol table is connected with all. Because if I want to check any symbol, its type, its scoping, each and everything, then I can check it anytime from the symbol table. So apart from this, remember this point, that in the compiler, up to here, this is called front end. What is it called basically? It is called front end. Means you take any platform, let's say you have a Windows platform, Unix, Mac, there are different platforms. So let's assume that your story is the same up to here. So pick up the 3 address code generated by the intermediate code and you back end it. We have these two things in the back end. What does back end mean? Whatever machine is on the back end, let's say you generated intermediate code on the back end, through Windows, through Windows compiler. So that same intermediate code generator, you can use that same code on Linux or you can use Linux on Windows. Because these phases are the same up to here. The story of the back end changes because that is a machine dependent. It is done according to the machine. So here if I convert it into 3 address code, then what is 3 address code basically? We simply use 3 address. Like I did T1 is equal to 2 into X and then I put the value of T1 in Y. Like I will tell you one more simple example. Let's say A plus B into C. I have to put the value of A plus B into C in Z. So what can we do? B into C, let's say I put the value of B into C in T1. So there are 3 addresses, T1, B, C. Now what will we do with the value of T1? We will add it in 1 and let's say I saved it in T2. So there will be 3 addresses. Maximum how many addresses can be there? 3. And then we put the value of T2 in Z. So in this way, what do we do in 3 address code? Let's convert our code. Whatever parse tree I have, I checked all the logical errors and syntax errors. Finally, I converted it into 3 address code. Now what do we have to do with 3 address code? We have to optimize. Optimization is a very very important phase. Because somewhere you are using loops etc. It is very important to optimize them. Because what can be our line of code? It can be less. And basically we talk about local optimization here. We talk about global optimization. What we do? We divide the code into blocks. And inside the block is local optimization. Outside the block is global optimization. Although all these points are small. We will come to detail later. So here in optimization, I will tell you a small point. Like if you want to optimize this code. So what are you doing? You are doing 2 into X. Means you are multiplying X by 2. So here your multiplication is what? It is a complex. You can say that this operation is complex. It is time consuming as compared to plus. So you can write it like this. T1 is equal to X plus X. Means instead of multiplying it. You can write it as X plus X. The answer will be the same. Let's say X value is 10. 10 into 2 is 20. 10 plus 10 is 20. Obviously the answer will be the same. But what we did? You can say that the operator. You can say that the operator. Like there is an exponentiation. You can remove it and do multiplication. What do you try to do by removing multiplication? Try to convert it into plus. So as soon as I did this. Somewhere I got optimized. And you can write it straight. X plus X is equal to Y. So we have to reduce the line of code. We optimize loops as well. So this is the optimization phase. After optimization, finally I got the target code. That is your machine code generation. So it depends on the machine. Whether it is a single accumulator. This is the funda of your computer organization. Whether it is a single accumulator. Or a stack organization. Or a register organization. We do according to that. Let's say according to accumulator. If I do according to accumulator. Then what I will say? Load accumulator X value. What did I do to X value? I loaded it in accumulator. After that, I have to do 2 into X. This is X plus X. So you can add X plus X. Or you can shift left. See, you are multiplying any value with 2. So if you shift left once. Then what happens automatically? It is multiplied by 2. Getting the point or not? So after that, you have to store the value. You have to store the accumulator value. In X. Sorry, in Y. So in this way, you can write in single accumulator. If you want to write according to register. So here, you have to put 2 registers. Let's say multiply R1, R2. So what will happen here? Let's say we put value in R1, 2. In R2, we put value of X. So we multiplied both and saved in R1. What does this mean? R1 is equal to R1 into R2. So both the multiplication came in R1. What do you do with this multiplication? Store it in Y. Getting the point or not? Store the value of R1 in Y. So in this way, we have multiple organization. According to that, we convert it in target code. That is assembly level language. Or machine code. So this is the main overview. How different phases work. How we actually perform. Simple table is connected to all in this way. There is one such error handler. Error handler is also connected to all. What is the purpose of error handler? Let's say some errors are coming. Like if we talk about lexical analysis. You have put double quotes. But you have to close double quotes. So this is a kind of lexical analysis. You have not put parenthesis. So syntax kind of error will come. So how to handle those errors? Sometimes the compiler rectifies itself. Like if you have written int A. Now you have put int double T. So it automatically removes it somewhere. And saves the user's time. And in case if the compiler itself gets stuck somewhere. So how to backtrack it? Each and every part of the code. Every point is taken care by the error handler. So this is all about the different phases of compiler. Thank you."
+}

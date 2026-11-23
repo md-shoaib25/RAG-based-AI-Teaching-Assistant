@@ -1,0 +1,941 @@
+{
+  "chunks": [
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 0,
+      "start": 6.700000000000002,
+      "end": 8.86,
+      "text": " Hello students, welcome to Gate Smashers."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 1,
+      "start": 8.98,
+      "end": 12.22,
+      "text": " In today's video I am going to explain questions on lexical analysis."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 2,
+      "start": 12.84,
+      "end": 15.8,
+      "text": " We discussed about lexical analysis phase in the last video"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 3,
+      "start": 15.8,
+      "end": 20.18,
+      "text": " in which how lexical analysis works, how we do tokenization."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 4,
+      "start": 21.04,
+      "end": 23.24,
+      "text": " Each and every point is told to you in that."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 5,
+      "start": 23.58,
+      "end": 26.28,
+      "text": " If you have not checked that video then do check it once"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 6,
+      "start": 26.28,
+      "end": 29.44,
+      "text": " then you come to this video because in this video I am explaining"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 7,
+      "start": 30.0,
+      "end": 32.56,
+      "text": " some important points, some important questions"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 8,
+      "start": 32.56,
+      "end": 34.64,
+      "text": " which are very important specially for competitive exams"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 9,
+      "start": 35.400000000000006,
+      "end": 38.88,
+      "text": " because many times in exam questions come on lexical analysis"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 10,
+      "start": 38.88,
+      "end": 43.24,
+      "text": " that you must have been given some program, you will be asked how many tokens are there."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 11,
+      "start": 43.42,
+      "end": 46.9,
+      "text": " So in this way we have some questions like this question number 1."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 12,
+      "start": 47.4,
+      "end": 50.08,
+      "text": " In question number 1, what is the specialty of this question?"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 13,
+      "start": 50.42,
+      "end": 53.14,
+      "text": " You can see here int main bracket is here."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 14,
+      "start": 53.62,
+      "end": 56.98,
+      "text": " Now see maximum students will stop here after seeing this question"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 15,
+      "start": 56.98,
+      "end": 61.4,
+      "text": " and in option somewhere it may be that you cannot solve this question"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 16,
+      "start": 61.4,
+      "end": 63.26,
+      "text": " or you cannot convert in tokens."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 17,
+      "start": 63.62,
+      "end": 66.12,
+      "text": " So maximum students will give this answer to this question"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 18,
+      "start": 66.97999999999999,
+      "end": 70.4,
+      "text": " but actually guys I will tell you that what is the work of lexical analysis?"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 19,
+      "start": 71.6,
+      "end": 75.36,
+      "text": " To convert stream of characters in tokens,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 20,
+      "start": 76.2,
+      "end": 79.82,
+      "text": " making sense is not its work, what is the sense being made?"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 21,
+      "start": 80.38,
+      "end": 84.1,
+      "text": " This syntax, the next phase of syntax analysis will discuss."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 22,
+      "start": 84.86,
+      "end": 88.58,
+      "text": " So here see, if we talk about int main, then what is your int?"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 23,
+      "start": 89.18,
+      "end": 92.44,
+      "text": " This is your first token, then main is your second token,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 24,
+      "start": 92.72,
+      "end": 95.24,
+      "text": " now these will become your third and fourth token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 25,
+      "start": 96.04,
+      "end": 100.28,
+      "text": " You don't have to get stuck in this that this is given in reverse brackets, this is that, nothing."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 26,
+      "start": 100.66,
+      "end": 106.62,
+      "text": " So here I have 4 tokens, 1, 2, 3, 4, after that what I have here, 5th token is here."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 27,
+      "start": 107.16,
+      "end": 111.89999999999999,
+      "text": " Now what we have next? 6th token is here, 7th, 8th, 9th, 10th, 11th."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 28,
+      "start": 112.14,
+      "end": 117.4,
+      "text": " Getting the point? 4 tokens are up with me, 5th is 6th, 7th, 8th, 9th, 10th, 11th."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 29,
+      "start": 117.72,
+      "end": 124.72,
+      "text": " 11th will be up to here, after that 12th, 13th, 14th, 15th, 16th, 17th, 18th."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 30,
+      "start": 124.88,
+      "end": 131.36,
+      "text": " How many are up to here? 18th, then 19th printf, then 20th this one is mine, open braces."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 31,
+      "start": 131.8,
+      "end": 138.9,
+      "text": " After that from here to here what happened to me? 21th and then finally this is mine, 22nd, 23rd"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 32,
+      "start": 138.9,
+      "end": 142.66,
+      "text": " and then this is 24th and finally 25th. Getting the point?"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 33,
+      "start": 142.76,
+      "end": 146.54,
+      "text": " And in last there is also a bracket, so here you will call it 26th token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 34,
+      "start": 147.36,
+      "end": 153.82,
+      "text": " So in this question what is your main learning? Main learning is that if you are given a program like this,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 35,
+      "start": 154.48,
+      "end": 157.42,
+      "text": " then guys you don't have to stop at all, you have to do it normally."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 36,
+      "start": 158.08,
+      "end": 162.08,
+      "text": " Now many times you get such questions like this, see question number 2 is given here,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 37,
+      "start": 162.56,
+      "end": 167.1,
+      "text": " main bracket, same question is given here. There is a very important learning in this question."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 38,
+      "start": 167.1,
+      "end": 171.9,
+      "text": " See here you know the main one is 1, 2, 3, 4, here 4 tokens are there,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 39,
+      "start": 172.26,
+      "end": 175.58,
+      "text": " after that it is 5th, then equal to 6th, this is 7th."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 40,
+      "start": 175.66,
+      "end": 179.28,
+      "text": " Till B I think everyone is clear that how many tokens are being made till B, 7."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 41,
+      "start": 179.68,
+      "end": 184.02,
+      "text": " After that see here plus, plus you will feel that it is 8th token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 42,
+      "start": 184.36,
+      "end": 190.54,
+      "text": " Guys always keep in mind that some symbols are like this, some operators are like this"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 43,
+      "start": 190.54,
+      "end": 195.04,
+      "text": " or some operators are like this, where somewhere you have to check the next symbol also."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 44,
+      "start": 195.04,
+      "end": 202.84,
+      "text": " Like if we talk about plus, then plus is used like unary operator and it is also used like binary operator."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 45,
+      "start": 203.58,
+      "end": 207.34,
+      "text": " Like if I write A and B here and here of plus, means you are writing A and B as plus."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 46,
+      "start": 207.88,
+      "end": 212.3,
+      "text": " If I write plus twice means what you are doing actually, you are using it like unary."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 47,
+      "start": 213.56,
+      "end": 220.22,
+      "text": " So here never call it 8th after seeing this plus, check next from it, so which is next from it? Plus."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 48,
+      "start": 220.22,
+      "end": 224.88,
+      "text": " So means these two plus plus together will make 8th token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 49,
+      "start": 224.88,
+      "end": 228.94,
+      "text": " After that see plus came, now after plus check again which is minus."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 50,
+      "start": 229.08,
+      "end": 235.18,
+      "text": " So plus minus is not together, so means plus is 8th, this is 9th, after that minus."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 51,
+      "start": 235.48,
+      "end": 240.68,
+      "text": " In case of minus again same thing, minus is used like binary and unary, so after seeing minus alone"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 52,
+      "start": 241.22,
+      "end": 247.0,
+      "text": " don't say token quickly, this is actually mixture of both, means here minus and minus twice."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 53,
+      "start": 247.0,
+      "end": 251.38,
+      "text": " So means you have to call it combined token, that is token number 10."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 54,
+      "start": 251.74,
+      "end": 257.08,
+      "text": " After that again minus minus came, token number 11, then plus plus came, token number 12."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 55,
+      "start": 257.44,
+      "end": 260.28,
+      "text": " Then after that see carefully, what is after plus? Equal to."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 56,
+      "start": 260.4,
+      "end": 264.7,
+      "text": " So after plus equal to is also combined token, token number 13."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 57,
+      "start": 264.82,
+      "end": 269.48,
+      "text": " How? Like we write A plus is equal to 10."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 58,
+      "start": 270.18,
+      "end": 276.74,
+      "text": " So means whatever A value is equal to A plus 10, whatever A value add 10 to it and store it."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 59,
+      "start": 277.0,
+      "end": 282.52,
+      "text": " Means A plus, here if I am writing plus and equal to, it is also combinedly used as a token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 60,
+      "start": 282.96,
+      "end": 286.28,
+      "text": " After that this token number 14, then what is this token number? 15."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 61,
+      "start": 286.44,
+      "end": 289.82,
+      "text": " Guys I think it is getting clear to you, A equal to plus."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 62,
+      "start": 289.92,
+      "end": 295.2,
+      "text": " Here don't stop after seeing only plus, you have to give combined token number to both plus"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 63,
+      "start": 295.2,
+      "end": 297.14,
+      "text": " not to give separate token number to both."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 64,
+      "start": 297.6,
+      "end": 302.54,
+      "text": " Then after that if we talk about printf, then printf is clear to you, this token number 16,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 65,
+      "start": 302.54,
+      "end": 304.34,
+      "text": " this token number is 17."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 66,
+      "start": 304.72,
+      "end": 310.02,
+      "text": " Now see carefully, double quotes are starting here, double quotes started here but did not end."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 67,
+      "start": 310.38,
+      "end": 314.38,
+      "text": " See double quotes started here but double commas are not ending here."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 68,
+      "start": 314.74,
+      "end": 320.2,
+      "text": " So if they are not ending then means it will stop here only because it will not get next token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 69,
+      "start": 321.44,
+      "end": 326.34,
+      "text": " So if I put double quote here, then you can say that 17 will be here,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 70,
+      "start": 326.8,
+      "end": 331.52,
+      "text": " this 18 will be yours, then 19, 20, 21, 2, 3, 4 and this 5."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 71,
+      "start": 331.52,
+      "end": 340.0,
+      "text": " Then total will be 25 tokens, but if double commas are given here and it did not end double here,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 72,
+      "start": 340.22,
+      "end": 343.9,
+      "text": " then means you can say stop here only, it will not go ahead."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 73,
+      "start": 344.34,
+      "end": 347.38,
+      "text": " So this is what the next case of the tokenization."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 74,
+      "start": 347.82,
+      "end": 352.9,
+      "text": " Remember all these points, many times this type of question comes in exam."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 75,
+      "start": 353.04,
+      "end": 359.04,
+      "text": " Next if we talk about main, same question is here but here again you will get to learn something new."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 76,
+      "start": 359.64,
+      "end": 364.66,
+      "text": " That is what, see here first if we talk about main, token number 1, 2, 3, 4,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 77,
+      "start": 364.9,
+      "end": 368.7,
+      "text": " this is 4, 5, 6, 7, 8, 9, till here there is no problem."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 78,
+      "start": 369.24,
+      "end": 373.38,
+      "text": " After that this 10, 11, 12, this whole 13 and this 40."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 79,
+      "start": 373.64,
+      "end": 374.62,
+      "text": " Getting the point? Simple."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 80,
+      "start": 375.84,
+      "end": 380.26,
+      "text": " See, I will tell you one more small point, like I just told you that if plus is yours,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 81,
+      "start": 380.68,
+      "end": 384.14,
+      "text": " then do not give token after seeing plus, when to make token,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 82,
+      "start": 384.38,
+      "end": 385.62,
+      "text": " do check the next symbol of plus."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 83,
+      "start": 386.47999999999996,
+      "end": 389.52,
+      "text": " Many times we ask in this way that which of the following token"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 84,
+      "start": 389.52,
+      "end": 393.44,
+      "text": " we can say without checking next symbol that yes it is a token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 85,
+      "start": 393.76,
+      "end": 397.42,
+      "text": " So like if I give you semicolon or simple comma,"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 86,
+      "start": 397.72,
+      "end": 403.76,
+      "text": " then in this you do not need to check next symbol, you can say it is a token by seeing it."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 87,
+      "start": 404.08,
+      "end": 407.52,
+      "text": " But in case of plus, no. In case of printf, no."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 88,
+      "start": 407.76,
+      "end": 411.58,
+      "text": " Somewhere in minus case, no. In case of equal to, no."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 89,
+      "start": 411.66,
+      "end": 413.56,
+      "text": " Because after equal to there can be one more equal to."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 90,
+      "start": 413.56,
+      "end": 417.46,
+      "text": " So getting the point? So this is equal to assignment and double equal to means"
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 91,
+      "start": 417.46,
+      "end": 419.72,
+      "text": " somewhere it is comparing, so you have to check there combinedly."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 92,
+      "start": 421.6,
+      "end": 423.54,
+      "text": " Next if we talk here, so it came till 14."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 93,
+      "start": 424.28,
+      "end": 428.42,
+      "text": " After that see guys, here in between int there is a gap."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 94,
+      "start": 428.58,
+      "end": 430.36,
+      "text": " What is in between int? There is a gap."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 95,
+      "start": 430.46,
+      "end": 436.5,
+      "text": " So somewhere here after 14 this is my 15 and this t will become 16."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 96,
+      "start": 437.18,
+      "end": 441.14,
+      "text": " Now the same point of sense that sir int is int, you put space in between."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 97,
+      "start": 441.14,
+      "end": 446.14,
+      "text": " So whatever you put, you do not have to check sense here, you have to make a simple token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 98,
+      "start": 446.84,
+      "end": 449.78,
+      "text": " So overall if I would have written int together, then it would have become one token."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 99,
+      "start": 450.28,
+      "end": 453.34,
+      "text": " But int is different, t is different, so this is 15, this is 16."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 100,
+      "start": 453.68,
+      "end": 456.5,
+      "text": " After that see this is 17, 18, 19, 20."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 101,
+      "start": 456.6,
+      "end": 462.1,
+      "text": " So here after 16, 17, 18, 19 and this is 20."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 102,
+      "start": 462.2,
+      "end": 463.56,
+      "text": " So how many tokens will be made? 20."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 103,
+      "start": 463.86,
+      "end": 466.14,
+      "text": " After that again, see here 20 first."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 104,
+      "start": 466.86,
+      "end": 469.56,
+      "text": " After that see this is a gap, so this is your AR."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 105,
+      "start": 469.56,
+      "end": 473.3,
+      "text": " CH is different and AR will be different, it will become 22nd."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 106,
+      "start": 473.54,
+      "end": 477.06,
+      "text": " Then 3rd, 4th, this is the whole 5th and this is 6th."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 107,
+      "start": 477.1,
+      "end": 479.78,
+      "text": " So how many will be made in total? 26 tokens will be made here."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 108,
+      "start": 480.16,
+      "end": 483.38,
+      "text": " Then see, in between int here a comment is put."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 109,
+      "start": 483.78,
+      "end": 488.9,
+      "text": " You know this point that always the lexical analysis will remove the comment and convert it in a gap."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 110,
+      "start": 489.58,
+      "end": 495.7,
+      "text": " Means this comment will be removed here and by removing this comment we will consider it as a gap."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 111,
+      "start": 496.44,
+      "end": 505.68,
+      "text": " So after 26 this is 27 and then this is your 28, 9, 30, 31, 32, 33."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 112,
+      "start": 505.88,
+      "end": 508.94,
+      "text": " Getting the point? So in this way you have to calculate the tokens."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 113,
+      "start": 510.12,
+      "end": 514.94,
+      "text": " All these points I am telling you guys, specially in competitive exam questions come like this."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 114,
+      "start": 515.5,
+      "end": 520.24,
+      "text": " If you ask in college, university also, then I think all these points are clear to you now."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 115,
+      "start": 520.64,
+      "end": 524.06,
+      "text": " So in this way you have to solve the questions carefully. Thank you."
+    },
+    {
+      "num": "Lec-04",
+      "title": " Token Count using Lexical Analysis ",
+      "id": 116,
+      "start": 525.7,
+      "end": 526.16,
+      "text": " Thank you."
+    }
+  ],
+  "text": " Hello students, welcome to Gate Smashers. In today's video I am going to explain questions on lexical analysis. We discussed about lexical analysis phase in the last video in which how lexical analysis works, how we do tokenization. Each and every point is told to you in that. If you have not checked that video then do check it once then you come to this video because in this video I am explaining some important points, some important questions which are very important specially for competitive exams because many times in exam questions come on lexical analysis that you must have been given some program, you will be asked how many tokens are there. So in this way we have some questions like this question number 1. In question number 1, what is the specialty of this question? You can see here int main bracket is here. Now see maximum students will stop here after seeing this question and in option somewhere it may be that you cannot solve this question or you cannot convert in tokens. So maximum students will give this answer to this question but actually guys I will tell you that what is the work of lexical analysis? To convert stream of characters in tokens, making sense is not its work, what is the sense being made? This syntax, the next phase of syntax analysis will discuss. So here see, if we talk about int main, then what is your int? This is your first token, then main is your second token, now these will become your third and fourth token. You don't have to get stuck in this that this is given in reverse brackets, this is that, nothing. So here I have 4 tokens, 1, 2, 3, 4, after that what I have here, 5th token is here. Now what we have next? 6th token is here, 7th, 8th, 9th, 10th, 11th. Getting the point? 4 tokens are up with me, 5th is 6th, 7th, 8th, 9th, 10th, 11th. 11th will be up to here, after that 12th, 13th, 14th, 15th, 16th, 17th, 18th. How many are up to here? 18th, then 19th printf, then 20th this one is mine, open braces. After that from here to here what happened to me? 21th and then finally this is mine, 22nd, 23rd and then this is 24th and finally 25th. Getting the point? And in last there is also a bracket, so here you will call it 26th token. So in this question what is your main learning? Main learning is that if you are given a program like this, then guys you don't have to stop at all, you have to do it normally. Now many times you get such questions like this, see question number 2 is given here, main bracket, same question is given here. There is a very important learning in this question. See here you know the main one is 1, 2, 3, 4, here 4 tokens are there, after that it is 5th, then equal to 6th, this is 7th. Till B I think everyone is clear that how many tokens are being made till B, 7. After that see here plus, plus you will feel that it is 8th token. Guys always keep in mind that some symbols are like this, some operators are like this or some operators are like this, where somewhere you have to check the next symbol also. Like if we talk about plus, then plus is used like unary operator and it is also used like binary operator. Like if I write A and B here and here of plus, means you are writing A and B as plus. If I write plus twice means what you are doing actually, you are using it like unary. So here never call it 8th after seeing this plus, check next from it, so which is next from it? Plus. So means these two plus plus together will make 8th token. After that see plus came, now after plus check again which is minus. So plus minus is not together, so means plus is 8th, this is 9th, after that minus. In case of minus again same thing, minus is used like binary and unary, so after seeing minus alone don't say token quickly, this is actually mixture of both, means here minus and minus twice. So means you have to call it combined token, that is token number 10. After that again minus minus came, token number 11, then plus plus came, token number 12. Then after that see carefully, what is after plus? Equal to. So after plus equal to is also combined token, token number 13. How? Like we write A plus is equal to 10. So means whatever A value is equal to A plus 10, whatever A value add 10 to it and store it. Means A plus, here if I am writing plus and equal to, it is also combinedly used as a token. After that this token number 14, then what is this token number? 15. Guys I think it is getting clear to you, A equal to plus. Here don't stop after seeing only plus, you have to give combined token number to both plus not to give separate token number to both. Then after that if we talk about printf, then printf is clear to you, this token number 16, this token number is 17. Now see carefully, double quotes are starting here, double quotes started here but did not end. See double quotes started here but double commas are not ending here. So if they are not ending then means it will stop here only because it will not get next token. So if I put double quote here, then you can say that 17 will be here, this 18 will be yours, then 19, 20, 21, 2, 3, 4 and this 5. Then total will be 25 tokens, but if double commas are given here and it did not end double here, then means you can say stop here only, it will not go ahead. So this is what the next case of the tokenization. Remember all these points, many times this type of question comes in exam. Next if we talk about main, same question is here but here again you will get to learn something new. That is what, see here first if we talk about main, token number 1, 2, 3, 4, this is 4, 5, 6, 7, 8, 9, till here there is no problem. After that this 10, 11, 12, this whole 13 and this 40. Getting the point? Simple. See, I will tell you one more small point, like I just told you that if plus is yours, then do not give token after seeing plus, when to make token, do check the next symbol of plus. Many times we ask in this way that which of the following token we can say without checking next symbol that yes it is a token. So like if I give you semicolon or simple comma, then in this you do not need to check next symbol, you can say it is a token by seeing it. But in case of plus, no. In case of printf, no. Somewhere in minus case, no. In case of equal to, no. Because after equal to there can be one more equal to. So getting the point? So this is equal to assignment and double equal to means somewhere it is comparing, so you have to check there combinedly. Next if we talk here, so it came till 14. After that see guys, here in between int there is a gap. What is in between int? There is a gap. So somewhere here after 14 this is my 15 and this t will become 16. Now the same point of sense that sir int is int, you put space in between. So whatever you put, you do not have to check sense here, you have to make a simple token. So overall if I would have written int together, then it would have become one token. But int is different, t is different, so this is 15, this is 16. After that see this is 17, 18, 19, 20. So here after 16, 17, 18, 19 and this is 20. So how many tokens will be made? 20. After that again, see here 20 first. After that see this is a gap, so this is your AR. CH is different and AR will be different, it will become 22nd. Then 3rd, 4th, this is the whole 5th and this is 6th. So how many will be made in total? 26 tokens will be made here. Then see, in between int here a comment is put. You know this point that always the lexical analysis will remove the comment and convert it in a gap. Means this comment will be removed here and by removing this comment we will consider it as a gap. So after 26 this is 27 and then this is your 28, 9, 30, 31, 32, 33. Getting the point? So in this way you have to calculate the tokens. All these points I am telling you guys, specially in competitive exam questions come like this. If you ask in college, university also, then I think all these points are clear to you now. So in this way you have to solve the questions carefully. Thank you. Thank you."
+}
