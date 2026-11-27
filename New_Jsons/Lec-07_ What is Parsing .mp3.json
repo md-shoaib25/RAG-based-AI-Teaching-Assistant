@@ -1,0 +1,285 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 7.04,
+               "end": 33.88,
+               "text": " Hello friends, Welcome to Gate Smashers  In today's video I am going to explain what is parsing and types of parsers  So first of all we will talk about what is the parsing  Parsing is a process of deriving string from a given grammar  So see where does the story start  We had discussed before about lexical analysis that is the first phase of the compiler  Now what output did lexical analysis give?  It gave output stream of tokens"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 33.88,
+               "end": 55.12,
+               "text": " It took characters and converted them into stream of tokens  Now to whom will this stream of tokens go?  Stream of tokens will go to the parser  Which phase is this? Syntax analysis phase  In which we check sense  What do we check? Sense  What does sense mean?  Means the string that I have, the tokens that I have"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 55.12,
+               "end": 76.48,
+               "text": " Whether they belong to a proper grammar or not  Means we have, like if we talk in normal language  You wrote a sentence in English  Do we have to check grammatically or not?  That is it written according to the grammar rule or not?  We are doing the same thing here  So syntax analysis gave me stream of tokens  Now what am I checking those stream of tokens?"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 77.82,
+               "end": 98.7,
+               "text": " I am checking them synthetically  And for that I use the parser  So what does the parser do?  Whatever grammar the parser has given us  On the basis of that grammar, what will it do?  It will derive or you can also say  That the string that we have, it will check that string  Whether that string belongs to that particular grammar or not"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 98.7,
+               "end": 111.9,
+               "text": " Getting the point?  So who does it use here?  It uses the parse tree  What will the parse tree make?  We call it syntax tree  We also call it derivation tree  There are different names  So we use the tree method here"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 111.9,
+               "end": 127.44,
+               "text": " So we will make a tree  And on the basis of that tree we will check  We will scan it one by one  And then we will know whether our string belongs to our grammar or not  And which grammar are we using?  Cfg  Note this point  That is context free grammar we use here"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 127.44,
+               "end": 145.22,
+               "text": " So now see the parser is one of the most important phases  Among all the phases  Your parser is the most important phase  Now the parsing phase  These parsers are our software components  Which actually executes the parsing  So we use it in two ways  There is top down parser"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 145.22,
+               "end": 160.96,
+               "text": " There is bottom up parser  Top down parser  Then further we have two ways  Recursive descent and non recursive descent  In non recursive descent we have LL1  We also call it predictive parser  Guys, whatever point I am telling you  Keep noting"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 160.96,
+               "end": 175.28,
+               "text": " What do we call it?  We also call it predictive parser  In which we use?  In this we use  LL1 table  Means we will make a parsing table here  It is a very important point guys  It is very important"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 175.28,
+               "end": 187.2,
+               "text": " LL1  If you get the most questions  That is based on the LL1  Now if we talk here  This LL1  I am giving you a basic introduction  So here in L  This L"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 187.2,
+               "end": 199.72,
+               "text": " Means the L on the left side  What is it actually?  This is what?  We scan your left to right  To whom?  To the input string  Whatever my string is  As soon as I have taken any string here"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 199.72,
+               "end": 217.16,
+               "text": " Means we will scan it left to right  We will check whether it is properly passed  By a parser or not  And what does the second L tell here?  That we use the leftmost derivation  Who do we use?  Leftmost derivation  So here guys I will tell you"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 217.16,
+               "end": 228.28,
+               "text": " That leftmost derivation  Rightmost derivation  Ambiguous grammar  Unambiguous grammar  Left recursion  Right recursion  Non-deterministic  I will explain all these points one by one"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 228.28,
+               "end": 240.12,
+               "text": " Because these terms are being used here  What is this 1 telling?  That we look ahead  One symbol  Means we are looking ahead  To whom?  We check only one symbol one by one  So this is our LL1"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 240.12,
+               "end": 253.76,
+               "text": " Then we have bottom up parser  In bottom up parser we have a category  One LRK  And one operator precedence  Now this LRK  Further we have LR0  And LR1  This is called canonical items"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 253.76,
+               "end": 268.14,
+               "text": " Here LR0 finds canonical items  Here LR1 finds canonical items  Now I will tell you here  That it will come to your mind  What is the fund of this canonical item?  When we will do this in detail  Then it will be clear to you  What I am telling right now"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 268.14,
+               "end": 280.54,
+               "text": " Just note it  Put it in your mind  And write it in the copy  Now here LR0  If we talk about LR0  LR0 is further categorized  LR0 and SLR1  LR0 again very important"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 280.54,
+               "end": 291.34,
+               "text": " Like LR1 is important  LR0  SLR1  Simple LR  This is called simple LR  Now see the full form of this LR  What is LR basically?  In this also we scan left to right"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 291.98,
+               "end": 306.74,
+               "text": " Whatever input string will be there  We will scan it left to right  And what is this R telling?  Right most derivation  Here we use right most derivation  But we use in reverse order  Why do we do reverse order?  Because it is bottom up"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 306.74,
+               "end": 322.12,
+               "text": " In top down we go from root  Because our tree is like this  What do we do in that tree basically?  From root to child in top down  And in bottom up  The leaf node  You can say  From the child"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 322.12,
+               "end": 332.8,
+               "text": " Where do we go?  We go to the start  So that is the bottom up  So it uses right most derivation in reverse order  By doing this  All points will be clear to you  Simple LR  LALR"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 332.8,
+               "end": 342.58,
+               "text": " Very important  CLR  Very important  So we have this LALR  It is very important  Look ahead LR  And this CLR  Canonical LR"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 343.18,
+               "end": 357.84,
+               "text": " And if we talk about its power  So note this point here also  As we go this way  The power increases  As CLR1 is the most powerful parser  In these four  Okay  It is more powerful than LL1"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 359.18,
+               "end": 372.48,
+               "text": " But for now  Note only this point  So by doing this  I will make you do all the parsers in detail  Guys I will tell you  In compiler  Only parser is a topic  Where students get confused"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 372.48,
+               "end": 385.32,
+               "text": " They find it a little tough  Actually there are a lot of steps to remember  Okay  Otherwise there is nothing  It is a very easy topic  But we will see it one by one  Now if we talk about operator precedence  There is a very important point in this"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 385.32,
+               "end": 402.42,
+               "text": " That this is the only such parser  Which works on some unambiguous grammar  Meaning to say  It works on both unambiguous and ambiguous  Otherwise all the other parsers  Work on unambiguous grammar  There should not be ambiguity in grammar  So the same point I told you earlier"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 402.42,
+               "end": 417.12,
+               "text": " What is ambiguous  What is unambiguous  What is leftmost derivation  What is rightmost derivation  What is left factoring  Apart from this if we talk  What is left recursion  What is right recursion"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 417.68,
+               "end": 434.0,
+               "text": " Guys I will cover all these points  In the next videos  Because without these  Parsing will not come in detail  So instead of telling everything in one video  We will discuss these points one by one  So all these are categorization of parsing  See here I will tell you with a small example"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 435.12,
+               "end": 446.76,
+               "text": " Like you have to make this string  Id  Multiply  Id plus Id  And here I have been given grammar  What I have of this grammar  Production rules  If we give numbering to these rules"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 446.76,
+               "end": 457.08,
+               "text": " Like this is rule number 1  I change the color  Let's say this is rule number 1  This is rule number 2  This is rule number 3  This is rule number 4  This is rule number 5  Means there are production rules"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 457.08,
+               "end": 471.12,
+               "text": " That which rule to apply  How to apply  We have to check here  So if we make Id into Id plus Id  I will show you top down or bottom up one by one  Because first you should know LMD and RMD  Leftmost and rightmost  So here I am just telling you a basic science"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 471.12,
+               "end": 486.32,
+               "text": " Like I have S  I make it here  Let's say I have S  So what did we do to S  T plus S  Means I have  Start symbol  We always do with start symbol"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 487.36,
+               "end": 498.14,
+               "text": " So I started with start symbol  So I wrote rule number 1  T plus S  Getting the point  Now what we have to do here  Through this T plus S  What I have to make  So what I have to do"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 498.14,
+               "end": 512.8,
+               "text": " What I wrote further to this T  I used rule number 3 further  That is Id into T  What did I use  Id into T  Means you want to make it like this  Make it like this  Means I opened it like this"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 512.8,
+               "end": 524.42,
+               "text": " Using rule number 3  This S  I wrote this S further  T means I used production number 2  T  And this T further  What did I do  I used production number 4"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 524.42,
+               "end": 534.12,
+               "text": " So this T into Id  And this T into Id  Because what is my Id here  Terminal  What do I have here for the rest  Non terminal  Variables  But what is my Id"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 534.12,
+               "end": 544.56,
+               "text": " Terminal  So see  Now if you scan here  So see first Id came  Then it crossed  Means Id came first  Then you saw who  Multiply symbol"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 544.56,
+               "end": 555.16,
+               "text": " Then Id came again  Okay  And what did I get after that  After that my plus came  So I wrote plus  And finally after plus  Which terminal did I get again  Id"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 555.16,
+               "end": 567.82,
+               "text": " So this is how we have to  Find out whether this particular  String belongs to the grammar or not  So it belongs  And how to make parse tree  How to make syntax tree  You also got an idea  Now we will talk in detail"
+          },
+          {
+               "num": "Lec-07",
+               "title": " What is Parsing ",
+               "strt": 567.82,
+               "end": 575.82,
+               "text": " About LMD and RMD  And then further  Clear all these points  So this is all about  The categorization of the parser  Thank you"
+          }
+     ],
+     "text": " Hello friends, Welcome to Gate Smashers In today's video I am going to explain what is parsing and types of parsers So first of all we will talk about what is the parsing Parsing is a process of deriving string from a given grammar So see where does the story start We had discussed before about lexical analysis that is the first phase of the compiler Now what output did lexical analysis give? It gave output stream of tokens It took characters and converted them into stream of tokens Now to whom will this stream of tokens go? Stream of tokens will go to the parser Which phase is this? Syntax analysis phase In which we check sense What do we check? Sense What does sense mean? Means the string that I have, the tokens that I have Whether they belong to a proper grammar or not Means we have, like if we talk in normal language You wrote a sentence in English Do we have to check grammatically or not? That is it written according to the grammar rule or not? We are doing the same thing here So syntax analysis gave me stream of tokens Now what am I checking those stream of tokens? I am checking them synthetically And for that I use the parser So what does the parser do? Whatever grammar the parser has given us On the basis of that grammar, what will it do? It will derive or you can also say That the string that we have, it will check that string Whether that string belongs to that particular grammar or not Getting the point? So who does it use here? It uses the parse tree What will the parse tree make? We call it syntax tree We also call it derivation tree There are different names So we use the tree method here So we will make a tree And on the basis of that tree we will check We will scan it one by one And then we will know whether our string belongs to our grammar or not And which grammar are we using? Cfg Note this point That is context free grammar we use here So now see the parser is one of the most important phases Among all the phases Your parser is the most important phase Now the parsing phase These parsers are our software components Which actually executes the parsing So we use it in two ways There is top down parser There is bottom up parser Top down parser Then further we have two ways Recursive descent and non recursive descent In non recursive descent we have LL1 We also call it predictive parser Guys, whatever point I am telling you Keep noting What do we call it? We also call it predictive parser In which we use? In this we use LL1 table Means we will make a parsing table here It is a very important point guys It is very important LL1 If you get the most questions That is based on the LL1 Now if we talk here This LL1 I am giving you a basic introduction So here in L This L Means the L on the left side What is it actually? This is what? We scan your left to right To whom? To the input string Whatever my string is As soon as I have taken any string here Means we will scan it left to right We will check whether it is properly passed By a parser or not And what does the second L tell here? That we use the leftmost derivation Who do we use? Leftmost derivation So here guys I will tell you That leftmost derivation Rightmost derivation Ambiguous grammar Unambiguous grammar Left recursion Right recursion Non-deterministic I will explain all these points one by one Because these terms are being used here What is this 1 telling? That we look ahead One symbol Means we are looking ahead To whom? We check only one symbol one by one So this is our LL1 Then we have bottom up parser In bottom up parser we have a category One LRK And one operator precedence Now this LRK Further we have LR0 And LR1 This is called canonical items Here LR0 finds canonical items Here LR1 finds canonical items Now I will tell you here That it will come to your mind What is the fund of this canonical item? When we will do this in detail Then it will be clear to you What I am telling right now Just note it Put it in your mind And write it in the copy Now here LR0 If we talk about LR0 LR0 is further categorized LR0 and SLR1 LR0 again very important Like LR1 is important LR0 SLR1 Simple LR This is called simple LR Now see the full form of this LR What is LR basically? In this also we scan left to right Whatever input string will be there We will scan it left to right And what is this R telling? Right most derivation Here we use right most derivation But we use in reverse order Why do we do reverse order? Because it is bottom up In top down we go from root Because our tree is like this What do we do in that tree basically? From root to child in top down And in bottom up The leaf node You can say From the child Where do we go? We go to the start So that is the bottom up So it uses right most derivation in reverse order By doing this All points will be clear to you Simple LR LALR Very important CLR Very important So we have this LALR It is very important Look ahead LR And this CLR Canonical LR And if we talk about its power So note this point here also As we go this way The power increases As CLR1 is the most powerful parser In these four Okay It is more powerful than LL1 But for now Note only this point So by doing this I will make you do all the parsers in detail Guys I will tell you In compiler Only parser is a topic Where students get confused They find it a little tough Actually there are a lot of steps to remember Okay Otherwise there is nothing It is a very easy topic But we will see it one by one Now if we talk about operator precedence There is a very important point in this That this is the only such parser Which works on some unambiguous grammar Meaning to say It works on both unambiguous and ambiguous Otherwise all the other parsers Work on unambiguous grammar There should not be ambiguity in grammar So the same point I told you earlier What is ambiguous What is unambiguous What is leftmost derivation What is rightmost derivation What is left factoring Apart from this if we talk What is left recursion What is right recursion Guys I will cover all these points In the next videos Because without these Parsing will not come in detail So instead of telling everything in one video We will discuss these points one by one So all these are categorization of parsing See here I will tell you with a small example Like you have to make this string Id Multiply Id plus Id And here I have been given grammar What I have of this grammar Production rules If we give numbering to these rules Like this is rule number 1 I change the color Let's say this is rule number 1 This is rule number 2 This is rule number 3 This is rule number 4 This is rule number 5 Means there are production rules That which rule to apply How to apply We have to check here So if we make Id into Id plus Id I will show you top down or bottom up one by one Because first you should know LMD and RMD Leftmost and rightmost So here I am just telling you a basic science Like I have S I make it here Let's say I have S So what did we do to S T plus S Means I have Start symbol We always do with start symbol So I started with start symbol So I wrote rule number 1 T plus S Getting the point Now what we have to do here Through this T plus S What I have to make So what I have to do What I wrote further to this T I used rule number 3 further That is Id into T What did I use Id into T Means you want to make it like this Make it like this Means I opened it like this Using rule number 3 This S I wrote this S further T means I used production number 2 T And this T further What did I do I used production number 4 So this T into Id And this T into Id Because what is my Id here Terminal What do I have here for the rest Non terminal Variables But what is my Id Terminal So see Now if you scan here So see first Id came Then it crossed Means Id came first Then you saw who Multiply symbol Then Id came again Okay And what did I get after that After that my plus came So I wrote plus And finally after plus Which terminal did I get again Id So this is how we have to Find out whether this particular String belongs to the grammar or not So it belongs And how to make parse tree How to make syntax tree You also got an idea Now we will talk in detail About LMD and RMD And then further Clear all these points So this is all about The categorization of the parser Thank you"
+}

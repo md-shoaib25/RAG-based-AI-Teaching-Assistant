@@ -1,0 +1,117 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 7.200000000000002,
+               "end": 35.54,
+               "text": " Hello students, welcome to Gate Smashers.  In today's video I am going to explain Lexical Analysis.  And in this video we will discuss all the important points related to Lexical Analysis  which will be very beneficial for your competitive exams, even for your college and university exams.  So guys quickly like the video, subscribe to the channel if you have not done it yet.  And please press the bell button so that you get all the latest notifications.  So let's start with Lexical Analysis.  So what did I tell you in the last video, in phases of compiler,"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 36.81999999999999,
+               "end": 73.9,
+               "text": " that the first phase of Lexical Analysis, what does it actually take as input?  It takes as input stream of characters.  Whatever we are writing in high level programming, what does it take as a?  It will pick up as a stream of characters and it converts every character, every value in which?  In tokens, means what does it give as output? It gives output to tokens.  So here we call this concept, this process as tokenization.  And the process, the program which is actually dividing in tokens,  we call it as lexer in technical term, we call it tokenizer, we call it scanner."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 74.44,
+               "end": 99.24,
+               "text": " Guys these small points are important, specially in competitive exams.  Because they come in theory, so at least you should know.  So here see, in tokenization what are we doing?  We are dividing our whole program in tokens.  So in tokens, which all do we get? First comes identifier.  If we talk about identifier, then what is identifier?  Which is actually defined by programmer.  What is identifier? Which is actually defined by programmer."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 100.54,
+               "end": 131.16,
+               "text": " Like x, y, a, b, int a, int y.  Those x, y variables, that is what a kind of identifier.  Then we get separator, punctuators.  Like these brackets, open, close, all these braces,  which we are using to separate.  Then we get keywords, which are already defined in programming language.  Like take your int, here take main, or then auto,  if else, while, all these come as keywords."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 131.6,
+               "end": 161.82,
+               "text": " Then operators, operators means operators are like your this, less than, greater than, plus.  What are all these operators?  Then constant, which we call literals.  Constant means, like I have used 20, 30,  true, false we use logically many times, that is what a kind of constant.  And then apart from this we get special characters.  Special characters like ampersand we use or dollar if we are using somewhere.  Or any special character if we are using, then that will come in this."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 162.1,
+               "end": 186.86,
+               "text": " So what does it actually do? It will pick up the whole program as an input.  One by one it will divide it into tokens.  And I have written the category of tokens here.  So here if we see from the point of view of this program,  then where will A and B go?  A and B will come in your identifier.  Just for example I am telling you,  see in separator, these open braces, closed, curly, all these are in your separator."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 187.28,
+               "end": 220.64,
+               "text": " Which will come in the keyword?  In keyword you get int, if, return, else, main, all these are your keywords.  In operator see, this less than came, or assignment equal to came,  all these will come somewhere in your operator.  If we talk about constant, then we are giving values like 20, 30, this is your constant.  And special character we are using here, special we are not using here, so no problem.  This is just a categorization of the tokenization.  And all the identifiers here will be saved in my symbol table according to their type,"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 220.64,
+               "end": 244.9,
+               "text": " according to their size, so that we can use them later.  So this is a basic story of your tokenization,  the first phase of lexical analysis, it is a very important phase.  And the second thing that comes here is give error messages.  Error messages means the program we have written,  here we are not talking about any syntax error,  we are not talking about any meaning, we are not talking about any logic.  Simple we have, which error messages come?"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 244.96,
+               "end": 274.36,
+               "text": " Related to lexical, means we call it lexing.  What is called lexing, which is taking as input here,  all these are called lexing and it will convert it into tokens.  So here like exceeding length, exceeding length means you took a variable  and took the name of the variable so big or defined the name of the function so big,  exceeding length, so that is a kind of exceeding length.  Or you have assigned a value like int a is equal to,  now you know int is of 2 bytes, in that if you assign such a big value,"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 275.1,
+               "end": 307.7,
+               "text": " then somewhere it will show an error message.  Unmatched string, means let's say you have written printf here  or like here after semicolon you have put hash,  which string has come in between, here somewhere you have used illegal character,  or if we talk about unmatched string,  let's say I have started the comment here, did not end the comment,  so if you did not end the comment, then it means it is a kind of unmatched string.  So these are the examples of the messages which are printed by the lexical analysis during the error."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 308.28,
+               "end": 343.08,
+               "text": " Then we have eliminate, what does it eliminate?  It will eliminate my comments because we don't count them in tokens.  Apart from this if we talk about tab, blank space, new line,  it removes all these, removes these from here and then counts the tokens.  So I will tell you with example that how the tokens are actually counted.  So the basic story is, many times in college, university exam you get to know the basic story,  that what is the basic story. Now in competitive exam mainly comes that  convert it in tokens, so if we convert in tokens, then what is my first token? Int."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 343.24,
+               "end": 391.84,
+               "text": " What is the first token? Int. Second token? Main. Third? This. Fourth? This.  Are you getting the point? First became int, second token became main, third open, fourth closed.  So 4 are here, then fifth became this one. After that I told you this will be removed.  This is what a comment, so neglect comment here. After that my sixth became this,  seventh this, eighth this, ninth this became this. Then after that tenth this, 11, 12, 13, 14.  So how many became till here? 14. See 5 were here, then int came 6, a7 became this,  equal to 8, then this 20 became 9, 20 became 9, then this became 10,  this comma in between, comma is also separator, so comma. Then after that b,"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 391.84,
+               "end": 442.22,
+               "text": " identifier became different, then equal to 30, constant, literal became different,  then semicolon, separator became different. So 14 became, after that here I got if,  that is what? 15, then 16, 17, 18, 19, 20. Getting the point? Then 21 became my return,  22, 23, 24, 25. Getting the point? So 25 became till here, then 26, 27, 28, 9, 30, 31 and 32.  So how many became till here? 32 tokens, you can show them like this,  you just have to count the tokens, count it in any way you want, you got the idea.  So the identifier went in that, the separator, the keyword, according to that it will divide it.  So this total is 32. Similarly let's say one more question has come,"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 442.68,
+               "end": 481.72,
+               "text": " in competitive exam this is the same question, guys, it has come 3 to 4 times.  So see, it is the same question, coming 3 to 4 times means somewhere or the other  question comes on tokenization. So see here printf, printf became the first token,  then my separator came here, braces on, 2. Then after that see, here an important point,  keep in mind guys, this double column we have put here, these double commas are starting,  so whatever value is there in double comma, sometimes students count it.  No, don't count this, whatever you have in double commas,  we count this whole as one, we count this whole as single."
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 482.38,
+               "end": 526.92,
+               "text": " Means if we go on the longest string, then what is the longest string made here?  Printf became first one, then it opened, second, and in double commas,  what we call the whole, consider one single token, don't count it separately,  otherwise answer is wrong. After that comma came, this is 4th, 5th, 6th, 7th, 8th, 9th, 10th.  Getting the point? So total how many are made here? 10 tokens are made here.  So this is a basic funda of lexical analysis phase and in this we use,  in this we have, apart from this note a small point, in this we use what?  Finite automata. So whether you use DFA or NFA, this is actually application of the DFA and NFA,"
+          },
+          {
+               "num": "Lec-03",
+               "title": " Lexical Analysis in Compiler Design with Examples(360P)",
+               "strt": 526.92,
+               "end": 547.1,
+               "text": " application of finite automata that it converts any program, any particular program in tokens.  So here many times you are asked which machine we use, so you can say DFA and NFA  or you can simply say finite automata can be used for defining the tokens. Thank you."
+          }
+     ],
+     "text": " Hello students, welcome to Gate Smashers. In today's video I am going to explain Lexical Analysis. And in this video we will discuss all the important points related to Lexical Analysis which will be very beneficial for your competitive exams, even for your college and university exams. So guys quickly like the video, subscribe to the channel if you have not done it yet. And please press the bell button so that you get all the latest notifications. So let's start with Lexical Analysis. So what did I tell you in the last video, in phases of compiler, that the first phase of Lexical Analysis, what does it actually take as input? It takes as input stream of characters. Whatever we are writing in high level programming, what does it take as a? It will pick up as a stream of characters and it converts every character, every value in which? In tokens, means what does it give as output? It gives output to tokens. So here we call this concept, this process as tokenization. And the process, the program which is actually dividing in tokens, we call it as lexer in technical term, we call it tokenizer, we call it scanner. Guys these small points are important, specially in competitive exams. Because they come in theory, so at least you should know. So here see, in tokenization what are we doing? We are dividing our whole program in tokens. So in tokens, which all do we get? First comes identifier. If we talk about identifier, then what is identifier? Which is actually defined by programmer. What is identifier? Which is actually defined by programmer. Like x, y, a, b, int a, int y. Those x, y variables, that is what a kind of identifier. Then we get separator, punctuators. Like these brackets, open, close, all these braces, which we are using to separate. Then we get keywords, which are already defined in programming language. Like take your int, here take main, or then auto, if else, while, all these come as keywords. Then operators, operators means operators are like your this, less than, greater than, plus. What are all these operators? Then constant, which we call literals. Constant means, like I have used 20, 30, true, false we use logically many times, that is what a kind of constant. And then apart from this we get special characters. Special characters like ampersand we use or dollar if we are using somewhere. Or any special character if we are using, then that will come in this. So what does it actually do? It will pick up the whole program as an input. One by one it will divide it into tokens. And I have written the category of tokens here. So here if we see from the point of view of this program, then where will A and B go? A and B will come in your identifier. Just for example I am telling you, see in separator, these open braces, closed, curly, all these are in your separator. Which will come in the keyword? In keyword you get int, if, return, else, main, all these are your keywords. In operator see, this less than came, or assignment equal to came, all these will come somewhere in your operator. If we talk about constant, then we are giving values like 20, 30, this is your constant. And special character we are using here, special we are not using here, so no problem. This is just a categorization of the tokenization. And all the identifiers here will be saved in my symbol table according to their type, according to their size, so that we can use them later. So this is a basic story of your tokenization, the first phase of lexical analysis, it is a very important phase. And the second thing that comes here is give error messages. Error messages means the program we have written, here we are not talking about any syntax error, we are not talking about any meaning, we are not talking about any logic. Simple we have, which error messages come? Related to lexical, means we call it lexing. What is called lexing, which is taking as input here, all these are called lexing and it will convert it into tokens. So here like exceeding length, exceeding length means you took a variable and took the name of the variable so big or defined the name of the function so big, exceeding length, so that is a kind of exceeding length. Or you have assigned a value like int a is equal to, now you know int is of 2 bytes, in that if you assign such a big value, then somewhere it will show an error message. Unmatched string, means let's say you have written printf here or like here after semicolon you have put hash, which string has come in between, here somewhere you have used illegal character, or if we talk about unmatched string, let's say I have started the comment here, did not end the comment, so if you did not end the comment, then it means it is a kind of unmatched string. So these are the examples of the messages which are printed by the lexical analysis during the error. Then we have eliminate, what does it eliminate? It will eliminate my comments because we don't count them in tokens. Apart from this if we talk about tab, blank space, new line, it removes all these, removes these from here and then counts the tokens. So I will tell you with example that how the tokens are actually counted. So the basic story is, many times in college, university exam you get to know the basic story, that what is the basic story. Now in competitive exam mainly comes that convert it in tokens, so if we convert in tokens, then what is my first token? Int. What is the first token? Int. Second token? Main. Third? This. Fourth? This. Are you getting the point? First became int, second token became main, third open, fourth closed. So 4 are here, then fifth became this one. After that I told you this will be removed. This is what a comment, so neglect comment here. After that my sixth became this, seventh this, eighth this, ninth this became this. Then after that tenth this, 11, 12, 13, 14. So how many became till here? 14. See 5 were here, then int came 6, a7 became this, equal to 8, then this 20 became 9, 20 became 9, then this became 10, this comma in between, comma is also separator, so comma. Then after that b, identifier became different, then equal to 30, constant, literal became different, then semicolon, separator became different. So 14 became, after that here I got if, that is what? 15, then 16, 17, 18, 19, 20. Getting the point? Then 21 became my return, 22, 23, 24, 25. Getting the point? So 25 became till here, then 26, 27, 28, 9, 30, 31 and 32. So how many became till here? 32 tokens, you can show them like this, you just have to count the tokens, count it in any way you want, you got the idea. So the identifier went in that, the separator, the keyword, according to that it will divide it. So this total is 32. Similarly let's say one more question has come, in competitive exam this is the same question, guys, it has come 3 to 4 times. So see, it is the same question, coming 3 to 4 times means somewhere or the other question comes on tokenization. So see here printf, printf became the first token, then my separator came here, braces on, 2. Then after that see, here an important point, keep in mind guys, this double column we have put here, these double commas are starting, so whatever value is there in double comma, sometimes students count it. No, don't count this, whatever you have in double commas, we count this whole as one, we count this whole as single. Means if we go on the longest string, then what is the longest string made here? Printf became first one, then it opened, second, and in double commas, what we call the whole, consider one single token, don't count it separately, otherwise answer is wrong. After that comma came, this is 4th, 5th, 6th, 7th, 8th, 9th, 10th. Getting the point? So total how many are made here? 10 tokens are made here. So this is a basic funda of lexical analysis phase and in this we use, in this we have, apart from this note a small point, in this we use what? Finite automata. So whether you use DFA or NFA, this is actually application of the DFA and NFA, application of finite automata that it converts any program, any particular program in tokens. So here many times you are asked which machine we use, so you can say DFA and NFA or you can simply say finite automata can be used for defining the tokens. Thank you."
+}

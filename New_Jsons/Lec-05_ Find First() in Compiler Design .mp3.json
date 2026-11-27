@@ -1,0 +1,320 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 7.159999999999999,
+               "end": 31.26,
+               "text": " Hello students, welcome to Great Smashers.  In today's video I am going to explain how to find first and follow of a given grammar.  Means the grammar is given to you,  from that grammar I have to find out first and follow.  So in this video we will talk first about how to find first  and why it is important to find out first and follow.  Because whether you talk about top down parser or bottom up parser,  in top down LL1 is very very important."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 31.66,
+               "end": 57.84,
+               "text": " And if we talk about bottom up parser then there is LR, LALR, SLRC, LR.  There somewhere you need to find out how to find out first and follow.  It is very important.  Means you can say that in compiler,  one of the most important topic on parsing is how to find first and follow.  So I am going to tell you from a very simple point.  Students are very confused in this topic but nothing is there.  It is a logical question."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 57.98,
+               "end": 83.02,
+               "text": " Like in your reasoning there are questions about blood relation.  That what do you think about your mother's brother's daughter's mother?  Means I think these questions are like that,  like blood relation, logical reasoning.  So I am telling you as an example.  Like what is first of a?  First of a contains all terminals present in the first place of every string derived by a.  Means if I have to find out any variable,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 83.8,
+               "end": 101.54,
+               "text": " generally finding out variable is somewhere main task.  Because what is your first of terminal?  Terminal is there.  Means to find out first of any terminal means that terminal is itself.  And if you have epsilon,  Guys I have written epsilon many times,  it looks like E,  so that's why I have denoted it like this."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 101.98,
+               "end": 113.04,
+               "text": " What will be the first of epsilon?  Epsilon is there.  Remember these two points.  So what is the third thing?  Variable.  So we find out the variable.  Always in grammar,  whatever grammar has been given,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 113.6,
+               "end": 129.4,
+               "text": " you have to focus on the left hand side first.  So in the left hand side,  like I have given earlier S.  So if I have to find out S first,  then see what S is deriving.  Here we are saying that whatever the strings derived by a,  means whatever my variable will be,  what is it deriving?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 129.7,
+               "end": 143.66,
+               "text": " So see, one is deriving ABC,  and what is deriving here?  Deriving DEF,  and what is deriving here?  GHI.  So these three strings you can say,  it is deriving.  So find out the first of these three strings."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 144.1,
+               "end": 153.48,
+               "text": " So first means,  if you find out the first of ABC,  then guys, can you see?  It is small, small ABC.  Means what is this?  Terminal.  So this terminal,  means to find out the first of this ABC,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 154.44,
+               "end": 166.32,
+               "text": " means A will come.  Similarly, if we talk about DEF,  so what is DEF here?  Again terminal.  So to find out the first of this DEF,  means D will come.  Similarly GHI.  If you have to find out the first of GHI,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 166.32,
+               "end": 178.78,
+               "text": " then which is the first symbol in this?  G.  So means G will come.  So you can find out like this.  So what is the first of S?  A is made from this.  Getting the point?  From this, A is made."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 179.04,
+               "end": 190.18,
+               "text": " From this, D is made.  And from this, G is made.  So this is how you have to find the first.  It is very simple.  Let's discuss some more examples.  Like here is a grammar given,  ABC, capital guys,  always denotes the variable."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 191.22,
+               "end": 206.42,
+               "text": " And small always denotes the terminal.  Okay?  By default, we use this nomenclature.  GHI, JKL, all these are given to us.  Now always start with a smaller thing.  Means what you can easily see.  Write what you can see directly.  Like if I have to write D first,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 207.12,
+               "end": 221.16,
+               "text": " then you know what D derives.  D.  Always all the variables in the left-hand side,  now you know this is context-free grammar,  so in context-free grammar,  what will always happen on the left-hand side?  There will be only a single variable.  So see the corresponding of each left-hand side."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 221.16,
+               "end": 232.38,
+               "text": " See D what is deriving?  Small d means terminal.  So what will be the first of d?  First of small d.  So what is the first of small d?  It is terminal only,  means it will be d only.  Similarly, what will be the first of b?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 232.94,
+               "end": 240.38,
+               "text": " Whatever b derives,  what is deriving?  Small b.  And what is small b?  Terminal.  Means what will be the first of small b?  It will be first.  See a."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 240.9,
+               "end": 251.92,
+               "text": " What is a deriving?  Small a, small b, and small c.  They are different.  One a, one b, and one c.  So what will be its first?  One is deriving a,  first of a is a.  One is deriving b,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 252.52,
+               "end": 260.34,
+               "text": " first of b is b.  One is deriving c,  so what will be the first of c?  C.  Getting the point?  Because it is small,  means it is terminal.  Now we come to capital,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 260.6,
+               "end": 272.64,
+               "text": " means we come to S.  So see S,  what is deriving?  One is deriving capital ABC here.  Now see,  it is a very important point guys.  Capital ABC means first of S.  How will you say this?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 273.08,
+               "end": 290.38,
+               "text": " First of S is first of A.  Means you can denote it like this.  See I am showing here.  First of S will be first of ABC.  First of F will be first of ABC.  And first of ABC means,  which is the first?  Your capital A."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 290.64,
+               "end": 301.6,
+               "text": " So it has a transitive property,  transitive property.  So we have to put the same transitive property.  What is first of S?  First of ABC.  And what is first of ABC?  Capital A.  So what will be first of S?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 302.08,
+               "end": 314.8,
+               "text": " First of A.  So see what is first of A?  We have just derived first of A,  first of ABC.  So means what will be first of S?  ABC.  Getting the point?  It is a very simple point."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 315.24,
+               "end": 324.5,
+               "text": " What is first of A?  First of this.  What is first of S?  First of capital A.  And we have derived first of capital A,  ABC.  So means what is S?  ABC."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 324.9,
+               "end": 335.58,
+               "text": " Second,  second is also a string.  You have three options.  So first option is done.  In second option,  see all these are terminals.  So which is your first among these?  Small g, so write it straight."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 335.58,
+               "end": 348.42,
+               "text": " After that, see from this,  j, small j means your terminal.  So this is your ABC,  g, j.  So what is your first of capital S?  So this is how you have to solve it.  If we talk about S,  see this,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 349.26,
+               "end": 361.16,
+               "text": " S goes to ABC.  See this question carefully.  This is a very important question guys.  This type of question comes mostly in competitive exams.  Capital ABC.  You can see the clear cut.  This is epsilon, epsilon, epsilon.  Now see, first of all,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 361.58,
+               "end": 377.42,
+               "text": " write the clear cut that you can see.  So see, you can see the clear cut of C.  One is E, one is F, and one is epsilon.  See simple.  E, so E is deriving, so first of E.  F is deriving, so first of F.  Epsilon is deriving, so first of epsilon.  What is it?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 377.84,
+               "end": 388.88,
+               "text": " Epsilon.  That's it.  Now similarly, take out B.  C, D, and epsilon.  Similarly, take out A.  A, B, epsilon.  You have to take it out.  It is visible directly, it is easy."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 389.34,
+               "end": 404.16,
+               "text": " But the important point you have to learn here,  that is how to find the first of S.  Now see guys, check very carefully.  What will be the first of S?  First of ABC.  Means what is this?  It is a variable.  Now what is the first of A here?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 404.58,
+               "end": 421.24,
+               "text": " You have to find out the first of A here.  So guys, see carefully.  First of S is equal to first of A.  And what is first of A?  A, B, epsilon.  So guys, you can write A, B directly.  Means first of A, you know, A, B, epsilon.  So obviously, if you put A here,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 421.24,
+               "end": 434.86,
+               "text": " A will come.  If you put B, B will come.  So A also came.  But when you put epsilon,  see guys, A has epsilon also.  So you don't have to write epsilon here.  In S, you don't have to write epsilon at the start.  You have to put epsilon."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 436.9,
+               "end": 451.22,
+               "text": " Put epsilon here.  So if you put epsilon, what is left now?  BC is left.  What is left?  BC is left because this is epsilon, this is phi.  So now what is your meaning?  First of S, first of A was there.  Now first of S is first of B."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 451.22,
+               "end": 463.62,
+               "text": " So put value of B.  Means first C is made, D is made.  Now epsilon.  Then put epsilon in its place.  Very important point and last point is  nothing else in first.  Put epsilon.  What is left?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 463.92,
+               "end": 479.66,
+               "text": " Capital C.  What is this? Capital C.  So capital C, again you see, E, F, epsilon.  So one E came, one F came.  Put epsilon.  When you put epsilon, what will be left overall?  Epsilon will be left.  So means this whole A, B, C, D, E, F, epsilon."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 479.66,
+               "end": 496.92,
+               "text": " What is this whole? First of S.  Getting the point?  Yes, if in A, epsilon, let's say if this epsilon was not here,  then you would have done simply up to AB.  Then there is no need to solve.  Similarly, let's say if epsilon was not here,  then you would have put AB epsilon.  Means A, B, C, D would have been made."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 497.32,
+               "end": 510.78,
+               "text": " Then it would not have been made further.  So as far as epsilon is there, keep putting it.  And keep taking it out till the end.  This is a very very important point.  Similarly, last minute, see more.  Let's say grammar is given.  First of all, easy.  The one that is clearly visible to you first,"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 511.02,
+               "end": 525.8,
+               "text": " see here first of E is first of T.  So first you have to take out T.  First of T is first of F.  So guys, first you do this.  First of all, take out F.  Why? Because most of the things are depending on it.  So if you take out first of F, what will it be?  One is ID."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 525.94,
+               "end": 541.82,
+               "text": " What is ID here?  Terminal.  ID.  And second, see open braces E.  Open braces means, what is this terminal of yours?  So see here ID and one open braces E.  So first of ID, ID.  First of open braces E, open braces."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 542.06,
+               "end": 554.72,
+               "text": " That is the point.  Now see T dash.  If we talk about T dash, one epsilon and one plus.  Epsilon is clearly visible here.  Plus, plus write directly here.  That's it.  See like this, T.  What will be the first of T?"
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 554.96,
+               "end": 566.52,
+               "text": " What is the first of F?  So we have taken out the first of F.  That is ID and open parenthesis.  So take ID and open parenthesis.  Put it.  Getting the point?  First of E dash.  First of E dash."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 566.52,
+               "end": 576.16,
+               "text": " First of E dash.  See what is the terminal?  Star.  So write star directly.  Second, first of E dash.  What is here?  Epsilon.  So write epsilon directly here."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 576.56,
+               "end": 590.38,
+               "text": " That's it.  All came.  Last is E.  What is the first of E?  First of E is first of T.  So what do we have first of T?  First of T is we have ID and open parenthesis.  So ID and open parenthesis."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 590.8,
+               "end": 604.22,
+               "text": " That's it.  Now here just listen to the last point.  If here in T, what was first of E?  First of T.  Now in T, let's say ID and open parenthesis.  Let's say that if for example,  just I am telling you for example.  Note this first."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 604.94,
+               "end": 616.0,
+               "text": " This is all.  But if here let's say epsilon was there.  Just for example.  So what you do?  Put epsilon here.  So then we get E dash first.  So what was E dash first?  Star and epsilon."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 616.14,
+               "end": 631.36,
+               "text": " So star comes.  Then you put epsilon.  So answer becomes epsilon.  Means if epsilon comes,  then put it and get the first of next.  So this is how you have to find the first.  Means you have covered all the cases.  There is nothing outside first."
+          },
+          {
+               "num": "Lec-05",
+               "title": " Find First() in Compiler Design ",
+               "strt": 632.24,
+               "end": 635.52,
+               "text": " So this is all about the how to find the first.  Thank you."
+          }
+     ],
+     "text": " Hello students, welcome to Great Smashers. In today's video I am going to explain how to find first and follow of a given grammar. Means the grammar is given to you, from that grammar I have to find out first and follow. So in this video we will talk first about how to find first and why it is important to find out first and follow. Because whether you talk about top down parser or bottom up parser, in top down LL1 is very very important. And if we talk about bottom up parser then there is LR, LALR, SLRC, LR. There somewhere you need to find out how to find out first and follow. It is very important. Means you can say that in compiler, one of the most important topic on parsing is how to find first and follow. So I am going to tell you from a very simple point. Students are very confused in this topic but nothing is there. It is a logical question. Like in your reasoning there are questions about blood relation. That what do you think about your mother's brother's daughter's mother? Means I think these questions are like that, like blood relation, logical reasoning. So I am telling you as an example. Like what is first of a? First of a contains all terminals present in the first place of every string derived by a. Means if I have to find out any variable, generally finding out variable is somewhere main task. Because what is your first of terminal? Terminal is there. Means to find out first of any terminal means that terminal is itself. And if you have epsilon, Guys I have written epsilon many times, it looks like E, so that's why I have denoted it like this. What will be the first of epsilon? Epsilon is there. Remember these two points. So what is the third thing? Variable. So we find out the variable. Always in grammar, whatever grammar has been given, you have to focus on the left hand side first. So in the left hand side, like I have given earlier S. So if I have to find out S first, then see what S is deriving. Here we are saying that whatever the strings derived by a, means whatever my variable will be, what is it deriving? So see, one is deriving ABC, and what is deriving here? Deriving DEF, and what is deriving here? GHI. So these three strings you can say, it is deriving. So find out the first of these three strings. So first means, if you find out the first of ABC, then guys, can you see? It is small, small ABC. Means what is this? Terminal. So this terminal, means to find out the first of this ABC, means A will come. Similarly, if we talk about DEF, so what is DEF here? Again terminal. So to find out the first of this DEF, means D will come. Similarly GHI. If you have to find out the first of GHI, then which is the first symbol in this? G. So means G will come. So you can find out like this. So what is the first of S? A is made from this. Getting the point? From this, A is made. From this, D is made. And from this, G is made. So this is how you have to find the first. It is very simple. Let's discuss some more examples. Like here is a grammar given, ABC, capital guys, always denotes the variable. And small always denotes the terminal. Okay? By default, we use this nomenclature. GHI, JKL, all these are given to us. Now always start with a smaller thing. Means what you can easily see. Write what you can see directly. Like if I have to write D first, then you know what D derives. D. Always all the variables in the left-hand side, now you know this is context-free grammar, so in context-free grammar, what will always happen on the left-hand side? There will be only a single variable. So see the corresponding of each left-hand side. See D what is deriving? Small d means terminal. So what will be the first of d? First of small d. So what is the first of small d? It is terminal only, means it will be d only. Similarly, what will be the first of b? Whatever b derives, what is deriving? Small b. And what is small b? Terminal. Means what will be the first of small b? It will be first. See a. What is a deriving? Small a, small b, and small c. They are different. One a, one b, and one c. So what will be its first? One is deriving a, first of a is a. One is deriving b, first of b is b. One is deriving c, so what will be the first of c? C. Getting the point? Because it is small, means it is terminal. Now we come to capital, means we come to S. So see S, what is deriving? One is deriving capital ABC here. Now see, it is a very important point guys. Capital ABC means first of S. How will you say this? First of S is first of A. Means you can denote it like this. See I am showing here. First of S will be first of ABC. First of F will be first of ABC. And first of ABC means, which is the first? Your capital A. So it has a transitive property, transitive property. So we have to put the same transitive property. What is first of S? First of ABC. And what is first of ABC? Capital A. So what will be first of S? First of A. So see what is first of A? We have just derived first of A, first of ABC. So means what will be first of S? ABC. Getting the point? It is a very simple point. What is first of A? First of this. What is first of S? First of capital A. And we have derived first of capital A, ABC. So means what is S? ABC. Second, second is also a string. You have three options. So first option is done. In second option, see all these are terminals. So which is your first among these? Small g, so write it straight. After that, see from this, j, small j means your terminal. So this is your ABC, g, j. So what is your first of capital S? So this is how you have to solve it. If we talk about S, see this, S goes to ABC. See this question carefully. This is a very important question guys. This type of question comes mostly in competitive exams. Capital ABC. You can see the clear cut. This is epsilon, epsilon, epsilon. Now see, first of all, write the clear cut that you can see. So see, you can see the clear cut of C. One is E, one is F, and one is epsilon. See simple. E, so E is deriving, so first of E. F is deriving, so first of F. Epsilon is deriving, so first of epsilon. What is it? Epsilon. That's it. Now similarly, take out B. C, D, and epsilon. Similarly, take out A. A, B, epsilon. You have to take it out. It is visible directly, it is easy. But the important point you have to learn here, that is how to find the first of S. Now see guys, check very carefully. What will be the first of S? First of ABC. Means what is this? It is a variable. Now what is the first of A here? You have to find out the first of A here. So guys, see carefully. First of S is equal to first of A. And what is first of A? A, B, epsilon. So guys, you can write A, B directly. Means first of A, you know, A, B, epsilon. So obviously, if you put A here, A will come. If you put B, B will come. So A also came. But when you put epsilon, see guys, A has epsilon also. So you don't have to write epsilon here. In S, you don't have to write epsilon at the start. You have to put epsilon. Put epsilon here. So if you put epsilon, what is left now? BC is left. What is left? BC is left because this is epsilon, this is phi. So now what is your meaning? First of S, first of A was there. Now first of S is first of B. So put value of B. Means first C is made, D is made. Now epsilon. Then put epsilon in its place. Very important point and last point is nothing else in first. Put epsilon. What is left? Capital C. What is this? Capital C. So capital C, again you see, E, F, epsilon. So one E came, one F came. Put epsilon. When you put epsilon, what will be left overall? Epsilon will be left. So means this whole A, B, C, D, E, F, epsilon. What is this whole? First of S. Getting the point? Yes, if in A, epsilon, let's say if this epsilon was not here, then you would have done simply up to AB. Then there is no need to solve. Similarly, let's say if epsilon was not here, then you would have put AB epsilon. Means A, B, C, D would have been made. Then it would not have been made further. So as far as epsilon is there, keep putting it. And keep taking it out till the end. This is a very very important point. Similarly, last minute, see more. Let's say grammar is given. First of all, easy. The one that is clearly visible to you first, see here first of E is first of T. So first you have to take out T. First of T is first of F. So guys, first you do this. First of all, take out F. Why? Because most of the things are depending on it. So if you take out first of F, what will it be? One is ID. What is ID here? Terminal. ID. And second, see open braces E. Open braces means, what is this terminal of yours? So see here ID and one open braces E. So first of ID, ID. First of open braces E, open braces. That is the point. Now see T dash. If we talk about T dash, one epsilon and one plus. Epsilon is clearly visible here. Plus, plus write directly here. That's it. See like this, T. What will be the first of T? What is the first of F? So we have taken out the first of F. That is ID and open parenthesis. So take ID and open parenthesis. Put it. Getting the point? First of E dash. First of E dash. First of E dash. See what is the terminal? Star. So write star directly. Second, first of E dash. What is here? Epsilon. So write epsilon directly here. That's it. All came. Last is E. What is the first of E? First of E is first of T. So what do we have first of T? First of T is we have ID and open parenthesis. So ID and open parenthesis. That's it. Now here just listen to the last point. If here in T, what was first of E? First of T. Now in T, let's say ID and open parenthesis. Let's say that if for example, just I am telling you for example. Note this first. This is all. But if here let's say epsilon was there. Just for example. So what you do? Put epsilon here. So then we get E dash first. So what was E dash first? Star and epsilon. So star comes. Then you put epsilon. So answer becomes epsilon. Means if epsilon comes, then put it and get the first of next. So this is how you have to find the first. Means you have covered all the cases. There is nothing outside first. So this is all about the how to find the first. Thank you."
+}

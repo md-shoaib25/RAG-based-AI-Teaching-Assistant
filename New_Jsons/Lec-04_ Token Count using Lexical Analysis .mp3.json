@@ -1,0 +1,110 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 6.700000000000002,
+               "end": 32.56,
+               "text": " Hello students, welcome to Gate Smashers.  In today's video I am going to explain questions on lexical analysis.  We discussed about lexical analysis phase in the last video  in which how lexical analysis works, how we do tokenization.  Each and every point is told to you in that.  If you have not checked that video then do check it once  then you come to this video because in this video I am explaining  some important points, some important questions"
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 32.56,
+               "end": 61.4,
+               "text": " which are very important specially for competitive exams  because many times in exam questions come on lexical analysis  that you must have been given some program, you will be asked how many tokens are there.  So in this way we have some questions like this question number 1.  In question number 1, what is the specialty of this question?  You can see here int main bracket is here.  Now see maximum students will stop here after seeing this question  and in option somewhere it may be that you cannot solve this question"
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 61.4,
+               "end": 92.44,
+               "text": " or you cannot convert in tokens.  So maximum students will give this answer to this question  but actually guys I will tell you that what is the work of lexical analysis?  To convert stream of characters in tokens,  making sense is not its work, what is the sense being made?  This syntax, the next phase of syntax analysis will discuss.  So here see, if we talk about int main, then what is your int?  This is your first token, then main is your second token,"
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 92.72,
+               "end": 138.9,
+               "text": " now these will become your third and fourth token.  You don't have to get stuck in this that this is given in reverse brackets, this is that, nothing.  So here I have 4 tokens, 1, 2, 3, 4, after that what I have here, 5th token is here.  Now what we have next? 6th token is here, 7th, 8th, 9th, 10th, 11th.  Getting the point? 4 tokens are up with me, 5th is 6th, 7th, 8th, 9th, 10th, 11th.  11th will be up to here, after that 12th, 13th, 14th, 15th, 16th, 17th, 18th.  How many are up to here? 18th, then 19th printf, then 20th this one is mine, open braces.  After that from here to here what happened to me? 21th and then finally this is mine, 22nd, 23rd"
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 138.9,
+               "end": 175.58,
+               "text": " and then this is 24th and finally 25th. Getting the point?  And in last there is also a bracket, so here you will call it 26th token.  So in this question what is your main learning? Main learning is that if you are given a program like this,  then guys you don't have to stop at all, you have to do it normally.  Now many times you get such questions like this, see question number 2 is given here,  main bracket, same question is given here. There is a very important learning in this question.  See here you know the main one is 1, 2, 3, 4, here 4 tokens are there,  after that it is 5th, then equal to 6th, this is 7th."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 175.66,
+               "end": 220.22,
+               "text": " Till B I think everyone is clear that how many tokens are being made till B, 7.  After that see here plus, plus you will feel that it is 8th token.  Guys always keep in mind that some symbols are like this, some operators are like this  or some operators are like this, where somewhere you have to check the next symbol also.  Like if we talk about plus, then plus is used like unary operator and it is also used like binary operator.  Like if I write A and B here and here of plus, means you are writing A and B as plus.  If I write plus twice means what you are doing actually, you are using it like unary.  So here never call it 8th after seeing this plus, check next from it, so which is next from it? Plus."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 220.22,
+               "end": 260.28,
+               "text": " So means these two plus plus together will make 8th token.  After that see plus came, now after plus check again which is minus.  So plus minus is not together, so means plus is 8th, this is 9th, after that minus.  In case of minus again same thing, minus is used like binary and unary, so after seeing minus alone  don't say token quickly, this is actually mixture of both, means here minus and minus twice.  So means you have to call it combined token, that is token number 10.  After that again minus minus came, token number 11, then plus plus came, token number 12.  Then after that see carefully, what is after plus? Equal to."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 260.4,
+               "end": 297.14,
+               "text": " So after plus equal to is also combined token, token number 13.  How? Like we write A plus is equal to 10.  So means whatever A value is equal to A plus 10, whatever A value add 10 to it and store it.  Means A plus, here if I am writing plus and equal to, it is also combinedly used as a token.  After that this token number 14, then what is this token number? 15.  Guys I think it is getting clear to you, A equal to plus.  Here don't stop after seeing only plus, you have to give combined token number to both plus  not to give separate token number to both."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 297.6,
+               "end": 340.0,
+               "text": " Then after that if we talk about printf, then printf is clear to you, this token number 16,  this token number is 17.  Now see carefully, double quotes are starting here, double quotes started here but did not end.  See double quotes started here but double commas are not ending here.  So if they are not ending then means it will stop here only because it will not get next token.  So if I put double quote here, then you can say that 17 will be here,  this 18 will be yours, then 19, 20, 21, 2, 3, 4 and this 5.  Then total will be 25 tokens, but if double commas are given here and it did not end double here,"
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 340.22,
+               "end": 374.62,
+               "text": " then means you can say stop here only, it will not go ahead.  So this is what the next case of the tokenization.  Remember all these points, many times this type of question comes in exam.  Next if we talk about main, same question is here but here again you will get to learn something new.  That is what, see here first if we talk about main, token number 1, 2, 3, 4,  this is 4, 5, 6, 7, 8, 9, till here there is no problem.  After that this 10, 11, 12, this whole 13 and this 40.  Getting the point? Simple."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 375.84,
+               "end": 407.52,
+               "text": " See, I will tell you one more small point, like I just told you that if plus is yours,  then do not give token after seeing plus, when to make token,  do check the next symbol of plus.  Many times we ask in this way that which of the following token  we can say without checking next symbol that yes it is a token.  So like if I give you semicolon or simple comma,  then in this you do not need to check next symbol, you can say it is a token by seeing it.  But in case of plus, no. In case of printf, no."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 407.76,
+               "end": 436.5,
+               "text": " Somewhere in minus case, no. In case of equal to, no.  Because after equal to there can be one more equal to.  So getting the point? So this is equal to assignment and double equal to means  somewhere it is comparing, so you have to check there combinedly.  Next if we talk here, so it came till 14.  After that see guys, here in between int there is a gap.  What is in between int? There is a gap.  So somewhere here after 14 this is my 15 and this t will become 16."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 437.18,
+               "end": 466.14,
+               "text": " Now the same point of sense that sir int is int, you put space in between.  So whatever you put, you do not have to check sense here, you have to make a simple token.  So overall if I would have written int together, then it would have become one token.  But int is different, t is different, so this is 15, this is 16.  After that see this is 17, 18, 19, 20.  So here after 16, 17, 18, 19 and this is 20.  So how many tokens will be made? 20.  After that again, see here 20 first."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 466.86,
+               "end": 505.68,
+               "text": " After that see this is a gap, so this is your AR.  CH is different and AR will be different, it will become 22nd.  Then 3rd, 4th, this is the whole 5th and this is 6th.  So how many will be made in total? 26 tokens will be made here.  Then see, in between int here a comment is put.  You know this point that always the lexical analysis will remove the comment and convert it in a gap.  Means this comment will be removed here and by removing this comment we will consider it as a gap.  So after 26 this is 27 and then this is your 28, 9, 30, 31, 32, 33."
+          },
+          {
+               "num": "Lec-04",
+               "title": " Token Count using Lexical Analysis ",
+               "strt": 505.88,
+               "end": 526.16,
+               "text": " Getting the point? So in this way you have to calculate the tokens.  All these points I am telling you guys, specially in competitive exam questions come like this.  If you ask in college, university also, then I think all these points are clear to you now.  So in this way you have to solve the questions carefully. Thank you.  Thank you."
+          }
+     ],
+     "text": " Hello students, welcome to Gate Smashers. In today's video I am going to explain questions on lexical analysis. We discussed about lexical analysis phase in the last video in which how lexical analysis works, how we do tokenization. Each and every point is told to you in that. If you have not checked that video then do check it once then you come to this video because in this video I am explaining some important points, some important questions which are very important specially for competitive exams because many times in exam questions come on lexical analysis that you must have been given some program, you will be asked how many tokens are there. So in this way we have some questions like this question number 1. In question number 1, what is the specialty of this question? You can see here int main bracket is here. Now see maximum students will stop here after seeing this question and in option somewhere it may be that you cannot solve this question or you cannot convert in tokens. So maximum students will give this answer to this question but actually guys I will tell you that what is the work of lexical analysis? To convert stream of characters in tokens, making sense is not its work, what is the sense being made? This syntax, the next phase of syntax analysis will discuss. So here see, if we talk about int main, then what is your int? This is your first token, then main is your second token, now these will become your third and fourth token. You don't have to get stuck in this that this is given in reverse brackets, this is that, nothing. So here I have 4 tokens, 1, 2, 3, 4, after that what I have here, 5th token is here. Now what we have next? 6th token is here, 7th, 8th, 9th, 10th, 11th. Getting the point? 4 tokens are up with me, 5th is 6th, 7th, 8th, 9th, 10th, 11th. 11th will be up to here, after that 12th, 13th, 14th, 15th, 16th, 17th, 18th. How many are up to here? 18th, then 19th printf, then 20th this one is mine, open braces. After that from here to here what happened to me? 21th and then finally this is mine, 22nd, 23rd and then this is 24th and finally 25th. Getting the point? And in last there is also a bracket, so here you will call it 26th token. So in this question what is your main learning? Main learning is that if you are given a program like this, then guys you don't have to stop at all, you have to do it normally. Now many times you get such questions like this, see question number 2 is given here, main bracket, same question is given here. There is a very important learning in this question. See here you know the main one is 1, 2, 3, 4, here 4 tokens are there, after that it is 5th, then equal to 6th, this is 7th. Till B I think everyone is clear that how many tokens are being made till B, 7. After that see here plus, plus you will feel that it is 8th token. Guys always keep in mind that some symbols are like this, some operators are like this or some operators are like this, where somewhere you have to check the next symbol also. Like if we talk about plus, then plus is used like unary operator and it is also used like binary operator. Like if I write A and B here and here of plus, means you are writing A and B as plus. If I write plus twice means what you are doing actually, you are using it like unary. So here never call it 8th after seeing this plus, check next from it, so which is next from it? Plus. So means these two plus plus together will make 8th token. After that see plus came, now after plus check again which is minus. So plus minus is not together, so means plus is 8th, this is 9th, after that minus. In case of minus again same thing, minus is used like binary and unary, so after seeing minus alone don't say token quickly, this is actually mixture of both, means here minus and minus twice. So means you have to call it combined token, that is token number 10. After that again minus minus came, token number 11, then plus plus came, token number 12. Then after that see carefully, what is after plus? Equal to. So after plus equal to is also combined token, token number 13. How? Like we write A plus is equal to 10. So means whatever A value is equal to A plus 10, whatever A value add 10 to it and store it. Means A plus, here if I am writing plus and equal to, it is also combinedly used as a token. After that this token number 14, then what is this token number? 15. Guys I think it is getting clear to you, A equal to plus. Here don't stop after seeing only plus, you have to give combined token number to both plus not to give separate token number to both. Then after that if we talk about printf, then printf is clear to you, this token number 16, this token number is 17. Now see carefully, double quotes are starting here, double quotes started here but did not end. See double quotes started here but double commas are not ending here. So if they are not ending then means it will stop here only because it will not get next token. So if I put double quote here, then you can say that 17 will be here, this 18 will be yours, then 19, 20, 21, 2, 3, 4 and this 5. Then total will be 25 tokens, but if double commas are given here and it did not end double here, then means you can say stop here only, it will not go ahead. So this is what the next case of the tokenization. Remember all these points, many times this type of question comes in exam. Next if we talk about main, same question is here but here again you will get to learn something new. That is what, see here first if we talk about main, token number 1, 2, 3, 4, this is 4, 5, 6, 7, 8, 9, till here there is no problem. After that this 10, 11, 12, this whole 13 and this 40. Getting the point? Simple. See, I will tell you one more small point, like I just told you that if plus is yours, then do not give token after seeing plus, when to make token, do check the next symbol of plus. Many times we ask in this way that which of the following token we can say without checking next symbol that yes it is a token. So like if I give you semicolon or simple comma, then in this you do not need to check next symbol, you can say it is a token by seeing it. But in case of plus, no. In case of printf, no. Somewhere in minus case, no. In case of equal to, no. Because after equal to there can be one more equal to. So getting the point? So this is equal to assignment and double equal to means somewhere it is comparing, so you have to check there combinedly. Next if we talk here, so it came till 14. After that see guys, here in between int there is a gap. What is in between int? There is a gap. So somewhere here after 14 this is my 15 and this t will become 16. Now the same point of sense that sir int is int, you put space in between. So whatever you put, you do not have to check sense here, you have to make a simple token. So overall if I would have written int together, then it would have become one token. But int is different, t is different, so this is 15, this is 16. After that see this is 17, 18, 19, 20. So here after 16, 17, 18, 19 and this is 20. So how many tokens will be made? 20. After that again, see here 20 first. After that see this is a gap, so this is your AR. CH is different and AR will be different, it will become 22nd. Then 3rd, 4th, this is the whole 5th and this is 6th. So how many will be made in total? 26 tokens will be made here. Then see, in between int here a comment is put. You know this point that always the lexical analysis will remove the comment and convert it in a gap. Means this comment will be removed here and by removing this comment we will consider it as a gap. So after 26 this is 27 and then this is your 28, 9, 30, 31, 32, 33. Getting the point? So in this way you have to calculate the tokens. All these points I am telling you guys, specially in competitive exam questions come like this. If you ask in college, university also, then I think all these points are clear to you now. So in this way you have to solve the questions carefully. Thank you. Thank you."
+}

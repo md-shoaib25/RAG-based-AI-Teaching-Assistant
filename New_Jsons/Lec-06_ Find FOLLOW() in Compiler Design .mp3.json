@@ -1,0 +1,117 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 7.100000000000003,
+               "end": 38.06,
+               "text": " Hello students, Welcome to Gate Smashers.  In today's video I am going to explain how to find follow in a grammar.  So see in the last video we discussed about first that how do we find out first  and I told you that first and follow, both are top down parser or bottom up parser  in that it helps in making parsing table.  So that's why you should know how to find out first and how do we find out follow.  So in this video we will talk totally related to follow.  So let me tell you the first important point that for follow you must know first."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 38.72,
+               "end": 68.42,
+               "text": " So that's why if you haven't checked the first video, then do check it once  so that you know how to find out first.  If you already know how to find out first then you can check it out.  So see here first of all what we have, follow of a variable A  contains set of all terminals present immediately in the right of A.  What does it mean to say? We have written this simple statement  that whatever terminals are coming in the right of A, that is what?  Immediately whatever terminal is coming in the right of A, that is in the follow of A."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 68.68,
+               "end": 96.94,
+               "text": " So it is not necessary that always terminal is in the right of A,  there can be some variable in the right of A, any situation can be formed.  So all the situations, all the cases I explain to you here.  I am telling you with a very easy method that how to find out follow  because first is a little easy somewhere,  in follow students get a little confused somewhere.  So whatever important point is there, there are 3-4 important points, I will tell you all.  First of all, the important point is that follow of the start symbol is dollar."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 97.84,
+               "end": 132.14,
+               "text": " See whatever grammar you will be given, context free grammar will be given.  Always in the case of first, we start from the left hand side.  Means from left, like first of S, first of A, first of B, first of C, first of D, like this.  Getting the point? But in the case of follow, we will just focus on the right hand side.  Means we will focus only on this situation because we have to find out the follow  according to the variables given here.  So see here, first of all, the start symbol, what is its follow?  You have to keep in mind that it is dollar."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 132.14,
+               "end": 175.22,
+               "text": " Because your story starts with the start symbol and its by default follow is dollar.  Getting the point? Now see, follow of A is equal to what? Dollar.  What does it mean to say that if A is my start, then what is its by default? Follow dollar.  Now see, let's say S goes to A, C, D, C goes to A and B.  So see C is a variable here, capital C. Now see, I have to find follow of A.  To find follow of A, see carefully guys, it is a very simple point.  To find follow of A, follow of A, see you just have to focus here, don't focus here.  So see here, where is A? Where is A? Here it is. Where is your A? First of all, this is written."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 175.56,
+               "end": 209.74,
+               "text": " Now who is on the right of A? C is on the right of A.  So whenever you have to find follow of A, then what is the clue to find follow of A?  See who is on the right of A? So C is on the right of A.  So whatever is on the right of A, if it was terminal on the right of A, then we write it straight.  Let's say it is on the right of A, let's say small a, then we write straight what is the follow of A? Small a.  But on the right of A there is a variable, so in that case what we will write?  We will write first of that variable, means follow of A will be first of C.  So how will you find first of C? First of C is always found."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 210.12,
+               "end": 244.88,
+               "text": " What will be the first of C? One will be A, one will be B.  So here the transitive property follow of A is equal to first of C.  And what is first of C? A and B. So what is the follow of A? A and B.  Getting the point? If it was terminal, let's say after A it was small a, then you would have written small a straight.  End of the story. But in the case of variable, you find first of that variable. That's it.  Work is over. Now see, follow of D, let's find one more.  Follow of D, there is one more case here. If I have to find follow of D, then guys,  there is nothing beyond D. Now there is nothing beyond D here."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 244.98,
+               "end": 277.46,
+               "text": " Means in a way there is nothing, so you can say epsilon.  There is nothing, so what can you say? Epsilon.  So this is also a very important case that if you are finding someone's follow and there is nothing beyond it,  means there is epsilon, then what you have to do in that case?  What is the follow of D? Follow of D will be follow of A.  Means whatever is on its left hand side, write its follow, that's it.  So follow of S will be follow of D. So follow of D will become follow of S.  And what is the follow of start symbol? Dollar. So by default dollar is made of this."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 277.7,
+               "end": 316.54,
+               "text": " Very important case. Next if we talk about A, S, B, S.  See one more case. Here I have to find what is the follow of S.  So to find follow of S, what I have to do? See here, where is S written? Here it is, here it is, here it is,  and here it is. So see first of all you know what is S here? Start symbol.  So by default if you follow A, what will become of it? Dollar.  Now see who is on the right of S? B. So means A becomes B.  Now see here is one S, this S. Guys you have to check in every one,  wherever S is written, you have to check in its right. Not always here, wherever."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 317.08,
+               "end": 350.26,
+               "text": " So one S is written, who is on its right? B. This one S is written, who is on its right? A.  So this is how you have to check. Getting the point?  And see if it comes to your mind that sir one S is also written like this and there is nothing in its right.  Means there is only epsilon in its right. So means what will be the follow of S?  Follow of S will be what? Follow of left hand side. So in left hand side also S is there.  So means by default we have written its follow dollar. So means dollar B, A.  Now if it comes to your mind that there is also an epsilon here.  So guys we never write epsilon in follow. We write in first, we do not write epsilon in follow."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 350.26,
+               "end": 386.78,
+               "text": " So in case if there is an epsilon coming in the right hand side,  then we will follow of that particular variable of the left hand side.  So this is how you have to do it. And note this point, follow never contains the epsilon.  Then see, in next question if S goes to A, A, B, B, like this if given to you.  So see guys here again a very important case, you have to find out what is the follow of A.  Like the question has come, what is the follow of A? So follow of A guys,  check very carefully, where is A? Here it is, here it is, that's it.  It is here only because we have to focus only on the right hand side."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 387.18,
+               "end": 423.32,
+               "text": " So here is A, see on the right hand side of A, on the right hand side of A immediately who is there?  Small a, so means write immediately, small a is the follow of A.  And see here is A, immediately see who is there on its right hand side.  If terminal is there then write directly to terminal. In case of follow,  if terminal is there then write directly. If here was a variable, then we would have taken it out first, that's it.  And if what is that variable? Let's say if it is infinite or if it is denoting epsilon,  then in the case of epsilon we go to the left hand side. These are the 3 cases in this.  See here if I have to find follow of B, then how will we find follow of B?"
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 424.64,
+               "end": 464.02,
+               "text": " See where is B? Here it is, who is on its right? Small b. Here is b, who is on its right? Small a.  So this is how you have to find it. Getting the point?  So this is what the, actually how you have to find the first and how you have to find the follow.  Then see here, this is my question. If we see carefully in this question,  then in this question if I have to find follow of A,  then see where is A written? That's it, here. Now who is on its right? B.  So what is the follow of A? You can write it as follow of A will be first of B. Getting the point?  So find out first of B. What is the first of B? Who is the first of B? Epsilon."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 464.02,
+               "end": 506.44,
+               "text": " Oh, what is the problem here? Who is the first of B? Epsilon.  So we never write epsilon here in follow case. So what we will do is put epsilon in it.  So if we put epsilon instead of B, then in a way B is finished. Epsilon means finished.  So now what will be the follow of A? Follow of A will be what? First of C. Getting the point?  So first of C, now you will get it like this. So if you find out first of C, what is the first of C?  First of C is again what? Epsilon. Oh God, we don't write epsilon, so what do we do instead of this?  We put epsilon. Now see what is the follow of A? There is nothing in follow of A, means it is epsilon.  So then the same case is yours. In case if there is nothing in the right of A, then go to the left hand side."
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 506.78,
+               "end": 546.66,
+               "text": " What is the follow of A? Follow of A will be follow of S.  And you know follow of S, what is the start of follow? This dollar. So dollar will be made here.  Getting the point? Very simple case guys. Just you have to check if any variable,  see I will summarize and tell you. If any variable is given, if there is a terminal in the right of that variable,  just immediately in the right of it there is a terminal, finished. That will be follow.  If there is a variable immediately in the right of it, then take out first of the variable, that's it.  Getting the point? If there is epsilon in the right of it, means either there is nothing in the right of it  or if there is any variable in the right of it and that variable becomes epsilon,"
+          },
+          {
+               "num": "Lec-06",
+               "title": " Find FOLLOW() in Compiler Design ",
+               "strt": 547.34,
+               "end": 564.68,
+               "text": " let's say if that variable becomes epsilon, like in this question I take out first, it becomes epsilon,  then in that case you have to follow the left hand side. Getting the point?  Left hand side follow. Getting the point? So this is how you have to find the first and follow of a particular grammar.  Getting the point? So this is how you have to find. Thank you."
+          }
+     ],
+     "text": " Hello students, Welcome to Gate Smashers. In today's video I am going to explain how to find follow in a grammar. So see in the last video we discussed about first that how do we find out first and I told you that first and follow, both are top down parser or bottom up parser in that it helps in making parsing table. So that's why you should know how to find out first and how do we find out follow. So in this video we will talk totally related to follow. So let me tell you the first important point that for follow you must know first. So that's why if you haven't checked the first video, then do check it once so that you know how to find out first. If you already know how to find out first then you can check it out. So see here first of all what we have, follow of a variable A contains set of all terminals present immediately in the right of A. What does it mean to say? We have written this simple statement that whatever terminals are coming in the right of A, that is what? Immediately whatever terminal is coming in the right of A, that is in the follow of A. So it is not necessary that always terminal is in the right of A, there can be some variable in the right of A, any situation can be formed. So all the situations, all the cases I explain to you here. I am telling you with a very easy method that how to find out follow because first is a little easy somewhere, in follow students get a little confused somewhere. So whatever important point is there, there are 3-4 important points, I will tell you all. First of all, the important point is that follow of the start symbol is dollar. See whatever grammar you will be given, context free grammar will be given. Always in the case of first, we start from the left hand side. Means from left, like first of S, first of A, first of B, first of C, first of D, like this. Getting the point? But in the case of follow, we will just focus on the right hand side. Means we will focus only on this situation because we have to find out the follow according to the variables given here. So see here, first of all, the start symbol, what is its follow? You have to keep in mind that it is dollar. Because your story starts with the start symbol and its by default follow is dollar. Getting the point? Now see, follow of A is equal to what? Dollar. What does it mean to say that if A is my start, then what is its by default? Follow dollar. Now see, let's say S goes to A, C, D, C goes to A and B. So see C is a variable here, capital C. Now see, I have to find follow of A. To find follow of A, see carefully guys, it is a very simple point. To find follow of A, follow of A, see you just have to focus here, don't focus here. So see here, where is A? Where is A? Here it is. Where is your A? First of all, this is written. Now who is on the right of A? C is on the right of A. So whenever you have to find follow of A, then what is the clue to find follow of A? See who is on the right of A? So C is on the right of A. So whatever is on the right of A, if it was terminal on the right of A, then we write it straight. Let's say it is on the right of A, let's say small a, then we write straight what is the follow of A? Small a. But on the right of A there is a variable, so in that case what we will write? We will write first of that variable, means follow of A will be first of C. So how will you find first of C? First of C is always found. What will be the first of C? One will be A, one will be B. So here the transitive property follow of A is equal to first of C. And what is first of C? A and B. So what is the follow of A? A and B. Getting the point? If it was terminal, let's say after A it was small a, then you would have written small a straight. End of the story. But in the case of variable, you find first of that variable. That's it. Work is over. Now see, follow of D, let's find one more. Follow of D, there is one more case here. If I have to find follow of D, then guys, there is nothing beyond D. Now there is nothing beyond D here. Means in a way there is nothing, so you can say epsilon. There is nothing, so what can you say? Epsilon. So this is also a very important case that if you are finding someone's follow and there is nothing beyond it, means there is epsilon, then what you have to do in that case? What is the follow of D? Follow of D will be follow of A. Means whatever is on its left hand side, write its follow, that's it. So follow of S will be follow of D. So follow of D will become follow of S. And what is the follow of start symbol? Dollar. So by default dollar is made of this. Very important case. Next if we talk about A, S, B, S. See one more case. Here I have to find what is the follow of S. So to find follow of S, what I have to do? See here, where is S written? Here it is, here it is, here it is, and here it is. So see first of all you know what is S here? Start symbol. So by default if you follow A, what will become of it? Dollar. Now see who is on the right of S? B. So means A becomes B. Now see here is one S, this S. Guys you have to check in every one, wherever S is written, you have to check in its right. Not always here, wherever. So one S is written, who is on its right? B. This one S is written, who is on its right? A. So this is how you have to check. Getting the point? And see if it comes to your mind that sir one S is also written like this and there is nothing in its right. Means there is only epsilon in its right. So means what will be the follow of S? Follow of S will be what? Follow of left hand side. So in left hand side also S is there. So means by default we have written its follow dollar. So means dollar B, A. Now if it comes to your mind that there is also an epsilon here. So guys we never write epsilon in follow. We write in first, we do not write epsilon in follow. So in case if there is an epsilon coming in the right hand side, then we will follow of that particular variable of the left hand side. So this is how you have to do it. And note this point, follow never contains the epsilon. Then see, in next question if S goes to A, A, B, B, like this if given to you. So see guys here again a very important case, you have to find out what is the follow of A. Like the question has come, what is the follow of A? So follow of A guys, check very carefully, where is A? Here it is, here it is, that's it. It is here only because we have to focus only on the right hand side. So here is A, see on the right hand side of A, on the right hand side of A immediately who is there? Small a, so means write immediately, small a is the follow of A. And see here is A, immediately see who is there on its right hand side. If terminal is there then write directly to terminal. In case of follow, if terminal is there then write directly. If here was a variable, then we would have taken it out first, that's it. And if what is that variable? Let's say if it is infinite or if it is denoting epsilon, then in the case of epsilon we go to the left hand side. These are the 3 cases in this. See here if I have to find follow of B, then how will we find follow of B? See where is B? Here it is, who is on its right? Small b. Here is b, who is on its right? Small a. So this is how you have to find it. Getting the point? So this is what the, actually how you have to find the first and how you have to find the follow. Then see here, this is my question. If we see carefully in this question, then in this question if I have to find follow of A, then see where is A written? That's it, here. Now who is on its right? B. So what is the follow of A? You can write it as follow of A will be first of B. Getting the point? So find out first of B. What is the first of B? Who is the first of B? Epsilon. Oh, what is the problem here? Who is the first of B? Epsilon. So we never write epsilon here in follow case. So what we will do is put epsilon in it. So if we put epsilon instead of B, then in a way B is finished. Epsilon means finished. So now what will be the follow of A? Follow of A will be what? First of C. Getting the point? So first of C, now you will get it like this. So if you find out first of C, what is the first of C? First of C is again what? Epsilon. Oh God, we don't write epsilon, so what do we do instead of this? We put epsilon. Now see what is the follow of A? There is nothing in follow of A, means it is epsilon. So then the same case is yours. In case if there is nothing in the right of A, then go to the left hand side. What is the follow of A? Follow of A will be follow of S. And you know follow of S, what is the start of follow? This dollar. So dollar will be made here. Getting the point? Very simple case guys. Just you have to check if any variable, see I will summarize and tell you. If any variable is given, if there is a terminal in the right of that variable, just immediately in the right of it there is a terminal, finished. That will be follow. If there is a variable immediately in the right of it, then take out first of the variable, that's it. Getting the point? If there is epsilon in the right of it, means either there is nothing in the right of it or if there is any variable in the right of it and that variable becomes epsilon, let's say if that variable becomes epsilon, like in this question I take out first, it becomes epsilon, then in that case you have to follow the left hand side. Getting the point? Left hand side follow. Getting the point? So this is how you have to find the first and follow of a particular grammar. Getting the point? So this is how you have to find. Thank you."
+}

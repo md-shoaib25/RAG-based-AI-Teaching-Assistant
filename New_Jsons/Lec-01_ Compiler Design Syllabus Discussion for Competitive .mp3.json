@@ -1,0 +1,138 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 3.619999999999999,
+               "end": 29.0,
+               "text": " Compiler Design  Hello Students, Welcome to Gate Smashers  From today's video we are going to start Compiler Design  So whether you are preparing for a competitive exam  Like GATE exam, NET exam, NILIT exam or any PSU exam  In which this topic is mentioned in the syllabus  Or you are preparing for a college or university exam  So all the points I will tell you in the entire series of compiler design"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 29.0,
+               "end": 55.06,
+               "text": " All these points will help you a lot  And guys note all these points properly  I am bringing a very clear and crisp video for you  And I will tell you that all the points I will tell you here  Somewhere or the other, this compiler design keeps students a little tricky and complex  I was one of them actually  I never focused much on it  I used to read a couple of topics and leave it"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 55.06,
+               "end": 74.08,
+               "text": " That the rest of the topics come  Even if you don't read it, it will work  But no, all the points are important  Each and every subject is very important  And this is already how much important in real life example  All the programming languages you use  We are using all the high level languages  But how the computer is evaluating them"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 74.08,
+               "end": 91.9,
+               "text": " How does it convert it from high level to low level  In machine level  That is actually the whole story of the compiler  So here I tell you  I never focused much on it  But actually it is exactly like  If we talk about climbing a mountain  So what happens while climbing a mountain"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 91.9,
+               "end": 108.62,
+               "text": " First of all, I get scared when I see it  What is this thing?  But as soon as you reach its peak  Then comes the real view  Then comes the fun  So the same point is here  In the starting it will seem that I don't know what is it  How will we do in this?"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 108.92,
+               "end": 127.38,
+               "text": " It is very difficult  But when you reach its peak  Then you will find that there was nothing  We get scared of it unnecessarily  So that's why I will tell you the compiler design in the same way  I am bringing clear and crisp videos for you  So check all the videos properly  If I tell you just for example"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 127.38,
+               "end": 147.22,
+               "text": " If we talk from the point of view of the gate  Then you can say the importance of 4 marks  That means whether you put 2 questions of 2 numbers  Whether you put 2 questions of 1 number  Means however you put  But you can say the paper of 4 numbers  If you talk in net like this  Then you can say that 4 marks can come from this"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 147.22,
+               "end": 166.5,
+               "text": " And you can secure these 4 marks  There will be no problem in this  Getting the point?  So let's start  The 5 topics I have mentioned here  Actually the phases of the compiler  Which we will discuss in detail in the next video  These 5 phases are actually its syllabus"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 166.5,
+               "end": 184.3,
+               "text": " So the first topic we have is lexical analysis  The first phase is lexical analysis  In which we will talk about tokenization  That is a major point  So there may be a question of 1 or 2 numbers  It is an easy topic  Next we have parsing  This is the most important thing guys"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 184.3,
+               "end": 208.86,
+               "text": " You can say that  Means the core thing of this whole subject of this whole syllabus  The most important thing is parsing  And we have in parser  Top down parser, bottom up parser  The most important thing in top down is your LL parser  And if we talk about bottom up  There we have SLR, LR, LALR"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 208.86,
+               "end": 232.42,
+               "text": " There we will discuss about them one by one  In semantic analysis, we will talk about SDT  Syntax, Directory Translation Language  Which is basically about semantics  How do we have to perform actions according to the rules  I will tell you one of the easiest portion  It is a very easy portion  Then intermediate code generation"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 232.42,
+               "end": 252.0,
+               "text": " If we talk about code generation here  Then we have postfix code  We have 3 address, DAG  But one of the most important is your 3 address  So here also many times in GATE  Or in your competitive exam, there are many questions  So after parsing, I will say next important  Intermediate code generator"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 252.0,
+               "end": 271.08,
+               "text": " Then we have finally code optimization  It is a simple topic  According to machine dependent or machine independent  How can we optimize the code  Code optimization means reducing time complexity  Reducing space complexity  We can write the instructions in this way  So that my time is minimum"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 271.08,
+               "end": 290.2,
+               "text": " That is your code optimization  So this is also your easy topic  Which can bother you a little  That is your parsing  Because you have to remember a few steps in this  Remembering means I am not telling you to cram  Don't cram  All points are logical"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 290.2,
+               "end": 310.06,
+               "text": " But the steps are a little big  So there you have to note a few points  Rest of the topic is very easy  So that's why note all these points  And one by one we will discuss all these points  So here I tell you pre-request  Pre-request means  Like what you should know before doing anything"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 310.06,
+               "end": 325.98,
+               "text": " Like we are going to shop for example  You will shop only when you have money in your pocket  So if we talk here  If you are going to learn compiler design, then what should come  So if we are talking about TOC here  Theory of computation  If you have basic knowledge  That is more than sufficient"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 325.98,
+               "end": 342.38,
+               "text": " If not, then there is nothing to be afraid of  I will keep telling you some points in between  Otherwise its playlist is already there  So you can read some points from it  I will keep telling you what to read  Mainly here  Whether we talk about finite automata  Whether we talk about regular languages"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 342.38,
+               "end": 362.04,
+               "text": " Context free languages or grammar  So in between I will guide you a little bit  Second, you should have a little knowledge of computer organization and architecture  What are instructions  How to execute instructions  Addressing mode  You should have this basic knowledge  And if not, then also it will work"
+          },
+          {
+               "num": "Lec-01",
+               "title": " Compiler Design Syllabus Discussion for Competitive ",
+               "strt": 362.04,
+               "end": 382.02,
+               "text": " I will teach you in this way  That you will not have any doubt like this  But still you can read it a little earlier  So that you can understand all the points more easily  So basically you note all these points  So from the next video we are going to start  Phases of the compiler  Thank you"
+          }
+     ],
+     "text": " Compiler Design Hello Students, Welcome to Gate Smashers From today's video we are going to start Compiler Design So whether you are preparing for a competitive exam Like GATE exam, NET exam, NILIT exam or any PSU exam In which this topic is mentioned in the syllabus Or you are preparing for a college or university exam So all the points I will tell you in the entire series of compiler design All these points will help you a lot And guys note all these points properly I am bringing a very clear and crisp video for you And I will tell you that all the points I will tell you here Somewhere or the other, this compiler design keeps students a little tricky and complex I was one of them actually I never focused much on it I used to read a couple of topics and leave it That the rest of the topics come Even if you don't read it, it will work But no, all the points are important Each and every subject is very important And this is already how much important in real life example All the programming languages you use We are using all the high level languages But how the computer is evaluating them How does it convert it from high level to low level In machine level That is actually the whole story of the compiler So here I tell you I never focused much on it But actually it is exactly like If we talk about climbing a mountain So what happens while climbing a mountain First of all, I get scared when I see it What is this thing? But as soon as you reach its peak Then comes the real view Then comes the fun So the same point is here In the starting it will seem that I don't know what is it How will we do in this? It is very difficult But when you reach its peak Then you will find that there was nothing We get scared of it unnecessarily So that's why I will tell you the compiler design in the same way I am bringing clear and crisp videos for you So check all the videos properly If I tell you just for example If we talk from the point of view of the gate Then you can say the importance of 4 marks That means whether you put 2 questions of 2 numbers Whether you put 2 questions of 1 number Means however you put But you can say the paper of 4 numbers If you talk in net like this Then you can say that 4 marks can come from this And you can secure these 4 marks There will be no problem in this Getting the point? So let's start The 5 topics I have mentioned here Actually the phases of the compiler Which we will discuss in detail in the next video These 5 phases are actually its syllabus So the first topic we have is lexical analysis The first phase is lexical analysis In which we will talk about tokenization That is a major point So there may be a question of 1 or 2 numbers It is an easy topic Next we have parsing This is the most important thing guys You can say that Means the core thing of this whole subject of this whole syllabus The most important thing is parsing And we have in parser Top down parser, bottom up parser The most important thing in top down is your LL parser And if we talk about bottom up There we have SLR, LR, LALR There we will discuss about them one by one In semantic analysis, we will talk about SDT Syntax, Directory Translation Language Which is basically about semantics How do we have to perform actions according to the rules I will tell you one of the easiest portion It is a very easy portion Then intermediate code generation If we talk about code generation here Then we have postfix code We have 3 address, DAG But one of the most important is your 3 address So here also many times in GATE Or in your competitive exam, there are many questions So after parsing, I will say next important Intermediate code generator Then we have finally code optimization It is a simple topic According to machine dependent or machine independent How can we optimize the code Code optimization means reducing time complexity Reducing space complexity We can write the instructions in this way So that my time is minimum That is your code optimization So this is also your easy topic Which can bother you a little That is your parsing Because you have to remember a few steps in this Remembering means I am not telling you to cram Don't cram All points are logical But the steps are a little big So there you have to note a few points Rest of the topic is very easy So that's why note all these points And one by one we will discuss all these points So here I tell you pre-request Pre-request means Like what you should know before doing anything Like we are going to shop for example You will shop only when you have money in your pocket So if we talk here If you are going to learn compiler design, then what should come So if we are talking about TOC here Theory of computation If you have basic knowledge That is more than sufficient If not, then there is nothing to be afraid of I will keep telling you some points in between Otherwise its playlist is already there So you can read some points from it I will keep telling you what to read Mainly here Whether we talk about finite automata Whether we talk about regular languages Context free languages or grammar So in between I will guide you a little bit Second, you should have a little knowledge of computer organization and architecture What are instructions How to execute instructions Addressing mode You should have this basic knowledge And if not, then also it will work I will teach you in this way That you will not have any doubt like this But still you can read it a little earlier So that you can understand all the points more easily So basically you note all these points So from the next video we are going to start Phases of the compiler Thank you"
+}

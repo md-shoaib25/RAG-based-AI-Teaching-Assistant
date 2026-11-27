@@ -1,0 +1,327 @@
+{
+     "chunks": [
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 0.0,
+               "end": 28.36,
+               "text": " Hello friends, Welcome to Gate Smashers.  In this video I am going to explain how to check whether the grammar is LL1 or not.  And we are going to do this using the parsing table.  Means we will make the parsing table of LL1 and on the basis of that parsing table  we will decide whether it is a LL1 grammar or not.  Or you can also say it like this whether the LL1 parser will accept this grammar or not.  That's the main point. Let's start.  First of all I am taking two examples here."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 28.36,
+               "end": 54.24,
+               "text": " You will get the complete concept clear from these two examples.  Although if we talk about competitive exam then you can follow this method also.  Otherwise there is a short trick also.  So you can follow that method also.  So you will get the video on short trick.  But if we talk here, this method you can use mostly in the subject type questions  that come in the college university.  So let's start first."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 55.0,
+               "end": 81.96,
+               "text": " We have been given grammar.  Now in this grammar what you have to find out first is first and follow.  So you got to know why I emphasize on first and follow again and again.  Because if you didn't get first and follow then this is just the beginning of LL1 guys.  There is a lot to come in LR, SLR, LALR.  So you should know how to find out first and follow in everything.  So if you don't know then first check my video so that you get to know  how to find out first and follow."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 82.76,
+               "end": 99.66,
+               "text": " Its link is given in the description box.  And if you already know then you will easily understand.  So let's start first.  First find out S1.  So see what will be S1?  One is open parenthesis and what will be my second? A.  So see what is being made here?  Open parenthesis and what will be A here?"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 100.1,
+               "end": 117.44,
+               "text": " Then L.  If I have to find out L1 then see how L1 will come out?  What will be L1?  L1 will be the first of S.  What is L1? How to find out?  L is deriving whom?  It is deriving SL' and who is the first among this?  S is the first."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 117.82,
+               "end": 135.34,
+               "text": " So what will be the first of L?  It will be first of S.  So we have already calculated first of S.  Here is open parenthesis and A.  Now see L'.  First of L' is becoming Epsilon.  You can see straight.  I am denoting Epsilon like this because it looks like E sometimes."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 136.02,
+               "end": 150.28,
+               "text": " So that's why I am writing it like this.  And second what I have here?  This is comma.  Getting the point?  So what will be these two here?  First of L'.  Now we are finding out follow.  First of all if we find out follow of S,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 150.48,
+               "end": 163.62,
+               "text": " then see where S is written in full?  It is written here.  So what will be the follow of S?  First of all see follow of S is,  what is S? It is start symbol.  So follow of start is always a dollar.  You already know this.  It will be dollar."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 164.06,
+               "end": 180.16,
+               "text": " Apart from this what will be follow of S?  Follow of S will be first of L'.  So first of L' is comma.  So it becomes comma.  What is first?  It is comma.  So here first of L' is comma.  So first of L' is follow of S."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 180.98,
+               "end": 196.94,
+               "text": " It becomes two.  Now third is Epsilon.  Here first of L' is Epsilon.  So put Epsilon here.  So when we put Epsilon here,  what will happen after putting Epsilon,  what will be the follow of S?  Follow of left hand side means follow of L."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 197.24,
+               "end": 211.78,
+               "text": " So it is better that you first find out follow of L.  If you find follow of L,  see where is L?  Here it is.  What is next of L?  Next terminal of L is closed parenthesis.  So that's it.  Now you have to write this closed parenthesis here also."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 212.0,
+               "end": 228.82,
+               "text": " Why? You know that if you put Epsilon here,  then follow of S will be made which is follow of L.  So follow of L is here.  So write it here.  So it becomes three.  Dollar, comma and closed parenthesis.  This comma guys,  means that one which we use for separator also,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 229.35999999999999,
+               "end": 244.34,
+               "text": " so consider it as three.  One, two and three.  Then here we have next L' follow.  So see follow of L'.  Who will be the follow of L'?  Where is L'?  Here it is.  So follow of L' will be made which is follow of L."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 244.62,
+               "end": 256.4,
+               "text": " So follow of L we just found out.  Here it is.  That's it.  Main story guys,  in this first hand follow is to be found.  After that what you have to do is simple.  You have to make a parse table.  In this parse table,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 256.4,
+               "end": 269.12,
+               "text": " see what we write on the left hand side,  variable.  S, L, L'.  We have written three variables.  And what we will write above,  what we will write here,  all terminals.  So see which terminals we have."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 269.54,
+               "end": 283.22,
+               "text": " One is done,  I will show you in black color.  This one is done.  One we have closed parenthesis.  One we have A.  And apart from this we have here,  what else is done?  One we have comma."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 284.18,
+               "end": 298.22,
+               "text": " Getting the point?  One we have open parenthesis.  One is closed.  One is A.  And one we have comma.  And apart from this guys,  one more will be made that is your dollar.  So dollar always becomes your extra."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 299.56,
+               "end": 313.16,
+               "text": " Note this point also.  What will be our last here?  Dollar will be made.  So all of these are made.  Now what we have to do simply?  Now we have to put simply here.  Means you write this inside,  then you will get to know more clearly."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 314.82,
+               "end": 328.02,
+               "text": " S and open parenthesis means  that first of all if we divide this,  like we have production number 1,  this is production number 2,  this is production number 3,  this is production number 4,  this is production number 5.  Now what we have to do?"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 328.56,
+               "end": 340.92,
+               "text": " These productions have to be filled here.  These productions have to be filled here.  How to fill?  See,  which is the first production?  S goes to L.  This is the production.  S goes to L."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 341.26,
+               "end": 355.58,
+               "text": " Now see how you will put?  How will you put S goes to L?  How to check this actually?  Whatever is your right hand side,  take out its first.  What to take out of the right hand side?  Take out first.  So if you take out first of the right hand side,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 356.22,
+               "end": 367.66,
+               "text": " what will become?  Open parenthesis.  So means this S goes to L,  where will it go?  S goes to open.  See this.  S is in the left hand side.  And if you take out first of this whole right hand side,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 369.04,
+               "end": 380.98,
+               "text": " what will become?  Open parenthesis.  So means in S goes to open parenthesis,  you will write number 1 production.  Where will you write this production?  Here.  Now see the second production.  S goes to A."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 381.34,
+               "end": 396.2,
+               "text": " So S goes to A, see how you will know guys?  S will become your row.  But how to choose the column?  You will know this.  From the left hand side, you will know which is the row.  But how to choose the column?  How will you know that?  Take out first of the right hand side."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 397.18,
+               "end": 411.9,
+               "text": " Now like this was taken out first,  so this column was chosen.  Now if you take out first of the right hand side,  then A will be made.  So we took row of S.  So means my production number 2 will come here.  Then we get production number 3.  L goes to SL'."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 411.9,
+               "end": 422.42,
+               "text": " Now see L goes to SL'.  Now this production number 3,  means which line number is this?  This L line.  Means in this line.  But in which column in this line?  What you have to take out?  Its first."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 422.56,
+               "end": 436.2,
+               "text": " So its whole means in a way  take out first of SL'.  If you take out first of SL',  means you have to take out first of S.  So see we have taken out first of S.  One is open parenthesis.  Means production number 3 came here  and one is at A."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 436.72,
+               "end": 452.34,
+               "text": " Where is A? Here it is.  So production number 3 is here and here.  Because it had two first,  so we filled both places.  Then production number 4.  L dash goes to epsilon.  Now see whenever L dash goes to epsilon,  this is an exceptional case."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 452.78,
+               "end": 467.64,
+               "text": " If epsilon comes on your right hand side,  you will know the line L dash.  Means in this line.  But how will you choose the column?  Its first will obviously be epsilon.  What will be the first of epsilon?  Epsilon.  But is there epsilon anywhere in the column?"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 468.18,
+               "end": 480.74,
+               "text": " Nowhere.  So what you have to do now?  In case of epsilon,  then you have to note this point.  Fill in the follow of L dash.  In the follow of L dash.  So see the follow of L dash.  Where is it?"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 480.74,
+               "end": 491.9,
+               "text": " The follow of L dash is here.  Means in the close one,  in this one,  what you have to write here?  Production number 4.  This is how you have to fill.  Then production number 5.  See production number 5."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 492.36,
+               "end": 500.38,
+               "text": " The one with L dash.  Here.  Now where will you fill in this?  Take out the first of this whole.  If you take out the first of this whole,  then a comma will be made.  Means this one.  So production number 5."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 500.46,
+               "end": 510.14,
+               "text": " Line number L dash.  But which one?  First of the right hand side.  That is a comma.  So take this.  What is my whole?  A parse table is made.  Now in a parse table,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 511.73999999999995,
+               "end": 527.06,
+               "text": " if more than one entry comes in a particular cell,  then means it is not LL1.  But see here in every cell.  Every entry is coming in a box.  Means it is a LL1 grammar.  So this is how you have to check it.  Now we come to this question.  So in this question,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 527.22,
+               "end": 537.5,
+               "text": " what you have to do guys?  In this question,  first of all,  calculate the first and follow.  So take out the first.  See the first of S.  The first of S is A.  One B came."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 537.9,
+               "end": 547.34,
+               "text": " And one Epsilon came.  Okay.  Three will come.  See follow.  What will be the follow?  What will be the follow of S?  If follow of S is made,  then see who is the follow of S here?"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 547.62,
+               "end": 561.92,
+               "text": " B.  I will write here so that you can see.  And one follow of S is A here.  Getting the point?  One follow of S is B.  One follow of S is A.  Now see.  And apart from this,"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 562.5,
+               "end": 572.62,
+               "text": " do you know what is the follow of start symbol?  Dollar.  So dollar will definitely fill one of you.  So dollar came.  One A and one B came.  Getting the point?  So this is how you have to find it.  Now see again."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 572.86,
+               "end": 582.02,
+               "text": " We wrote S here.  Wrote A here.  Wrote B here.  And apart from this,  there is no other terminal.  So what we have one?  Dollar.  Getting the point?"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 582.38,
+               "end": 592.76,
+               "text": " Now see first.  We give numbering here.  This is production number 1.  Production number 2.  Production number 3.  Production number 1.  See this is S goes to.  So it is S line."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 592.9,
+               "end": 601.94,
+               "text": " Anyway, there is only one line in this.  There is only one row.  So you will fill in this.  So you will know the line number from here.  In which line.  But where to fill?  How to select the column?  You have to find its first."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 602.5,
+               "end": 611.08,
+               "text": " So if you find the first of this whole,  A will come.  It is terminal.  So production number 1 is here.  Then 2.  Where is this?  If you find the first of this whole,  B will come."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 611.18,
+               "end": 621.18,
+               "text": " So production number 2 is here.  Now see 3rd.  S goes to epsilon.  Oh, epsilon has come.  I just told you.  In case of epsilon,  what you have to do?  In the left column."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 621.4,
+               "end": 634.28,
+               "text": " Means if epsilon comes,  then fill in the left column.  So see the follow of S.  A, B, Dollar.  Means production number 3 is here.  Production number 3 is here.  Production number 3 is here.  So guys, you can see."
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 634.28,
+               "end": 650.96,
+               "text": " More than one entry is visible in one box.  Production number 1 is also there and 3 is also there.  Means if in one box,  in one cell,  more than one entry has come.  Means it is not a LL1 grammar.  So this is how you have to find  using the parsing table"
+          },
+          {
+               "num": "Lec-08",
+               "title": " LL(1) Parsing Table ",
+               "strt": 650.96,
+               "end": 654.98,
+               "text": " whether the grammar is LL1 or not.  Thank you."
+          }
+     ],
+     "text": " Hello friends, Welcome to Gate Smashers. In this video I am going to explain how to check whether the grammar is LL1 or not. And we are going to do this using the parsing table. Means we will make the parsing table of LL1 and on the basis of that parsing table we will decide whether it is a LL1 grammar or not. Or you can also say it like this whether the LL1 parser will accept this grammar or not. That's the main point. Let's start. First of all I am taking two examples here. You will get the complete concept clear from these two examples. Although if we talk about competitive exam then you can follow this method also. Otherwise there is a short trick also. So you can follow that method also. So you will get the video on short trick. But if we talk here, this method you can use mostly in the subject type questions that come in the college university. So let's start first. We have been given grammar. Now in this grammar what you have to find out first is first and follow. So you got to know why I emphasize on first and follow again and again. Because if you didn't get first and follow then this is just the beginning of LL1 guys. There is a lot to come in LR, SLR, LALR. So you should know how to find out first and follow in everything. So if you don't know then first check my video so that you get to know how to find out first and follow. Its link is given in the description box. And if you already know then you will easily understand. So let's start first. First find out S1. So see what will be S1? One is open parenthesis and what will be my second? A. So see what is being made here? Open parenthesis and what will be A here? Then L. If I have to find out L1 then see how L1 will come out? What will be L1? L1 will be the first of S. What is L1? How to find out? L is deriving whom? It is deriving SL' and who is the first among this? S is the first. So what will be the first of L? It will be first of S. So we have already calculated first of S. Here is open parenthesis and A. Now see L'. First of L' is becoming Epsilon. You can see straight. I am denoting Epsilon like this because it looks like E sometimes. So that's why I am writing it like this. And second what I have here? This is comma. Getting the point? So what will be these two here? First of L'. Now we are finding out follow. First of all if we find out follow of S, then see where S is written in full? It is written here. So what will be the follow of S? First of all see follow of S is, what is S? It is start symbol. So follow of start is always a dollar. You already know this. It will be dollar. Apart from this what will be follow of S? Follow of S will be first of L'. So first of L' is comma. So it becomes comma. What is first? It is comma. So here first of L' is comma. So first of L' is follow of S. It becomes two. Now third is Epsilon. Here first of L' is Epsilon. So put Epsilon here. So when we put Epsilon here, what will happen after putting Epsilon, what will be the follow of S? Follow of left hand side means follow of L. So it is better that you first find out follow of L. If you find follow of L, see where is L? Here it is. What is next of L? Next terminal of L is closed parenthesis. So that's it. Now you have to write this closed parenthesis here also. Why? You know that if you put Epsilon here, then follow of S will be made which is follow of L. So follow of L is here. So write it here. So it becomes three. Dollar, comma and closed parenthesis. This comma guys, means that one which we use for separator also, so consider it as three. One, two and three. Then here we have next L' follow. So see follow of L'. Who will be the follow of L'? Where is L'? Here it is. So follow of L' will be made which is follow of L. So follow of L we just found out. Here it is. That's it. Main story guys, in this first hand follow is to be found. After that what you have to do is simple. You have to make a parse table. In this parse table, see what we write on the left hand side, variable. S, L, L'. We have written three variables. And what we will write above, what we will write here, all terminals. So see which terminals we have. One is done, I will show you in black color. This one is done. One we have closed parenthesis. One we have A. And apart from this we have here, what else is done? One we have comma. Getting the point? One we have open parenthesis. One is closed. One is A. And one we have comma. And apart from this guys, one more will be made that is your dollar. So dollar always becomes your extra. Note this point also. What will be our last here? Dollar will be made. So all of these are made. Now what we have to do simply? Now we have to put simply here. Means you write this inside, then you will get to know more clearly. S and open parenthesis means that first of all if we divide this, like we have production number 1, this is production number 2, this is production number 3, this is production number 4, this is production number 5. Now what we have to do? These productions have to be filled here. These productions have to be filled here. How to fill? See, which is the first production? S goes to L. This is the production. S goes to L. Now see how you will put? How will you put S goes to L? How to check this actually? Whatever is your right hand side, take out its first. What to take out of the right hand side? Take out first. So if you take out first of the right hand side, what will become? Open parenthesis. So means this S goes to L, where will it go? S goes to open. See this. S is in the left hand side. And if you take out first of this whole right hand side, what will become? Open parenthesis. So means in S goes to open parenthesis, you will write number 1 production. Where will you write this production? Here. Now see the second production. S goes to A. So S goes to A, see how you will know guys? S will become your row. But how to choose the column? You will know this. From the left hand side, you will know which is the row. But how to choose the column? How will you know that? Take out first of the right hand side. Now like this was taken out first, so this column was chosen. Now if you take out first of the right hand side, then A will be made. So we took row of S. So means my production number 2 will come here. Then we get production number 3. L goes to SL'. Now see L goes to SL'. Now this production number 3, means which line number is this? This L line. Means in this line. But in which column in this line? What you have to take out? Its first. So its whole means in a way take out first of SL'. If you take out first of SL', means you have to take out first of S. So see we have taken out first of S. One is open parenthesis. Means production number 3 came here and one is at A. Where is A? Here it is. So production number 3 is here and here. Because it had two first, so we filled both places. Then production number 4. L dash goes to epsilon. Now see whenever L dash goes to epsilon, this is an exceptional case. If epsilon comes on your right hand side, you will know the line L dash. Means in this line. But how will you choose the column? Its first will obviously be epsilon. What will be the first of epsilon? Epsilon. But is there epsilon anywhere in the column? Nowhere. So what you have to do now? In case of epsilon, then you have to note this point. Fill in the follow of L dash. In the follow of L dash. So see the follow of L dash. Where is it? The follow of L dash is here. Means in the close one, in this one, what you have to write here? Production number 4. This is how you have to fill. Then production number 5. See production number 5. The one with L dash. Here. Now where will you fill in this? Take out the first of this whole. If you take out the first of this whole, then a comma will be made. Means this one. So production number 5. Line number L dash. But which one? First of the right hand side. That is a comma. So take this. What is my whole? A parse table is made. Now in a parse table, if more than one entry comes in a particular cell, then means it is not LL1. But see here in every cell. Every entry is coming in a box. Means it is a LL1 grammar. So this is how you have to check it. Now we come to this question. So in this question, what you have to do guys? In this question, first of all, calculate the first and follow. So take out the first. See the first of S. The first of S is A. One B came. And one Epsilon came. Okay. Three will come. See follow. What will be the follow? What will be the follow of S? If follow of S is made, then see who is the follow of S here? B. I will write here so that you can see. And one follow of S is A here. Getting the point? One follow of S is B. One follow of S is A. Now see. And apart from this, do you know what is the follow of start symbol? Dollar. So dollar will definitely fill one of you. So dollar came. One A and one B came. Getting the point? So this is how you have to find it. Now see again. We wrote S here. Wrote A here. Wrote B here. And apart from this, there is no other terminal. So what we have one? Dollar. Getting the point? Now see first. We give numbering here. This is production number 1. Production number 2. Production number 3. Production number 1. See this is S goes to. So it is S line. Anyway, there is only one line in this. There is only one row. So you will fill in this. So you will know the line number from here. In which line. But where to fill? How to select the column? You have to find its first. So if you find the first of this whole, A will come. It is terminal. So production number 1 is here. Then 2. Where is this? If you find the first of this whole, B will come. So production number 2 is here. Now see 3rd. S goes to epsilon. Oh, epsilon has come. I just told you. In case of epsilon, what you have to do? In the left column. Means if epsilon comes, then fill in the left column. So see the follow of S. A, B, Dollar. Means production number 3 is here. Production number 3 is here. Production number 3 is here. So guys, you can see. More than one entry is visible in one box. Production number 1 is also there and 3 is also there. Means if in one box, in one cell, more than one entry has come. Means it is not a LL1 grammar. So this is how you have to find using the parsing table whether the grammar is LL1 or not. Thank you."
+}
