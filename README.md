@@ -1,263 +1,405 @@
-An AI-powered Teaching Assistant built using Retrieval-Augmented Generation (RAG) to provide context-aware, intelligent, and document-grounded answers to student queries. Designed to make learning easier through LLMs, semantic search, and personalized educational assistance.
+🎓 RAG-Based AI Teaching Assistant
 
-# 🎓 RAG-Based AI Teaching Assistant
+An AI-powered Teaching Assistant built using Retrieval-Augmented Generation (RAG) to provide intelligent, context-aware, and document-grounded answers to student queries.
 
-An intelligent AI-powered teaching assistant built using **Retrieval-Augmented Generation (RAG)** to help students understand educational content, ask questions, and receive context-aware answers from learning materials.
+The application combines Large Language Models (LLMs), semantic search, vector embeddings, and educational document retrieval to create an interactive learning experience.
 
-The project combines Large Language Models (LLMs), document retrieval, semantic search, and vector embeddings to create an interactive learning experience.
+Built with Python, Generative AI, and RAG.
 
----
+🚀 Project Overview
 
-## 🚀 Project Overview
+Traditional AI chatbots generate responses primarily from their pretrained knowledge, which may not always match the specific educational materials students are studying.
 
-Traditional AI chatbots often generate answers using their pre-trained knowledge, which may not always align with specific course materials or educational resources.
+This project addresses that limitation using Retrieval-Augmented Generation (RAG).
 
-This project aims to solve that problem using **Retrieval-Augmented Generation (RAG)**.
+Instead of relying entirely on an LLM's internal knowledge, the system retrieves relevant information from a custom knowledge base and uses it as context to generate relevant and informative answers.
 
-Instead of relying entirely on an LLM's internal knowledge, the system retrieves relevant information from a provided knowledge base and uses that information to generate accurate, relevant, and context-aware responses.
+The Teaching Assistant helps students:
 
-The AI Teaching Assistant acts as a virtual learning companion that helps students explore concepts, clarify doubts, and understand educational materials more effectively.
+Understand complex academic concepts.
 
-## 🎯 Key Objectives
+Ask questions about educational documents.
 
-- Build an intelligent AI-powered educational assistant.
-- Implement a Retrieval-Augmented Generation pipeline.
-- Enable question answering from custom educational documents.
-- Generate semantic embeddings for efficient information retrieval.
-- Integrate Large Language Models for natural language response generation.
-- Reduce unsupported responses by grounding answers in retrieved context.
-- Improve the accessibility and efficiency of self-learning.
+Receive context-aware explanations.
 
-## ✨ Key Features
+Explore learning materials through natural conversations.
 
-- **Intelligent Question Answering:** Ask questions in natural language and receive AI-generated explanations.
-- **Context-Aware Responses:** Generate answers using relevant information retrieved from the knowledge base.
-- **Semantic Search:** Retrieve information based on meaning rather than relying only on exact keyword matches.
-- **Document-Based Knowledge:** Use educational resources as the knowledge source.
-- **RAG Architecture:** Combine information retrieval with LLM-based response generation.
-- **Interactive Learning:** Provide a conversational interface for exploring educational topics.
+✨ Features
 
-*Features should be adjusted to match the currently implemented functionality.*
+Document-Based Question Answering: Ask questions directly from uploaded educational materials.
 
-## 🧠 What is RAG?
+Retrieval-Augmented Generation: Ground LLM responses in retrieved document content.
 
-Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with generative AI.
+Semantic Search: Retrieve relevant information based on contextual meaning.
 
-It consists of two major processes:
+Flexible LLM Integration: Connect different LLM providers based on your preference.
 
-1. **Retrieval:** Finds relevant information from an external knowledge base based on the user's question.
-2. **Generation:** Passes the retrieved information to an LLM to generate a meaningful response.
+Free-Tier LLM Support: Configure compatible providers offering free API access.
 
-This approach allows an AI application to work with custom knowledge sources without requiring the underlying LLM to be retrained.
+Context-Aware Responses: Generate answers using retrieved document chunks.
 
-## ⚙️ System Architecture
+Interactive Learning: Communicate with the assistant using natural language.
 
-The project follows a typical RAG pipeline.
+Custom Knowledge Base: Use your own educational documents as the information source.
 
-### 1. Document Processing Pipeline
+Only list features that are actually implemented in your current version.
 
-Educational Documents → Text Extraction → Text Chunking → Embedding Generation → Vector Database
+🧠 What is RAG?
 
-### 2. Question Answering Pipeline
+Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with Large Language Models.
 
-```text
-        Student Question
-               |
-               v
-       Query Processing
-               |
-               v
-       Query Embeddings
-               |
-               v
-      Semantic Similarity Search
-               |
-               v
-       Retrieve Relevant Chunks
-               |
-               v
-       Context Construction
-               |
-               v
-       Large Language Model
-               |
-               v
-        AI-Generated Answer
-               |
-               v
-         Student Interface
-```
+It consists of two main stages:
 
-## 🛠️ Technology Stack
+1. Retrieval
 
-The following technologies are commonly used in RAG-based AI applications. Update this section with the actual technologies used in your implementation.
+The system searches an external knowledge base and identifies the most relevant information based on the user's question.
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| LangChain / Custom RAG | RAG pipeline development |
-| Large Language Models | AI response generation |
-| Embedding Models | Text representation |
-| Vector Database | Storing and retrieving embeddings |
-| NLP | Text processing |
-| Streamlit / Frontend | User interface |
-| Git & GitHub | Version control |
+2. Generation
 
-## 📚 Core Concepts Implemented
+The retrieved information is passed to an LLM along with the user's question to generate a contextual answer.
 
-### Document Loading
-Import educational documents and extract their textual content.
+Why RAG?
 
-### Text Chunking
-Divide large documents into smaller, meaningful text segments to improve retrieval efficiency.
+Uses custom knowledge sources.
 
-### Embedding Generation
-Convert text chunks into numerical vector representations using embedding models.
+Reduces dependence on pretrained model knowledge.
 
-### Vector Storage
-Store generated embeddings in a vector database for efficient similarity search.
+Helps minimize unsupported answers.
 
-### Semantic Retrieval
-Convert student questions into embeddings and retrieve the most relevant document chunks.
+Provides domain-specific responses.
 
-### Context-Aware Generation
-Combine the retrieved information with the user's question and pass it to the LLM to generate an informative response.
+Allows knowledge updates without retraining the LLM.
 
-## 📂 Project Structure
+🏗️ System Architecture
 
-```text
+Document Processing Pipeline
+
+Educational Documents
+        |
+        v
+   Text Extraction
+        |
+        v
+    Text Chunking
+        |
+        v
+ Embedding Generation
+        |
+        v
+    Vector Storage
+
+Question Answering Pipeline
+
+    Student Question
+           |
+           v
+     Query Processing
+           |
+           v
+     Query Embedding
+           |
+           v
+    Semantic Search
+           |
+           v
+  Retrieve Relevant Chunks
+           |
+           v
+   Context Construction
+           |
+           v
+     Selected LLM
+           |
+           v
+    Generated Answer
+           |
+           v
+    Student Interface
+
+🤖 Flexible LLM Integration
+
+One of the important aspects of this project is its LLM flexibility.
+
+You are not restricted to a single AI model or provider. You can connect an LLM based on your requirements, available API access, performance, and budget.
+
+Supported provider options
+
+The following are examples of providers you can integrate, depending on your implementation and API compatibility.
+
+Provider
+
+Free Access
+
+Google Gemini API
+
+Free tier available
+
+Groq API
+
+Free tier available
+
+Cerebras API
+
+Free tier available
+
+OpenRouter
+
+Free model options
+
+Hugging Face
+
+Free options and usage limits
+
+Ollama
+
+Local models, no API subscription required
+
+Free availability, model access, rate limits, and usage restrictions depend on each provider's current policies.
+
+How to connect an LLM
+
+Choose your preferred LLM provider.
+
+Create an account with that provider if required.
+
+Generate an API key if the provider uses API authentication.
+
+Add the API key to your environment configuration.
+
+Configure the corresponding model and provider.
+
+Run the application.
+
+Example environment configuration
+
+# LLM Provider Configuration
+LLM_PROVIDER=your_provider
+LLM_MODEL=your_model_name
+LLM_API_KEY=your_api_key
+
+For local models such as Ollama, configure the local model endpoint instead of using an API key, if required by your implementation.
+
+Important: The exact environment variable names depend on your application code. Never commit your actual API keys or secrets to GitHub.
+
+⚙️ Core RAG Components
+
+Component
+
+Description
+
+Document Loader
+
+Extracts text from educational documents
+
+Text Splitter
+
+Divides documents into smaller chunks
+
+Embedding Model
+
+Converts text into vector representations
+
+Vector Database
+
+Stores and manages document embeddings
+
+Retriever
+
+Finds relevant document chunks
+
+LLM
+
+Generates natural language responses
+
+RAG Pipeline
+
+Connects retrieval and generation
+
+🛠️ Technology Stack
+
+The technology stack can be customized according to the implementation.
+
+Technology
+
+Purpose
+
+Python
+
+Core programming language
+
+LangChain / Custom RAG
+
+RAG pipeline
+
+LLM APIs
+
+AI response generation
+
+Embedding Models
+
+Vector representations
+
+Vector Database
+
+Semantic retrieval
+
+NLP
+
+Text processing
+
+Streamlit / Frontend
+
+User interface
+
+Git & GitHub
+
+Version control
+
+📂 Project Structure
+
 RAG-Based-AI-Teaching-Assistant/
 │
-├── data/                  # Educational documents
+├── data/
+│   └── documents/          # Educational documents
 │
-├── notebooks/             # Experiments and development
+├── notebooks/              # Experiments and development
 │
-├── src/                   # Core application source code
-│   ├── document_loader.py
-│   ├── text_splitter.py
-│   ├── embeddings.py
-│   ├── retriever.py
-│   └── rag_pipeline.py
+├── src/
+│   ├── document_loader.py  # Document extraction
+│   ├── text_splitter.py    # Text chunking
+│   ├── embeddings.py       # Embedding generation
+│   ├── retriever.py        # Semantic retrieval
+│   └── rag_pipeline.py     # RAG implementation
 │
 ├── vectorstore/            # Vector database storage
 │
 ├── app.py                  # Application entry point
 │
 ├── requirements.txt        # Python dependencies
-│
-├── .env.example            # Environment variable template
-│
+├── .env.example           # Environment configuration template
 ├── .gitignore
-│
 └── README.md
-```
 
-*This is a suggested structure. Modify it to reflect your actual repository.*
+Adjust this structure to match your actual repository.
 
-## 🚀 Installation & Setup
+🚀 Installation & Setup
 
-Follow these steps to run the project locally.
+1. Clone the Repository
 
-### 1. Clone the Repository
+git clone https://github.com/md-shoaib25/RAG-Based-AI-Teaching-Assistant.git
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+2. Navigate to the Project Directory
 
-### 2. Navigate to the Project Directory
-
-```bash
 cd RAG-Based-AI-Teaching-Assistant
-```
 
-### 3. Create a Virtual Environment
+3. Create a Virtual Environment
 
-```bash
 python -m venv venv
-```
 
-Activate the environment:
+Activate it:
 
-**Windows**
-```bash
+Windows
+
 venv\Scripts\activate
-```
 
-**Linux / macOS**
-```bash
+Linux / macOS
+
 source venv/bin/activate
-```
 
-### 4. Install Dependencies
+4. Install Dependencies
 
-```bash
 pip install -r requirements.txt
-```
 
-### 5. Configure Environment Variables
+5. Configure Environment Variables
 
-Create a `.env` file and add the required API keys or configuration values.
+Create a .env file in the root directory.
 
-```env
+LLM_PROVIDER=your_provider
+LLM_MODEL=your_model_name
 LLM_API_KEY=your_api_key
-```
 
-Use only the environment variables required by your selected LLM provider. Never upload API keys or secrets to GitHub.
+Replace the values with your selected provider's configuration.
 
-### 6. Run the Application
+For example, if using a provider with a free API tier, generate its API key from the official developer dashboard.
 
-For a Streamlit application:
+6. Run the Application
 
-```bash
+For Streamlit:
+
 streamlit run app.py
-```
 
-For another application framework, use its corresponding startup command.
+For other frameworks, use the corresponding startup command.
 
-## 💡 Example Use Cases
+💡 Example Use Cases
 
 Students can use the AI Teaching Assistant to:
 
-- Understand difficult academic concepts.
-- Ask questions about uploaded study materials.
-- Get explanations of specific topics.
-- Retrieve relevant information from course documents.
-- Explore subjects through conversational learning.
+Understand difficult topics from lecture notes.
 
-## 🔮 Future Enhancements
+Ask questions about uploaded PDFs.
 
-- Support for multiple document formats (PDF, DOCX, PPTX).
-- Conversation memory for follow-up questions.
-- Source citations and document references.
-- Hybrid search combining keyword and semantic retrieval.
-- Reranking for improved retrieval relevance.
-- Automatic quiz and question generation.
-- Personalized learning recommendations.
-- Multilingual educational assistance.
-- Deployment as a scalable web application.
+Summarize educational content.
 
-## 🎓 Learning Outcomes
+Explore concepts using follow-up questions.
 
-This project provides practical experience in:
+Retrieve specific information from study materials.
 
-- Generative AI and Large Language Models.
-- Retrieval-Augmented Generation.
-- Natural Language Processing.
-- Text preprocessing and chunking.
-- Vector embeddings and vector databases.
-- Semantic similarity search.
-- Prompt engineering.
-- AI application development.
-- End-to-end AI system integration.
+Learn complex subjects through contextual explanations.
 
-## 👨‍💻 Author
+🔮 Future Enhancements
 
-**Shoaib**
+Multiple document format support (PDF, DOCX, PPTX).
 
-- GitHub: [@md-shoaib25](https://github.com/md-shoaib25)
+Source citations and page references.
 
----
+Hybrid search (keyword + semantic search).
 
-⭐ If you find this project interesting, consider giving the repository a star!
+Retrieval reranking.
 
-**Built with Python, Generative AI, and Retrieval-Augmented Generation.**
+Conversation memory.
+
+Automatic quiz generation.
+
+Personalized learning recommendations.
+
+Multilingual support.
+
+Multiple LLM provider selection through the interface.
+
+Deployment as a scalable web application.
+
+🎓 Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+Generative AI and Large Language Models.
+
+Retrieval-Augmented Generation.
+
+Natural Language Processing.
+
+Document processing and text chunking.
+
+Vector embeddings.
+
+Vector databases.
+
+Semantic similarity search.
+
+Prompt engineering.
+
+LLM API integration.
+
+End-to-end AI application development.
+
+👨‍💻 Author
+
+Shoaib
+
+GitHub: @md-shoaib25
+
+⭐ Support
+
+If you find this project useful or interesting, consider giving the repository a ⭐ on GitHub.
+
+Contributions, suggestions, and improvements are always welcome!
