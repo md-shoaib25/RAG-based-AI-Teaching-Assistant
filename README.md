@@ -1,405 +1,360 @@
-🎓 RAG-Based AI Teaching Assistant
+# 🎓 RAG-Based AI Teaching Assistant
 
-An AI-powered Teaching Assistant built using Retrieval-Augmented Generation (RAG) to provide intelligent, context-aware, and document-grounded answers to student queries.
+An intelligent, AI-powered Teaching Assistant built using **Retrieval-Augmented Generation (RAG)** to deliver context-aware, document-grounded answers to student queries.
 
-The application combines Large Language Models (LLMs), semantic search, vector embeddings, and educational document retrieval to create an interactive learning experience.
+The application combines **Large Language Models (LLMs), semantic search, vector embeddings, and document retrieval** to create an interactive learning experience.
 
-Built with Python, Generative AI, and RAG.
+Powered by **Meta Llama 3.1 (8B Parameters)**, this project demonstrates how Generative AI and RAG can be used to build an educational assistant that answers questions using relevant information from a custom knowledge base.
 
-🚀 Project Overview
+---
 
-Traditional AI chatbots generate responses primarily from their pretrained knowledge, which may not always match the specific educational materials students are studying.
+## 🚀 Project Overview
 
-This project addresses that limitation using Retrieval-Augmented Generation (RAG).
+Traditional AI chatbots primarily rely on knowledge acquired during model training. As a result, their responses may not always align with specific academic materials or educational resources.
 
-Instead of relying entirely on an LLM's internal knowledge, the system retrieves relevant information from a custom knowledge base and uses it as context to generate relevant and informative answers.
+This project addresses that limitation through **Retrieval-Augmented Generation (RAG)**.
 
-The Teaching Assistant helps students:
+Instead of relying entirely on the LLM's pretrained knowledge, the system retrieves relevant information from a custom document-based knowledge base and provides it as context to the language model.
 
-Understand complex academic concepts.
+The retrieved information helps the model generate more relevant, informative, and context-aware responses.
 
-Ask questions about educational documents.
+### 🎯 Key Objectives
 
-Receive context-aware explanations.
+- Help students understand complex academic concepts.
+- Answer questions using educational documents.
+- Provide context-aware explanations based on retrieved content.
+- Make academic information easier to access through natural language.
+- Demonstrate the practical implementation of RAG with an open-weight LLM.
 
-Explore learning materials through natural conversations.
+---
 
-✨ Features
+## ✨ Features
 
-Document-Based Question Answering: Ask questions directly from uploaded educational materials.
+- **Document-Based Question Answering:** Ask questions based on educational materials.
+- **Retrieval-Augmented Generation:** Generate responses using relevant retrieved document content.
+- **Semantic Search:** Identify relevant information based on contextual similarity.
+- **Llama 3.1 Integration:** Uses Meta Llama 3.1 with 8 billion parameters as the primary language model.
+- **Context-Aware Responses:** Provide retrieved document context to the LLM for answer generation.
+- **Custom Knowledge Base:** Build a knowledge source using your own educational documents.
+- **Interactive Learning:** Communicate with the assistant using natural language.
 
-Retrieval-Augmented Generation: Ground LLM responses in retrieved document content.
+---
 
-Semantic Search: Retrieve relevant information based on contextual meaning.
+## 🧠 Understanding Retrieval-Augmented Generation (RAG)
 
-Flexible LLM Integration: Connect different LLM providers based on your preference.
+Retrieval-Augmented Generation is an AI architecture that combines information retrieval with Large Language Models.
 
-Free-Tier LLM Support: Configure compatible providers offering free API access.
+It allows an LLM to generate responses using information retrieved from an external knowledge source rather than depending exclusively on its pretrained knowledge.
 
-Context-Aware Responses: Generate answers using retrieved document chunks.
+### How RAG Works
 
-Interactive Learning: Communicate with the assistant using natural language.
+**1. Document Processing**
 
-Custom Knowledge Base: Use your own educational documents as the information source.
+Educational documents are loaded, their text is extracted, and the content is divided into smaller chunks.
 
-Only list features that are actually implemented in your current version.
+**2. Embedding Generation**
 
-🧠 What is RAG?
+Each document chunk is converted into a numerical vector representation using an embedding model.
 
-Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with Large Language Models.
+**3. Vector Storage**
 
-It consists of two main stages:
+The generated embeddings are stored in a vector database for efficient similarity-based retrieval.
 
-1. Retrieval
+**4. Information Retrieval**
 
-The system searches an external knowledge base and identifies the most relevant information based on the user's question.
+When a student asks a question, the system searches the vector database to identify the most relevant document chunks.
 
-2. Generation
+**5. Response Generation**
 
-The retrieved information is passed to an LLM along with the user's question to generate a contextual answer.
+The retrieved information and user's question are passed to Llama 3.1 (8B), which generates a context-aware response.
 
-Why RAG?
+### Why RAG?
 
-Uses custom knowledge sources.
+- Uses custom and domain-specific knowledge sources.
+- Reduces dependence on pretrained model knowledge.
+- Helps minimize unsupported or irrelevant answers.
+- Enables document-grounded question answering.
+- Allows knowledge base updates without retraining the LLM.
+- Makes smaller language models more useful for specialized applications.
 
-Reduces dependence on pretrained model knowledge.
+---
 
-Helps minimize unsupported answers.
+## 🏗️ System Architecture
 
-Provides domain-specific responses.
+### 1. Document Ingestion Pipeline
 
-Allows knowledge updates without retraining the LLM.
-
-🏗️ System Architecture
-
-Document Processing Pipeline
-
-Educational Documents
-        |
-        v
-   Text Extraction
-        |
-        v
-    Text Chunking
-        |
-        v
- Embedding Generation
-        |
-        v
-    Vector Storage
-
-Question Answering Pipeline
-
-    Student Question
-           |
-           v
-     Query Processing
-           |
-           v
-     Query Embedding
-           |
-           v
-    Semantic Search
-           |
-           v
-  Retrieve Relevant Chunks
-           |
-           v
-   Context Construction
-           |
-           v
-     Selected LLM
-           |
-           v
-    Generated Answer
-           |
-           v
-    Student Interface
-
-🤖 Flexible LLM Integration
-
-One of the important aspects of this project is its LLM flexibility.
-
-You are not restricted to a single AI model or provider. You can connect an LLM based on your requirements, available API access, performance, and budget.
-
-Supported provider options
-
-The following are examples of providers you can integrate, depending on your implementation and API compatibility.
-
-Provider
-
-Free Access
-
-Google Gemini API
-
-Free tier available
-
-Groq API
-
-Free tier available
-
-Cerebras API
-
-Free tier available
-
-OpenRouter
-
-Free model options
-
-Hugging Face
-
-Free options and usage limits
-
-Ollama
-
-Local models, no API subscription required
-
-Free availability, model access, rate limits, and usage restrictions depend on each provider's current policies.
-
-How to connect an LLM
-
-Choose your preferred LLM provider.
-
-Create an account with that provider if required.
-
-Generate an API key if the provider uses API authentication.
-
-Add the API key to your environment configuration.
-
-Configure the corresponding model and provider.
-
-Run the application.
-
-Example environment configuration
-
-# LLM Provider Configuration
-LLM_PROVIDER=your_provider
-LLM_MODEL=your_model_name
-LLM_API_KEY=your_api_key
-
-For local models such as Ollama, configure the local model endpoint instead of using an API key, if required by your implementation.
-
-Important: The exact environment variable names depend on your application code. Never commit your actual API keys or secrets to GitHub.
-
-⚙️ Core RAG Components
-
-Component
-
-Description
-
-Document Loader
-
-Extracts text from educational documents
-
-Text Splitter
-
-Divides documents into smaller chunks
-
-Embedding Model
-
-Converts text into vector representations
-
-Vector Database
-
-Stores and manages document embeddings
-
-Retriever
-
-Finds relevant document chunks
-
-LLM
-
-Generates natural language responses
-
-RAG Pipeline
-
-Connects retrieval and generation
-
-🛠️ Technology Stack
-
-The technology stack can be customized according to the implementation.
-
-Technology
-
-Purpose
-
-Python
-
-Core programming language
-
-LangChain / Custom RAG
-
-RAG pipeline
-
-LLM APIs
-
-AI response generation
-
-Embedding Models
-
-Vector representations
-
-Vector Database
-
-Semantic retrieval
-
-NLP
-
-Text processing
-
-Streamlit / Frontend
-
-User interface
-
-Git & GitHub
-
-Version control
-
-📂 Project Structure
-
+```text
+     Educational Documents
+              |
+              v
+        Document Loader
+              |
+              v
+         Text Extraction
+              |
+              v
+          Text Chunking
+              |
+              v
+       Embedding Generation
+              |
+              v
+         Vector Storage
+```
+
+### 2. Question Answering Pipeline
+
+```text
+        Student Question
+               |
+               v
+         Query Processing
+               |
+               v
+         Query Embedding
+               |
+               v
+          Semantic Search
+               |
+               v
+     Retrieve Relevant Chunks
+               |
+               v
+       Context Construction
+               |
+               v
+       Llama 3.1 (8B)
+               |
+               v
+        Answer Generation
+               |
+               v
+        Student Interface
+```
+
+---
+
+## 🤖 Large Language Model (LLM)
+
+This project uses **Meta Llama 3.1 (8B Parameters)** as its primary Large Language Model.
+
+### Model Information
+
+| Property | Details |
+|---|---|
+| Model Family | Llama 3.1 |
+| Model Developer | Meta |
+| Model Size | 8 Billion Parameters |
+| Model Type | Autoregressive Large Language Model |
+| Architecture | Transformer |
+| Primary Role | Context-aware answer generation |
+| Application | RAG-Based AI Teaching Assistant |
+
+### Why Llama 3.1 (8B)?
+
+Llama 3.1 (8B) is an open-weight language model that provides a practical balance between model capability and computational requirements.
+
+Reasons for choosing this model:
+
+- **Open Weights:** Can be deployed through compatible inference platforms.
+- **Efficient Model Size:** Smaller than many large-scale language models.
+- **RAG Compatibility:** Can generate responses using externally retrieved document context.
+- **Flexible Deployment:** Can be used through compatible inference APIs or supported local inference environments.
+- **Educational Applications:** Suitable for experimenting with document-grounded question answering.
+
+**Important:** Llama 3.1 is the language model responsible for generating answers. The embedding model and vector database serve separate roles in the RAG pipeline.
+
+---
+
+## ⚙️ Core RAG Components
+
+| Component | Responsibility |
+|---|---|
+| Document Loader | Extracts text from educational documents |
+| Text Splitter | Divides documents into smaller chunks |
+| Embedding Model | Converts text into vector representations |
+| Vector Database | Stores and manages document embeddings |
+| Retriever | Finds relevant document chunks |
+| Llama 3.1 (8B) | Generates natural language responses |
+| RAG Pipeline | Connects retrieval and generation |
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Meta Llama 3.1 (8B) | Large Language Model |
+| RAG | Retrieval-Augmented Generation architecture |
+| Embedding Model | Semantic vector representation |
+| Vector Database | Document embedding storage and retrieval |
+| NLP | Natural language processing |
+| Git & GitHub | Version control and project management |
+
+*The specific libraries, embedding model, vector database, and interface depend on the actual implementation.*
+
+---
+
+## 📂 Project Structure
+
+```text
 RAG-Based-AI-Teaching-Assistant/
 │
 ├── data/
-│   └── documents/          # Educational documents
+│   └── documents/           # Educational documents
 │
-├── notebooks/              # Experiments and development
+├── notebooks/               # Experiments and development
 │
 ├── src/
-│   ├── document_loader.py  # Document extraction
-│   ├── text_splitter.py    # Text chunking
-│   ├── embeddings.py       # Embedding generation
-│   ├── retriever.py        # Semantic retrieval
-│   └── rag_pipeline.py     # RAG implementation
+│   ├── document_loader.py   # Document extraction
+│   ├── text_splitter.py     # Text chunking
+│   ├── embeddings.py        # Embedding generation
+│   ├── retriever.py         # Semantic retrieval
+│   └── rag_pipeline.py      # RAG implementation
 │
-├── vectorstore/            # Vector database storage
+├── vectorstore/             # Vector database storage
 │
-├── app.py                  # Application entry point
+├── app.py                   # Application entry point
 │
-├── requirements.txt        # Python dependencies
-├── .env.example           # Environment configuration template
+├── requirements.txt         # Python dependencies
+├── .env.example             # Environment configuration
 ├── .gitignore
 └── README.md
+```
 
-Adjust this structure to match your actual repository.
+*Note: Update the directory structure to reflect your actual repository.*
 
-🚀 Installation & Setup
+---
 
-1. Clone the Repository
+## 🚀 Installation & Setup
 
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/md-shoaib25/RAG-Based-AI-Teaching-Assistant.git
+```
 
-2. Navigate to the Project Directory
+### 2. Navigate to the Project Directory
 
+```bash
 cd RAG-Based-AI-Teaching-Assistant
+```
 
-3. Create a Virtual Environment
+### 3. Create a Virtual Environment
 
+```bash
 python -m venv venv
+```
 
-Activate it:
+Activate the environment:
 
-Windows
+**Windows**
 
+```bash
 venv\Scripts\activate
+```
 
-Linux / macOS
+**Linux / macOS**
 
+```bash
 source venv/bin/activate
+```
 
-4. Install Dependencies
+### 4. Install Dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
-5. Configure Environment Variables
+### 5. Configure Environment Variables
 
-Create a .env file in the root directory.
+If your implementation requires environment variables, create a `.env` file in the root directory.
 
+Example:
+
+```env
+LLM_MODEL=llama-3.1-8b
 LLM_PROVIDER=your_provider
-LLM_MODEL=your_model_name
 LLM_API_KEY=your_api_key
+```
 
-Replace the values with your selected provider's configuration.
+Replace the example values with the actual model identifier and configuration required by your inference provider.
 
-For example, if using a provider with a free API tier, generate its API key from the official developer dashboard.
+If you are running Llama 3.1 locally, configure the appropriate local inference endpoint instead.
 
-6. Run the Application
+**Security Note:** Never upload API keys, credentials, or sensitive environment variables to GitHub.
 
-For Streamlit:
+### 6. Run the Application
 
+For a Streamlit application:
+
+```bash
 streamlit run app.py
+```
 
-For other frameworks, use the corresponding startup command.
+For other frameworks, use the appropriate startup command.
 
-💡 Example Use Cases
+---
 
-Students can use the AI Teaching Assistant to:
+## 💡 Example Use Cases
 
-Understand difficult topics from lecture notes.
+The AI Teaching Assistant can support educational activities such as:
 
-Ask questions about uploaded PDFs.
+- Understanding difficult topics from lecture notes.
+- Asking questions about educational documents.
+- Finding specific information within study materials.
+- Exploring academic concepts through follow-up questions.
+- Getting explanations based on retrieved learning resources.
+- Making document-based learning more interactive.
 
-Summarize educational content.
+---
 
-Explore concepts using follow-up questions.
+## 🔮 Future Enhancements
 
-Retrieve specific information from study materials.
+Potential improvements for future versions include:
 
-Learn complex subjects through contextual explanations.
+- Support for multiple document formats (PDF, DOCX, PPTX).
+- Source citations and page references.
+- Hybrid search (keyword + semantic search).
+- Retrieval reranking for improved relevance.
+- Conversation memory.
+- Automatic quiz and question generation.
+- Personalized learning recommendations.
+- Multilingual question answering.
+- Multiple LLM support.
+- Deployment as a scalable web application.
 
-🔮 Future Enhancements
+---
 
-Multiple document format support (PDF, DOCX, PPTX).
+## 🎓 Learning Outcomes
 
-Source citations and page references.
+This project demonstrates practical implementation and understanding of:
 
-Hybrid search (keyword + semantic search).
+- Generative AI and Large Language Models.
+- Meta Llama 3.1 (8B Parameters).
+- Retrieval-Augmented Generation (RAG).
+- Natural Language Processing.
+- Document processing and text chunking.
+- Vector embeddings.
+- Vector database concepts.
+- Semantic similarity search.
+- Prompt engineering.
+- LLM integration and inference.
+- End-to-end AI application development.
 
-Retrieval reranking.
+---
 
-Conversation memory.
+## 👨‍💻 Author
 
-Automatic quiz generation.
+**Shoaib**
 
-Personalized learning recommendations.
+- GitHub: [@md-shoaib25](https://github.com/md-shoaib25)
 
-Multilingual support.
+---
 
-Multiple LLM provider selection through the interface.
-
-Deployment as a scalable web application.
-
-🎓 Learning Outcomes
-
-This project demonstrates practical implementation of:
-
-Generative AI and Large Language Models.
-
-Retrieval-Augmented Generation.
-
-Natural Language Processing.
-
-Document processing and text chunking.
-
-Vector embeddings.
-
-Vector databases.
-
-Semantic similarity search.
-
-Prompt engineering.
-
-LLM API integration.
-
-End-to-end AI application development.
-
-👨‍💻 Author
-
-Shoaib
-
-GitHub: @md-shoaib25
-
-⭐ Support
+## ⭐ Support
 
 If you find this project useful or interesting, consider giving the repository a ⭐ on GitHub.
 
-Contributions, suggestions, and improvements are always welcome!
+Con
